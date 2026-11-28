@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:15:54+01:00",
-  "checkedAt": "2026-11-28T23:50:33+01:00",
+  "updatedAt": "2026-11-29T00:10:32+01:00",
+  "checkedAt": "2026-11-29T00:10:32+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH",
-  "eventCount": 36,
+  "eventCount": 35,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "37064227db86785b",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "17:00",
-      "type": "Eksterne møter",
-      "description": "Nabomøte: Nabomøte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
-    },
     {
       "id": "87e61ab023e9a83f",
       "dateIso": "2026-09-07",

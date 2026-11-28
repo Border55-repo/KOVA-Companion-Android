@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0abc2650f4a6796d5dcc0987",
+      "observedAt": "2026-11-29T00:10:39+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "removed",
+      "event": {
+        "id": "66cada10a67038d6",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "19:00",
+        "type": "Korpskveld",
+        "description": "Medelmsmøtet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "b0b9787f8a4974c866dac56c",
       "observedAt": "2026-11-28T00:01:16+01:00",
       "organization": "BrandbuRKH",
@@ -260,5 +275,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:01:16+01:00"
+  "updatedAt": "2026-11-29T00:10:39+01:00"
 }

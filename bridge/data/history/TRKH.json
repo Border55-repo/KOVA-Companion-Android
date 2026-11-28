@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9caf8d5e48f8d229a5cf1e82",
+      "observedAt": "2026-11-29T00:10:34+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "dd9bf965fb06ee2f",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "16:30",
+        "type": "Interne kurs",
+        "description": "Grunnkursrekken 2026: Mitt Hjelpekorps og Grunnkurs Psykososial førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "d9e80d2de26e31ebf531042a",
       "observedAt": "2026-11-27T00:15:59+01:00",
       "organization": "TRKH",
@@ -575,5 +590,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-27T00:15:59+01:00"
+  "updatedAt": "2026-11-29T00:10:34+01:00"
 }

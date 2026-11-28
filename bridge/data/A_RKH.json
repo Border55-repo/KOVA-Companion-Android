@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-24T00:10:35+01:00",
-  "checkedAt": "2026-11-28T23:55:32+01:00",
+  "updatedAt": "2026-11-29T00:10:37+01:00",
+  "checkedAt": "2026-11-29T00:10:37+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH",
-  "eventCount": 14,
+  "eventCount": 13,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "e9a01c0ad80ab989",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "18:45",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt - Arnaløpet:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
     {
       "id": "429e0bff72d60eec",
       "dateIso": "2026-09-05",

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "04e17211597fc169dc30fda9",
+      "observedAt": "2026-11-29T00:10:32+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "37064227db86785b",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "17:00",
+        "type": "Eksterne møter",
+        "description": "Nabomøte: Nabomøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "6b2a888c7db48e8bc2c566d2",
       "observedAt": "2026-11-28T00:15:54+01:00",
       "organization": "SteinkjerRKH",
@@ -623,5 +638,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:15:54+01:00"
+  "updatedAt": "2026-11-29T00:10:32+01:00"
 }

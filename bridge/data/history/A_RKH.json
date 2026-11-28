@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e4d3dbd8a768d3e4ce28eb6f",
+      "observedAt": "2026-11-29T00:10:37+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e9a01c0ad80ab989",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "18:45",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt - Arnaløpet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "0d42017b12cf351e22d51688",
       "observedAt": "2026-11-24T00:10:35+01:00",
       "organization": "AÅRKH",
@@ -182,5 +197,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-24T00:10:35+01:00"
+  "updatedAt": "2026-11-29T00:10:37+01:00"
 }
