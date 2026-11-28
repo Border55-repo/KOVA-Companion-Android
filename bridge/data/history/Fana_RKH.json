@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b3289a2718ac368c2eb4ade0",
+      "observedAt": "2026-11-28T18:35:33+01:00",
+      "organization": "Fana RKH",
+      "kind": "added",
+      "event": {
+        "id": "45ced610f5de18ac",
+        "dateIso": "2026-11-29",
+        "dateLabel": "2026-11-29",
+        "time": "15:30",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - BRANN STADION - BISTAND TIL BERGEN RKH: Sanitetsvakt - BRANN STADION - BISTAND TIL BERGEN RKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "a6649654c262962960da66b5",
       "observedAt": "2026-11-28T00:01:07+01:00",
       "organization": "Fana RKH",
@@ -1130,5 +1145,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:01:07+01:00"
+  "updatedAt": "2026-11-28T18:35:33+01:00"
 }

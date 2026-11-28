@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:01:07+01:00",
-  "checkedAt": "2026-11-28T18:15:31+01:00",
+  "updatedAt": "2026-11-28T18:35:33+01:00",
+  "checkedAt": "2026-11-28T18:35:33+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 71,
+  "eventCount": 72,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -573,6 +573,15 @@
       "time": "12:00",
       "type": "Sanitetsvakt",
       "description": "SANITETSVAKT - FOTBALL - Bjarg-Sogndal - LØRDAG 28.11.: SANITETSVAKT - FOTBALL - LØRDAG 28.11.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+    },
+    {
+      "id": "45ced610f5de18ac",
+      "dateIso": "2026-11-29",
+      "dateLabel": "2026-11-29",
+      "time": "15:30",
+      "type": "Sanitetsvakt",
+      "description": "SANITETSVAKT - BRANN STADION - BISTAND TIL BERGEN RKH: Sanitetsvakt - BRANN STADION - BISTAND TIL BERGEN RKH",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
     },
     {
