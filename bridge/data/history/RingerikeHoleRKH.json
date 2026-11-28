@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "541ac9fc4577128382399016",
+      "observedAt": "2026-11-29T00:05:35+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7c05726f0a9f82e4",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "1bfa7dcc40a47fad71eb784a",
       "observedAt": "2026-11-23T22:50:34+01:00",
       "organization": "RingerikeHoleRKH",
@@ -299,5 +314,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-23T22:50:34+01:00"
+  "updatedAt": "2026-11-29T00:05:35+01:00"
 }

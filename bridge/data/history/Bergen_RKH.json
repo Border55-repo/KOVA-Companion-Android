@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c85f04eaa689241a538a0c58",
+      "observedAt": "2026-11-29T00:05:38+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "2bd0d5973e31ddf5",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "Redningskonferansen:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "dc1ff242142aaa0bac9ca169",
       "observedAt": "2026-11-28T00:11:08+01:00",
       "organization": "Bergen RKH",
@@ -1493,5 +1508,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:11:08+01:00"
+  "updatedAt": "2026-11-29T00:05:38+01:00"
 }

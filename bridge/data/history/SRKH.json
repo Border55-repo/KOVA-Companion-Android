@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "29f2bd1cc8b76008fe3d60c6",
+      "observedAt": "2026-11-29T00:05:36+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9165c4c91d518ba4",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Områdemøte : For korpsledelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "953c2009d4a89310baf7a5ba",
       "observedAt": "2026-11-27T00:10:58+01:00",
       "organization": "SRKH",
@@ -878,5 +893,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-27T00:10:58+01:00"
+  "updatedAt": "2026-11-29T00:05:36+01:00"
 }
