@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:01:10+01:00",
-  "checkedAt": "2026-11-28T23:55:30+01:00",
+  "updatedAt": "2026-11-29T00:15:30+01:00",
+  "checkedAt": "2026-11-29T00:15:30+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 122,
+  "eventCount": 120,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "6bb18a8d89975a9d",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "18:00",
-      "type": "Eksterne møter",
-      "description": "Samarbeidsmøter i Østfold: Møte med alle troikaer og D-råd",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "9d333f64d2f72a3c",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "19:00",
-      "type": "Eksterne møter",
-      "description": "Ekstraordinært årsmøte Østfold Røde Kors: På Teams. Delegater er Ida og Thea.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
     {
       "id": "2893575e69340fe0",
       "dateIso": "2026-09-01",
