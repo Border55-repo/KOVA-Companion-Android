@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:06:17+01:00",
-  "checkedAt": "2026-11-28T23:40:39+01:00",
+  "updatedAt": "2026-11-29T00:00:43+01:00",
+  "checkedAt": "2026-11-29T00:00:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 138,
+  "eventCount": 136,
   "changes": {
     "added": 0,
     "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "be20c529ab8fdf4f",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "00:00",
-      "type": "Interne kurs",
-      "description": "Interessepåmelding, Nordhordland 66: Interessepåmelding, båtfører/mannskap",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
-    {
-      "id": "6847892f0cd1ed47",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "18:00",
-      "type": "Eksterne møter",
-      "description": "Områdemøte 2026: Områdemøte 2026 - AÅ RKH",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "12bb2df0e543fa61",
       "dateIso": "2026-09-01",

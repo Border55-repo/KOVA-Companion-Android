@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:00:56+01:00",
-  "checkedAt": "2026-11-28T23:55:26+01:00",
+  "updatedAt": "2026-11-29T00:00:31+01:00",
+  "checkedAt": "2026-11-29T00:00:31+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 98,
+  "eventCount": 96,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "cb2c23e31c87ef9f",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Velkomstmøte: Velkomstmøte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
-    {
-      "id": "0309f6c121643603",
-      "dateIso": "2026-08-31",
-      "dateLabel": "2026-08-31",
-      "time": "19:00",
-      "type": "Interne møter",
-      "description": "Fagansvarligmøter 2026: Rett etter velkomstmøte, så vi kan hilse :)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
     {
       "id": "c9663c4c91bab428",
       "dateIso": "2026-09-01",

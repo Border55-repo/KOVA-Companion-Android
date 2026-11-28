@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6688aabe3241f87adadf3f81",
+      "observedAt": "2026-11-29T00:00:43+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "be20c529ab8fdf4f",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "00:00",
+        "type": "Interne kurs",
+        "description": "Interessepåmelding, Nordhordland 66: Interessepåmelding, båtfører/mannskap",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "6b8f8080a7fb4aa370177fa2",
+      "observedAt": "2026-11-29T00:00:43+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6847892f0cd1ed47",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Områdemøte 2026: Områdemøte 2026 - AÅ RKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "f83aeb67263e1ced64622820",
       "observedAt": "2026-11-28T00:06:17+01:00",
       "organization": "NRKH",
@@ -1217,5 +1247,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:17+01:00"
+  "updatedAt": "2026-11-29T00:00:43+01:00"
 }

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6a4a9aa33e373a2a662b6e6c",
+      "observedAt": "2026-11-29T00:00:34+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c682cbaf2737c592",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "08:30",
+        "type": "Øvelse",
+        "description": "EMS Mesterskap:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "c4db2bb8fd42d99e0825e7b9",
+      "observedAt": "2026-11-29T00:00:34+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "78cdb050d04bb1e1",
+        "dateIso": "2026-08-31",
+        "dateLabel": "2026-08-31",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt OUS - turnus:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "1e138ab3b8fb81c73251517f",
       "observedAt": "2026-11-28T00:01:03+01:00",
       "organization": "UllensakerRKH",
@@ -2372,5 +2402,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:01:03+01:00"
+  "updatedAt": "2026-11-29T00:00:34+01:00"
 }
