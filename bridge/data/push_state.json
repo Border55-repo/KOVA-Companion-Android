@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:20:40+01:00",
+  "updatedAt": "2026-11-29T20:16:38+01:00",
   "sent": {
+    "8d11686b1a365f3cf0c086fa": "2026-11-29T20:16:38+01:00",
+    "e2b5f662a9daf500e3eb2e27": "2026-11-29T20:16:38+01:00",
+    "403b1a580b24bd8429240676": "2026-11-29T20:16:38+01:00",
+    "1975407f91c5ac666b53643b": "2026-11-29T20:16:38+01:00",
+    "9dc6bd3b8e12f1e6b81df2cd": "2026-11-29T20:16:38+01:00",
+    "5b1946dcf381101022404aae": "2026-11-29T20:16:38+01:00",
+    "2b20b7710ae622fd62c11b6d": "2026-11-29T20:16:38+01:00",
+    "3e68d643c1f2b6e18965124d": "2026-11-29T20:16:38+01:00",
+    "b18e9c6c52e624cd5832c2d9": "2026-11-29T20:16:38+01:00",
+    "d74d886a4e501ba02af80558": "2026-11-29T20:16:38+01:00",
     "0832d585f976042d14abb27d": "2026-11-29T19:20:40+01:00",
     "eb029cfe751cdd9022c58cf0": "2026-11-29T19:20:40+01:00",
     "56d059b457d3af0303d23ca8": "2026-11-29T19:00:43+01:00",
@@ -1991,17 +2001,158 @@
     "fdc048b9f97c6788ceb0492d": "2026-09-27T22:41:45+02:00",
     "539cf5e45a34d146d5043fb2": "2026-09-27T22:41:45+02:00",
     "22db54ee37a217469956755a": "2026-09-27T21:51:40+02:00",
-    "cf7ee3ce72d805d0d070e98e": "2026-09-27T18:42:04+02:00",
-    "15e92e769a1a1ba3baf0c99d": "2026-09-27T18:42:04+02:00",
-    "c5d984b8f8a8b09120e9c780": "2026-09-27T18:42:04+02:00",
-    "a29b578091cf4ad8c4b84052": "2026-09-27T18:42:04+02:00",
-    "b957800a762871421759025e": "2026-09-27T18:42:04+02:00",
-    "3a01e6f7dc26c61bf453b8f9": "2026-09-27T18:42:04+02:00",
-    "ee70dafc13cd67e4c3232d89": "2026-09-27T18:42:04+02:00",
-    "281f265871fbe11fbb2bf09f": "2026-09-27T18:42:04+02:00",
-    "dc564e40525aaa3a148219eb": "2026-09-27T17:21:50+02:00",
-    "0d02d0445705f14f2b3bab9c": "2026-09-27T14:06:28+02:00",
-    "1f2ea10bcc6bd87c587c5430": "2026-09-27T14:06:28+02:00"
+    "cf7ee3ce72d805d0d070e98e": "2026-09-27T18:42:04+02:00"
   },
-  "pending": {}
+  "pending": {
+    "dd8eef67dbae5b0007b7d331": {
+      "changeId": "dd8eef67dbae5b0007b7d331",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "dad5830b140a4aa9",
+        "dateIso": "2027-03-05",
+        "dateLabel": "2027-03-05",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 9",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "5c4a639e675f6188a57a26e4": {
+      "changeId": "5c4a639e675f6188a57a26e4",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "77448f6e1ff682b6",
+        "dateIso": "2027-03-12",
+        "dateLabel": "2027-03-12",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 10",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "208e54a992123863e48074d9": {
+      "changeId": "208e54a992123863e48074d9",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "05f90598b7614654",
+        "dateIso": "2027-03-19",
+        "dateLabel": "2027-03-19",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 11",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "f5ae2b17b2db77d5f3ce8c43": {
+      "changeId": "f5ae2b17b2db77d5f3ce8c43",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f79e1f37fc4b15b0",
+        "dateIso": "2027-03-26",
+        "dateLabel": "2027-03-26",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 12",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "065683b4d863e32e59b2e64b": {
+      "changeId": "065683b4d863e32e59b2e64b",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "a31adf9e2115c99a",
+        "dateIso": "2027-04-02",
+        "dateLabel": "2027-04-02",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 13- Første helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "e14e945147c275f3760fffa7": {
+      "changeId": "e14e945147c275f3760fffa7",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "c9e8c099228d7cc3",
+        "dateIso": "2027-04-04",
+        "dateLabel": "2027-04-04",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely- Påsken del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "53eff4a6ec5ff120455be279": {
+      "changeId": "53eff4a6ec5ff120455be279",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "c1a1f5056edbca97",
+        "dateIso": "2027-04-07",
+        "dateLabel": "2027-04-07",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely- Påsken Del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "7bc8288c84dbc5c6e88189df": {
+      "changeId": "7bc8288c84dbc5c6e88189df",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "6860600f2cde6382",
+        "dateIso": "2027-04-09",
+        "dateLabel": "2027-04-09",
+        "time": "00:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 14 - Andre helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "cd76cb479cefc5332f16329e": {
+      "changeId": "cd76cb479cefc5332f16329e",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "03eaf2860b13a04f",
+        "dateIso": "2027-04-16",
+        "dateLabel": "2027-04-16",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 15",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    "4376faf57bfc8b4c74c923fe": {
+      "changeId": "4376faf57bfc8b4c74c923fe",
+      "observedAt": "2026-11-29T20:16:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f07827ad3f03735b",
+        "dateIso": "2027-04-23",
+        "dateLabel": "2027-04-23",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 16",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    }
+  }
 }
