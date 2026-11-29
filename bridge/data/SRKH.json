@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T19:20:38+01:00",
-  "checkedAt": "2026-11-29T23:16:28+01:00",
+  "updatedAt": "2026-11-29T23:36:34+01:00",
+  "checkedAt": "2026-11-29T23:36:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH",
   "eventCount": 43,
   "changes": {
-    "added": 2,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -333,12 +333,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
     },
     {
-      "id": "250bccbeaddc4287",
+      "id": "4b78c30173f30643",
       "dateIso": "2026-12-06",
       "dateLabel": "2026-12-06",
       "time": "15:00",
       "type": "Sanitetsvakt",
-      "description": "Nissefesten: Vakt bekreftet, men klokkeslett er ikke sikkert (mer info kommer)",
+      "description": "Nissefesten: Vakt bekreftet",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
     },
     {
