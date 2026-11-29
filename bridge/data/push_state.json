@@ -1,7 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T05:00:51+01:00",
+  "updatedAt": "2026-11-29T05:20:39+01:00",
   "sent": {
+    "a02edf8b759b6a3960d24b1e": "2026-11-29T05:20:39+01:00",
+    "e60bef0e575de80e85742d1e": "2026-11-29T05:20:39+01:00",
+    "67eb9bc94daed4a8a7d7b338": "2026-11-29T05:20:39+01:00",
+    "4f02c63084fdd1764705ee99": "2026-11-29T05:20:39+01:00",
+    "2cc615d38885e81b15873c79": "2026-11-29T05:20:39+01:00",
     "52a7d87ced742eb82189fe77": "2026-11-29T05:00:51+01:00",
     "41e55853ee79f73414178e42": "2026-11-29T05:00:51+01:00",
     "f2dacaf5dce0cfa29e765561": "2026-11-29T05:00:51+01:00",
@@ -1996,88 +2001,7 @@
     "cbb4ddee54101a2f028ffcae": "2026-09-27T00:16:39+02:00",
     "7cf8a82ee6f67006066ba1e8": "2026-09-27T00:16:36+02:00",
     "aa0203f8a352a2b3474ed6ec": "2026-09-27T00:11:53+02:00",
-    "45d0c85c60db906210c24658": "2026-09-27T00:11:53+02:00",
-    "a8b5497a6e8a5418d6e03668": "2026-09-27T00:11:48+02:00",
-    "68b1752d3f4597b7b2901cb6": "2026-09-27T00:11:47+02:00",
-    "96a36a011d27a1bd8ef95226": "2026-09-27T00:11:41+02:00",
-    "bc7bc2b8df6ce53aa1c3a6c5": "2026-09-27T00:06:50+02:00",
-    "30ac18c2225412933dc5fb82": "2026-09-27T00:06:49+02:00"
+    "45d0c85c60db906210c24658": "2026-09-27T00:11:53+02:00"
   },
-  "pending": {
-    "a02edf8b759b6a3960d24b1e": {
-      "changeId": "a02edf8b759b6a3960d24b1e",
-      "observedAt": "2026-11-29T02:00:36+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "d9c7176703472d93",
-        "dateIso": "2027-06-05",
-        "dateLabel": "2027-06-05",
-        "time": "09:30",
-        "type": "Ambulansevakt",
-        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Herrerittet Bergen–Voss – 2 ambulanser",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "e60bef0e575de80e85742d1e": {
-      "changeId": "e60bef0e575de80e85742d1e",
-      "observedAt": "2026-11-29T02:00:36+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "bcfb9126f3f34236",
-        "dateIso": "2027-06-05",
-        "dateLabel": "2027-06-05",
-        "time": "11:00",
-        "type": "Ambulansevakt",
-        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Damerittet Norheimsund–Voss – 2 ambulanser",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "67eb9bc94daed4a8a7d7b338": {
-      "changeId": "67eb9bc94daed4a8a7d7b338",
-      "observedAt": "2026-11-29T02:00:36+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "412331a1a6e4f2d4",
-        "dateIso": "2027-06-06",
-        "dateLabel": "2027-06-06",
-        "time": "09:00",
-        "type": "Ambulansevakt",
-        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Søn 6. juni – Bømoen Leir – 1 ambulanse",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "4f02c63084fdd1764705ee99": {
-      "changeId": "4f02c63084fdd1764705ee99",
-      "observedAt": "2026-11-29T02:00:36+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "10094fbde7882b80",
-        "dateIso": "2027-06-11",
-        "dateLabel": "2027-06-11",
-        "time": "15:00",
-        "type": "Sanitetsvakt",
-        "description": "Trond Mohn Games 2027: Fredag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "2cc615d38885e81b15873c79": {
-      "changeId": "2cc615d38885e81b15873c79",
-      "observedAt": "2026-11-29T02:40:34+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "c7826cbad6b2c5a9",
-        "dateIso": "2026-12-10",
-        "dateLabel": "2026-12-10",
-        "time": "18:00",
-        "type": "Interne kurs",
-        "description": "Fagkveld EKG med Max mekker: Fagkveld EKG med Max",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    }
-  }
+  "pending": {}
 }
