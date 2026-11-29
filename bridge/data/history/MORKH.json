@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d7992920b4c335bcc1e7ff9b",
+      "observedAt": "2026-11-30T00:11:33+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "9e06174d840d6132",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "18:30",
+        "type": "Interne møter",
+        "description": "FAGLEDERMØTE: FAGLEDERMØTE",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "acb1d8b64efa2b5ad223bb73",
       "observedAt": "2026-11-28T00:06:07+01:00",
       "organization": "MORKH",
@@ -2327,5 +2342,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:07+01:00"
+  "updatedAt": "2026-11-30T00:11:33+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c4a23f42f58fe5748c2cebdc",
+      "observedAt": "2026-11-30T00:11:37+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e7766681ec7af952",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld : Blodtrykk og blodtrykksapparat med Joacim Dammen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "a506a5379cad726e20a91d56",
       "observedAt": "2026-11-28T00:06:19+01:00",
       "organization": "NesRKH",
@@ -374,5 +389,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:19+01:00"
+  "updatedAt": "2026-11-30T00:11:37+01:00"
 }

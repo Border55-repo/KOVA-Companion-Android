@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T00:00:43+01:00",
-  "checkedAt": "2026-11-29T23:51:34+01:00",
+  "updatedAt": "2026-11-30T00:11:36+01:00",
+  "checkedAt": "2026-11-30T00:11:36+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 136,
+  "eventCount": 135,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "12bb2df0e543fa61",
-      "dateIso": "2026-09-01",
-      "dateLabel": "2026-09-01",
-      "time": "00:00",
-      "type": "Interne kurs",
-      "description": "Interessepåmelding, Nordhordland 66: Interessepåmelding, båtfører/mannskap",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "0733047597fa77d7",
       "dateIso": "2026-09-02",

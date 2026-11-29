@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4db800e20973354430af4270",
+      "observedAt": "2026-11-30T00:11:29+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9eac43cd041f10a2",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "06:00",
+        "type": "Eksterne møter",
+        "description": "Redningskonferansen:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "85ac5133b0001f419bae2483",
+      "observedAt": "2026-11-30T00:11:29+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0498e53b68e1b0ce",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "11:00",
+        "type": "Aktivitet",
+        "description": "NM arbeid:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "560579ffdf24969c5ed4b142",
       "observedAt": "2026-11-28T00:06:01+01:00",
       "organization": "LaksevaagRKH",
@@ -1415,5 +1445,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:01+01:00"
+  "updatedAt": "2026-11-30T00:11:29+01:00"
 }

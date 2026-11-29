@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "24f074321604312e719df586",
+      "observedAt": "2026-11-30T00:11:36+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "12bb2df0e543fa61",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "00:00",
+        "type": "Interne kurs",
+        "description": "Interessepåmelding, Nordhordland 66: Interessepåmelding, båtfører/mannskap",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "6688aabe3241f87adadf3f81",
       "observedAt": "2026-11-29T00:00:43+01:00",
       "organization": "NRKH",
@@ -1247,5 +1262,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:00:43+01:00"
+  "updatedAt": "2026-11-30T00:11:36+01:00"
 }

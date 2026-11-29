@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-28T00:06:12+01:00",
-  "checkedAt": "2026-11-29T23:51:33+01:00",
+  "updatedAt": "2026-11-30T00:11:34+01:00",
+  "checkedAt": "2026-11-30T00:11:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
-  "eventCount": 49,
+  "eventCount": 48,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2e7ff2203b78fd4b",
-      "dateIso": "2026-09-01",
-      "dateLabel": "2026-09-01",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskvelder: Uthenting av pasient(pasienttransport)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
-    },
     {
       "id": "39775a611385c9b3",
       "dateIso": "2026-09-05",

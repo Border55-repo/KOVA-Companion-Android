@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2011c759585646317bb2592a",
+      "observedAt": "2026-11-30T00:11:34+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2e7ff2203b78fd4b",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Uthenting av pasient(pasienttransport)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "7a6261be08398a1e434e4e3b",
       "observedAt": "2026-11-28T00:06:12+01:00",
       "organization": "MossRKH",
@@ -1058,5 +1073,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:12+01:00"
+  "updatedAt": "2026-11-30T00:11:34+01:00"
 }
