@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "db1d5e7209ae53075ec3bc92",
+      "observedAt": "2026-11-29T13:40:29+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "cabd6a5d9fb7ae78",
+        "dateIso": "2027-04-24",
+        "dateLabel": "2027-04-24",
+        "time": "14:40",
+        "type": "Ambulansevakt",
+        "description": "Rugby – Leikvang (kampstart ca. kl. 15, tid antatt): Lørdag – kamp ca. kl. 15",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "2cc615d38885e81b15873c79",
       "observedAt": "2026-11-29T02:40:34+01:00",
       "organization": "RKAB",
@@ -2963,5 +2978,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T02:40:34+01:00"
+  "updatedAt": "2026-11-29T13:40:29+01:00"
 }

@@ -7,10 +7,10 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T02:40:34+01:00",
-  "checkedAt": "2026-11-29T13:20:37+01:00",
+  "updatedAt": "2026-11-29T13:40:29+01:00",
+  "checkedAt": "2026-11-29T13:40:29+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 216,
+  "eventCount": 217,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -1149,6 +1149,15 @@
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "AMK April 2027: #fordeles senere i turnus",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "cabd6a5d9fb7ae78",
+      "dateIso": "2027-04-24",
+      "dateLabel": "2027-04-24",
+      "time": "14:40",
+      "type": "Ambulansevakt",
+      "description": "Rugby – Leikvang (kampstart ca. kl. 15, tid antatt): Lørdag – kamp ca. kl. 15",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     },
     {
