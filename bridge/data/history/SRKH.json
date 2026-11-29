@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0832d585f976042d14abb27d",
+      "observedAt": "2026-11-29T19:20:38+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "0c41b9774050bccd",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "14:00",
+        "type": "Aktivitet",
+        "description": "Plivo øvelse : Fusa",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
+      "changeId": "eb029cfe751cdd9022c58cf0",
+      "observedAt": "2026-11-29T19:20:38+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "1027614e4f3d56e0",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "14:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Plivo i Fusa dag 2.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "56d059b457d3af0303d23ca8",
       "observedAt": "2026-11-29T19:00:39+01:00",
       "organization": "SRKH",
@@ -938,5 +968,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T19:00:39+01:00"
+  "updatedAt": "2026-11-29T19:20:38+01:00"
 }

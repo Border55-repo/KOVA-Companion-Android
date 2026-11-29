@@ -8,12 +8,12 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-11-29T19:00:49+01:00",
-  "lastSuccessfulRunAt": "2026-11-29T19:00:49+01:00",
-  "lastFullySuccessfulRunAt": "2026-11-29T19:00:49+01:00",
+  "checkedAt": "2026-11-29T19:20:44+01:00",
+  "lastSuccessfulRunAt": "2026-11-29T19:20:44+01:00",
+  "lastFullySuccessfulRunAt": "2026-11-29T19:20:44+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-11-29T19:00:49+01:00",
+  "lastPushAt": "2026-11-29T19:20:44+01:00",
   "lastPushCount": 2,
   "organizationCount": 42,
   "helpCorpsCount": 39,
@@ -27,7 +27,7 @@
       "status": "ok",
       "eventCount": 48,
       "updatedAt": "2026-11-28T00:00:51+01:00",
-      "checkedAt": "2026-11-29T19:00:31+01:00",
+      "checkedAt": "2026-11-29T19:20:29+01:00",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "status": "ok",
       "eventCount": 101,
       "updatedAt": "2026-11-26T00:00:26+01:00",
-      "checkedAt": "2026-11-29T19:00:32+01:00",
+      "checkedAt": "2026-11-29T19:20:30+01:00",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "eventCount": 96,
       "updatedAt": "2026-11-29T00:00:31+01:00",
-      "checkedAt": "2026-11-29T19:00:33+01:00",
+      "checkedAt": "2026-11-29T19:20:31+01:00",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "status": "ok",
       "eventCount": 143,
       "updatedAt": "2026-11-29T00:00:34+01:00",
-      "checkedAt": "2026-11-29T19:00:34+01:00",
+      "checkedAt": "2026-11-29T19:20:32+01:00",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "status": "ok",
       "eventCount": 19,
       "updatedAt": "2026-11-28T00:11:02+01:00",
-      "checkedAt": "2026-11-29T19:00:35+01:00",
+      "checkedAt": "2026-11-29T19:20:33+01:00",
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "status": "ok",
       "eventCount": 33,
       "updatedAt": "2026-11-27T16:30:49+01:00",
-      "checkedAt": "2026-11-29T19:00:35+01:00",
+      "checkedAt": "2026-11-29T19:20:33+01:00",
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "status": "ok",
       "eventCount": 28,
       "updatedAt": "2026-11-29T11:40:31+01:00",
-      "checkedAt": "2026-11-29T19:00:36+01:00",
+      "checkedAt": "2026-11-29T19:20:34+01:00",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "status": "ok",
       "eventCount": 4,
       "updatedAt": "2026-11-24T00:10:31+01:00",
-      "checkedAt": "2026-11-29T19:00:36+01:00",
+      "checkedAt": "2026-11-29T19:20:34+01:00",
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "status": "ok",
       "eventCount": 217,
       "updatedAt": "2026-11-29T13:40:29+01:00",
-      "checkedAt": "2026-11-29T19:00:38+01:00",
+      "checkedAt": "2026-11-29T19:20:36+01:00",
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "status": "ok",
       "eventCount": 70,
       "updatedAt": "2026-11-27T00:10:56+01:00",
-      "checkedAt": "2026-11-29T19:00:38+01:00",
+      "checkedAt": "2026-11-29T19:20:37+01:00",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "status": "ok",
       "eventCount": 25,
       "updatedAt": "2026-11-29T00:05:35+01:00",
-      "checkedAt": "2026-11-29T19:00:39+01:00",
+      "checkedAt": "2026-11-29T19:20:37+01:00",
       "error": null
     },
     {
@@ -146,31 +146,31 @@
       "category": "hjelpekorps",
       "file": "SRKH.json",
       "status": "ok",
-      "eventCount": 41,
-      "updatedAt": "2026-11-29T19:00:39+01:00",
-      "checkedAt": "2026-11-29T19:00:43+01:00",
+      "eventCount": 43,
+      "updatedAt": "2026-11-29T19:20:38+01:00",
+      "checkedAt": "2026-11-29T19:20:40+01:00",
       "error": null
     },
     {
-      "name": "Asker Røde Kors Hjelpekorps",
-      "code": "AskerRKH",
+      "name": "Arna og Åsane Røde Kors Hjelpekorps",
+      "code": "AÅRKH",
       "category": "hjelpekorps",
-      "file": "AskerRKH.json",
+      "file": "A_RKH.json",
       "status": "ok",
-      "eventCount": 30,
-      "updatedAt": "2026-11-29T12:15:35+01:00",
-      "checkedAt": "2026-11-29T19:00:44+01:00",
+      "eventCount": 13,
+      "updatedAt": "2026-11-29T00:10:37+01:00",
+      "checkedAt": "2026-11-29T19:20:40+01:00",
       "error": null
     },
     {
-      "name": "Bergen Røde Kors Hjelpekorps",
-      "code": "Bergen RKH",
+      "name": "Brandbu Røde Kors Hjelpekorps",
+      "code": "BrandbuRKH",
       "category": "hjelpekorps",
-      "file": "Bergen_RKH.json",
+      "file": "BrandbuRKH.json",
       "status": "ok",
-      "eventCount": 69,
-      "updatedAt": "2026-11-29T00:05:38+01:00",
-      "checkedAt": "2026-11-29T19:00:45+01:00",
+      "eventCount": 20,
+      "updatedAt": "2026-11-29T00:10:39+01:00",
+      "checkedAt": "2026-11-29T19:20:41+01:00",
       "error": null
     }
   ]
