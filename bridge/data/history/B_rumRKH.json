@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5ccf8da30d08a1120c6f1947",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "bb2ef6c75ca12173",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Wenche Myhre: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "0237a88e66a07efc61bd334f",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "915b37e94944ff9c",
+        "dateIso": "2027-02-11",
+        "dateLabel": "2027-02-11",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Brolier: Opprigg Broiler",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "6bf16bb4de7921b1f995cfef",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "cfb579dd45054d63",
+        "dateIso": "2027-02-12",
+        "dateLabel": "2027-02-12",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Brolier: Opprigg Broiler",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "9f9c5614fba8d022705e7e67",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "bbd6a117f304e590",
+        "dateIso": "2027-02-13",
+        "dateLabel": "2027-02-13",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Brolier: Opprigg Broiler",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "c5fb83f1862173dee2df980e",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "943ea08c9fb4b5a5",
+        "dateIso": "2027-02-13",
+        "dateLabel": "2027-02-13",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Brolier: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "4615734d2d00d23e10d3268e",
+      "observedAt": "2026-11-29T21:56:31+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "1a8bd3565869937f",
+        "dateIso": "2027-02-14",
+        "dateLabel": "2027-02-14",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Brolier: Nedrigg Broiler",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "f999692642e0c816b9f1676b",
       "observedAt": "2026-11-28T00:06:21+01:00",
       "organization": "BærumRKH",
@@ -1556,5 +1646,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:06:21+01:00"
+  "updatedAt": "2026-11-29T21:56:31+01:00"
 }
