@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "fba5d894893b760520d5c954",
+      "observedAt": "2026-11-29T16:00:38+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "ef9abb77a1fe6de7",
+        "dateIso": "2026-12-07",
+        "dateLabel": "2026-12-07",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Åpent for alle",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "29f2bd1cc8b76008fe3d60c6",
       "observedAt": "2026-11-29T00:05:36+01:00",
       "organization": "SRKH",
@@ -893,5 +908,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:05:36+01:00"
+  "updatedAt": "2026-11-29T16:00:38+01:00"
 }
