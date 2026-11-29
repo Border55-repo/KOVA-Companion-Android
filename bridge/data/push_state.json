@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T01:40:39+01:00",
+  "updatedAt": "2026-11-29T02:00:50+01:00",
   "sent": {
+    "9acad19c268f125cd7923f53": "2026-11-29T02:00:50+01:00",
+    "50e6a29c6bd8ad8cfe0b0964": "2026-11-29T02:00:50+01:00",
+    "6300b4d94be7169313cacde1": "2026-11-29T02:00:50+01:00",
+    "1a8f91c45c92a79030dc4784": "2026-11-29T02:00:50+01:00",
+    "7a497297ed2ad32fc125521d": "2026-11-29T02:00:50+01:00",
+    "8f57fefc9cc8978315b55333": "2026-11-29T02:00:50+01:00",
+    "542cfd7a3249be916bc482e1": "2026-11-29T02:00:50+01:00",
+    "9662c6f8f17834a28405d323": "2026-11-29T02:00:50+01:00",
+    "28c2032ed30f37020881c6ad": "2026-11-29T02:00:50+01:00",
+    "f70040997b1b33904fb9fbaa": "2026-11-29T02:00:50+01:00",
     "430a6558ba35eb0fcc50d554": "2026-11-29T01:40:39+01:00",
     "8ebbf2cb5ebff8901acaad94": "2026-11-29T01:40:39+01:00",
     "1c74ce0df566d50833c72b96": "2026-11-29T01:40:39+01:00",
@@ -1991,169 +2001,9 @@
     "68f381309e9e33384a30e8a1": "2026-09-24T00:43:43+02:00",
     "453b3a9f9bb14ccf52b5c1af": "2026-09-24T00:29:17+02:00",
     "3187951705701182ac62a5d5": "2026-09-24T00:29:12+02:00",
-    "84a94890a8ea11e47358ca31": "2026-09-24T00:29:12+02:00",
-    "3e2b3a9c09e144cb279ac739": "2026-09-24T00:29:07+02:00",
-    "a2c9bbaa310e8a0e9ce7e0f6": "2026-09-24T00:13:47+02:00",
-    "dd402ec28e05d99f5712ab87": "2026-09-24T00:13:47+02:00",
-    "62db4b42c758c4865d87e5a3": "2026-09-24T00:13:43+02:00",
-    "de5ac4eab59c0edb20737942": "2026-09-24T00:13:42+02:00",
-    "def4bec3454fb3994980e406": "2026-09-24T00:13:38+02:00",
-    "823c4f38462368b11de3c887": "2026-09-23T21:42:01+02:00",
-    "6ec17f95dc34570a705c720f": "2026-09-23T21:42:01+02:00",
-    "2d2985ea4eea613e4b529c6d": "2026-09-23T21:41:58+02:00",
-    "513b0f039403b45de0890024": "2026-09-23T21:41:58+02:00"
+    "84a94890a8ea11e47358ca31": "2026-09-24T00:29:12+02:00"
   },
   "pending": {
-    "9acad19c268f125cd7923f53": {
-      "changeId": "9acad19c268f125cd7923f53",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "8a28385ed322c6f3",
-        "dateIso": "2027-01-04",
-        "dateLabel": "2027-01-04",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Mandag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "50e6a29c6bd8ad8cfe0b0964": {
-      "changeId": "50e6a29c6bd8ad8cfe0b0964",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "c8182e143b980114",
-        "dateIso": "2027-01-08",
-        "dateLabel": "2027-01-08",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Fredag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "6300b4d94be7169313cacde1": {
-      "changeId": "6300b4d94be7169313cacde1",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "dc510d7c72357a4c",
-        "dateIso": "2027-01-11",
-        "dateLabel": "2027-01-11",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Mandag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "1a8f91c45c92a79030dc4784": {
-      "changeId": "1a8f91c45c92a79030dc4784",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "a8bc071eca75cc34",
-        "dateIso": "2027-01-15",
-        "dateLabel": "2027-01-15",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Fredag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "7a497297ed2ad32fc125521d": {
-      "changeId": "7a497297ed2ad32fc125521d",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "838657f721bdc188",
-        "dateIso": "2027-01-18",
-        "dateLabel": "2027-01-18",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Mandag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "8f57fefc9cc8978315b55333": {
-      "changeId": "8f57fefc9cc8978315b55333",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "6217775a771a7a1a",
-        "dateIso": "2027-01-22",
-        "dateLabel": "2027-01-22",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Fredag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "542cfd7a3249be916bc482e1": {
-      "changeId": "542cfd7a3249be916bc482e1",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "3211acc0f4cca94e",
-        "dateIso": "2027-01-25",
-        "dateLabel": "2027-01-25",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Mandag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "9662c6f8f17834a28405d323": {
-      "changeId": "9662c6f8f17834a28405d323",
-      "observedAt": "2026-11-29T01:00:44+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "f48e3933ee070ff9",
-        "dateIso": "2027-01-29",
-        "dateLabel": "2027-01-29",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Januar 2027: Fredag",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "28c2032ed30f37020881c6ad": {
-      "changeId": "28c2032ed30f37020881c6ad",
-      "observedAt": "2026-11-29T01:20:33+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "345a74562e83211c",
-        "dateIso": "2027-02-01",
-        "dateLabel": "2027-02-01",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Februar 2027: #fordeles senere i turnus",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "f70040997b1b33904fb9fbaa": {
-      "changeId": "f70040997b1b33904fb9fbaa",
-      "observedAt": "2026-11-29T01:20:33+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "48a6806d13189bd4",
-        "dateIso": "2027-02-05",
-        "dateLabel": "2027-02-05",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "AMK Februar 2027: #fordeles senere i turnus",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
     "bf1f37e1dd5ad56ece52204a": {
       "changeId": "bf1f37e1dd5ad56ece52204a",
       "observedAt": "2026-11-29T01:20:33+01:00",
@@ -3486,6 +3336,81 @@
         "time": "00:00",
         "type": "Ambulansevakt",
         "description": "INTERESSEPÅMELDING – Utkant 2027 (ikke bekreftet): INTERESSEPÅMELDING Utkant – ikke bekreftet, fordeles 12. juli",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "044427ac7cf535e7ded3bd9f": {
+      "changeId": "044427ac7cf535e7ded3bd9f",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "40afebd8590957e8",
+        "dateIso": "2027-06-04",
+        "dateLabel": "2027-06-04",
+        "time": "17:30",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Fre 4. juni – Øvre Granvin (stå i ro) – 1 ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "a02edf8b759b6a3960d24b1e": {
+      "changeId": "a02edf8b759b6a3960d24b1e",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d9c7176703472d93",
+        "dateIso": "2027-06-05",
+        "dateLabel": "2027-06-05",
+        "time": "09:30",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Herrerittet Bergen–Voss – 2 ambulanser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "e60bef0e575de80e85742d1e": {
+      "changeId": "e60bef0e575de80e85742d1e",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "bcfb9126f3f34236",
+        "dateIso": "2027-06-05",
+        "dateLabel": "2027-06-05",
+        "time": "11:00",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Damerittet Norheimsund–Voss – 2 ambulanser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "67eb9bc94daed4a8a7d7b338": {
+      "changeId": "67eb9bc94daed4a8a7d7b338",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "412331a1a6e4f2d4",
+        "dateIso": "2027-06-06",
+        "dateLabel": "2027-06-06",
+        "time": "09:00",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Søn 6. juni – Bømoen Leir – 1 ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "4f02c63084fdd1764705ee99": {
+      "changeId": "4f02c63084fdd1764705ee99",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "10094fbde7882b80",
+        "dateIso": "2027-06-11",
+        "dateLabel": "2027-06-11",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Trond Mohn Games 2027: Fredag",
         "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
       }
     }

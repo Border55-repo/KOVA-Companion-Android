@@ -7,10 +7,10 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T01:40:28+01:00",
-  "checkedAt": "2026-11-29T01:40:28+01:00",
+  "updatedAt": "2026-11-29T02:00:36+01:00",
+  "checkedAt": "2026-11-29T02:00:36+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 210,
+  "eventCount": 215,
   "changes": {
     "added": 5,
     "removed": 0,
@@ -1296,6 +1296,42 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     },
     {
+      "id": "40afebd8590957e8",
+      "dateIso": "2027-06-04",
+      "dateLabel": "2027-06-04",
+      "time": "17:30",
+      "type": "Ambulansevakt",
+      "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Fre 4. juni – Øvre Granvin (stå i ro) – 1 ambulanse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "d9c7176703472d93",
+      "dateIso": "2027-06-05",
+      "dateLabel": "2027-06-05",
+      "time": "09:30",
+      "type": "Ambulansevakt",
+      "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Herrerittet Bergen–Voss – 2 ambulanser",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "bcfb9126f3f34236",
+      "dateIso": "2027-06-05",
+      "dateLabel": "2027-06-05",
+      "time": "11:00",
+      "type": "Ambulansevakt",
+      "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Damerittet Norheimsund–Voss – 2 ambulanser",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "412331a1a6e4f2d4",
+      "dateIso": "2027-06-06",
+      "dateLabel": "2027-06-06",
+      "time": "09:00",
+      "type": "Ambulansevakt",
+      "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Søn 6. juni – Bømoen Leir – 1 ambulanse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
       "id": "1277f752fa0daaf7",
       "dateIso": "2027-06-07",
       "dateLabel": "2027-06-07",
@@ -1311,6 +1347,15 @@
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "Bergen Travpark 2027: V65",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "10094fbde7882b80",
+      "dateIso": "2027-06-11",
+      "dateLabel": "2027-06-11",
+      "time": "15:00",
+      "type": "Sanitetsvakt",
+      "description": "Trond Mohn Games 2027: Fredag",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     },
     {

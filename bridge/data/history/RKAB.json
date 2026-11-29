@@ -2,6 +2,81 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "044427ac7cf535e7ded3bd9f",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "40afebd8590957e8",
+        "dateIso": "2027-06-04",
+        "dateLabel": "2027-06-04",
+        "time": "17:30",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Fre 4. juni – Øvre Granvin (stå i ro) – 1 ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "a02edf8b759b6a3960d24b1e",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d9c7176703472d93",
+        "dateIso": "2027-06-05",
+        "dateLabel": "2027-06-05",
+        "time": "09:30",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Herrerittet Bergen–Voss – 2 ambulanser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "e60bef0e575de80e85742d1e",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "bcfb9126f3f34236",
+        "dateIso": "2027-06-05",
+        "dateLabel": "2027-06-05",
+        "time": "11:00",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Lør 5. juni – Damerittet Norheimsund–Voss – 2 ambulanser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "67eb9bc94daed4a8a7d7b338",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "412331a1a6e4f2d4",
+        "dateIso": "2027-06-06",
+        "dateLabel": "2027-06-06",
+        "time": "09:00",
+        "type": "Ambulansevakt",
+        "description": "KRITISK – MÅ BEMANNES: Voss sykkelritt 2027: KRITISK Søn 6. juni – Bømoen Leir – 1 ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "4f02c63084fdd1764705ee99",
+      "observedAt": "2026-11-29T02:00:36+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "10094fbde7882b80",
+        "dateIso": "2027-06-11",
+        "dateLabel": "2027-06-11",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Trond Mohn Games 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "bb9e1bce032ad4984402e3b8",
       "observedAt": "2026-11-29T01:40:28+01:00",
       "organization": "RKAB",
@@ -2873,5 +2948,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T01:40:28+01:00"
+  "updatedAt": "2026-11-29T02:00:36+01:00"
 }
