@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4dc8339de5873290f7c39fa6",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "8f85765a844589a3",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Show Disney on ice: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "19727028652e671312de4a09",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "b6dda351e0cc1142",
+        "dateIso": "2027-02-05",
+        "dateLabel": "2027-02-05",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Show Disney on ice: Unity arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "16ff76af69dfd8af3b1ee0ae",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "d1bbde84db16d4c7",
+        "dateIso": "2027-02-06",
+        "dateLabel": "2027-02-06",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Show Disney on ice: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "051c5e9fbdd680d827d5f939",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "8af1215009db527d",
+        "dateIso": "2027-02-07",
+        "dateLabel": "2027-02-07",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Show Disney on ice: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "61bb2831b0b7034b0a4ad6c4",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "10f8c7609adaf223",
+        "dateIso": "2027-02-18",
+        "dateLabel": "2027-02-18",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Wenche Myhre: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "30282096e722e3f7c1883693",
+      "observedAt": "2026-11-29T22:11:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "bb2ef6c75ca12173",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Wenche Myhre: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "5ccf8da30d08a1120c6f1947",
       "observedAt": "2026-11-29T21:56:31+01:00",
       "organization": "BærumRKH",
@@ -1646,5 +1736,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T21:56:31+01:00"
+  "updatedAt": "2026-11-29T22:11:30+01:00"
 }
