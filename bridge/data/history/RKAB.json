@@ -2,6 +2,81 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bb9e1bce032ad4984402e3b8",
+      "observedAt": "2026-11-29T01:40:28+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c6fd35b2e0e3c08d",
+        "dateIso": "2026-12-24",
+        "dateLabel": "2026-12-24",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – Julaften 24. desember 2026 (ikke bekreftet): INTERESSEPÅMELDING 24. des – ikke bekreftet, fordeles 17. des",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "c84e7c18fcecc3ff19dc040f",
+      "observedAt": "2026-11-29T01:40:28+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "167e93fb4e75ee7b",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – Nyttårsaften 31. desember 2026 (ikke bekreftet): INTERESSEPÅMELDING 31. des – ikke bekreftet, fordeles 17. des",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "25140ad9ec9dfa40ac4dbbca",
+      "observedAt": "2026-11-29T01:40:28+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "1aa617b4090c6427",
+        "dateIso": "2027-05-17",
+        "dateLabel": "2027-05-17",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – 17. mai 2027 (ikke bekreftet): INTERESSEPÅMELDING 17. mai – ikke bekreftet, fordeles 7. mai",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "e9a7e9745ff098f8d8848de7",
+      "observedAt": "2026-11-29T01:40:28+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "2acde0e0e9281fac",
+        "dateIso": "2027-07-15",
+        "dateLabel": "2027-07-15",
+        "time": "00:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – Tysnesfest 2027 (ikke bekreftet): INTERESSEPÅMELDING Tysnesfest – ikke bekreftet, fordeles 5. juli",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "0a51d1d846e7b5146b060409",
+      "observedAt": "2026-11-29T01:40:28+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "eb42d1973e892ad6",
+        "dateIso": "2027-07-22",
+        "dateLabel": "2027-07-22",
+        "time": "00:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – Utkant 2027 (ikke bekreftet): INTERESSEPÅMELDING Utkant – ikke bekreftet, fordeles 12. juli",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "28c2032ed30f37020881c6ad",
       "observedAt": "2026-11-29T01:20:33+01:00",
       "organization": "RKAB",
@@ -2798,5 +2873,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T01:20:33+01:00"
+  "updatedAt": "2026-11-29T01:40:28+01:00"
 }
