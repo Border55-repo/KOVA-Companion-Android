@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6ffa570761fd2451e5118b86",
+      "observedAt": "2026-11-29T12:15:35+01:00",
+      "organization": "AskerRKH",
+      "kind": "added",
+      "event": {
+        "id": "0ccb663f8b5c7ebd",
+        "dateIso": "2026-12-01",
+        "dateLabel": "2026-12-01",
+        "time": "18:00",
+        "type": "Dugnad",
+        "description": "Dugnad Låven: Opprydding etter maling",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
+      "changeId": "7e9c483e6f24276aee6564f7",
+      "observedAt": "2026-11-29T12:15:35+01:00",
+      "organization": "AskerRKH",
+      "kind": "added",
+      "event": {
+        "id": "4f6604c3c223c341",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "18:00",
+        "type": "Dugnad",
+        "description": "Dugnad Låven: Opprydning etter maling",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "c5dcea6221eff1d33005ddcd",
       "observedAt": "2026-11-25T00:06:32+01:00",
       "organization": "AskerRKH",
@@ -545,5 +575,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-25T00:06:32+01:00"
+  "updatedAt": "2026-11-29T12:15:35+01:00"
 }

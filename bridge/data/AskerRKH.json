@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-25T00:06:32+01:00",
-  "checkedAt": "2026-11-29T12:00:39+01:00",
+  "updatedAt": "2026-11-29T12:15:35+01:00",
+  "checkedAt": "2026-11-29T12:15:35+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH",
-  "eventCount": 28,
+  "eventCount": 30,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 2,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -222,6 +222,24 @@
       "time": "09:00",
       "type": "Sanitetsvakt",
       "description": "NM i bane : Velodromen",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "0ccb663f8b5c7ebd",
+      "dateIso": "2026-12-01",
+      "dateLabel": "2026-12-01",
+      "time": "18:00",
+      "type": "Dugnad",
+      "description": "Dugnad Låven: Opprydding etter maling",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "4f6604c3c223c341",
+      "dateIso": "2026-12-02",
+      "dateLabel": "2026-12-02",
+      "time": "18:00",
+      "type": "Dugnad",
+      "description": "Dugnad Låven: Opprydning etter maling",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
     },
     {
