@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "56d059b457d3af0303d23ca8",
+      "observedAt": "2026-11-29T19:00:39+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "3e796a3ba9618005",
+        "dateIso": "2027-01-21",
+        "dateLabel": "2027-01-21",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Thorbjørn Fosse, leder Hordaland røde kors kommer for å snakke om råd/styre arbeid",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
+      "changeId": "ddc58b21ebdd23bdc9aff641",
+      "observedAt": "2026-11-29T19:00:39+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b757f474eaf7d3c2",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Oppstarts korpskveld vår: Thorbjørn Fosse, leder Hordaland røde kors kommer for å snakke om råd/styre arbeid",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "fba5d894893b760520d5c954",
       "observedAt": "2026-11-29T16:00:38+01:00",
       "organization": "SRKH",
@@ -908,5 +938,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T16:00:38+01:00"
+  "updatedAt": "2026-11-29T19:00:39+01:00"
 }
