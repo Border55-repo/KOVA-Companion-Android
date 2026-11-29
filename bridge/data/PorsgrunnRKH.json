@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-27T00:10:54+01:00",
-  "checkedAt": "2026-11-29T11:20:36+01:00",
+  "updatedAt": "2026-11-29T11:40:31+01:00",
+  "checkedAt": "2026-11-29T11:40:31+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH",
-  "eventCount": 26,
+  "eventCount": 28,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 2,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -171,6 +171,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
     },
     {
+      "id": "e20116cbe263de53",
+      "dateIso": "2026-10-29",
+      "dateLabel": "2026-10-29",
+      "time": "15:30",
+      "type": "Øvelse",
+      "description": "Øvelse NØP: Norge øver Porsgrunn",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+    },
+    {
       "id": "b13840a81d50e825",
       "dateIso": "2026-11-01",
       "dateLabel": "2026-11-01",
@@ -204,6 +213,15 @@
       "time": "18:00",
       "type": "Aktivitet",
       "description": "Korpsmøte / evaluering av SiT 4 år / bekledning:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+    },
+    {
+      "id": "e0a77ce27bb222cb",
+      "dateIso": "2026-11-29",
+      "dateLabel": "2026-11-29",
+      "time": "10:00",
+      "type": "Eksterne kurs",
+      "description": "Førstehjelpskurs - Haukelifjell skisenter: Haukelifjellskisenter",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
     },
     {

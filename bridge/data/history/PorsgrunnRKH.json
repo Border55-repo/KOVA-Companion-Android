@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1b98b47402d6476e02dfeec9",
+      "observedAt": "2026-11-29T11:40:31+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "e20116cbe263de53",
+        "dateIso": "2026-10-29",
+        "dateLabel": "2026-10-29",
+        "time": "15:30",
+        "type": "Øvelse",
+        "description": "Øvelse NØP: Norge øver Porsgrunn",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "9c61f1f59c6054772840985e",
+      "observedAt": "2026-11-29T11:40:31+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "e0a77ce27bb222cb",
+        "dateIso": "2026-11-29",
+        "dateLabel": "2026-11-29",
+        "time": "10:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs - Haukelifjell skisenter: Haukelifjellskisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "e6e1c3ec22ab1a08bd9f5332",
       "observedAt": "2026-11-27T00:10:54+01:00",
       "organization": "PorsgrunnRKH",
@@ -464,5 +494,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-27T00:10:54+01:00"
+  "updatedAt": "2026-11-29T11:40:31+01:00"
 }
