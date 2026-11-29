@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T00:00:34+01:00",
-  "checkedAt": "2026-11-29T23:56:26+01:00",
+  "updatedAt": "2026-11-30T00:01:35+01:00",
+  "checkedAt": "2026-11-30T00:01:35+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 143,
+  "eventCount": 142,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0978898c73fe9444",
-      "dateIso": "2026-09-01",
-      "dateLabel": "2026-09-01",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Blødninger",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "9149bbd18f75d75c",
       "dateIso": "2026-09-02",

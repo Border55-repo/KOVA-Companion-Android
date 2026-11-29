@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-27T00:16:01+01:00",
-  "checkedAt": "2026-11-29T23:41:33+01:00",
+  "updatedAt": "2026-11-30T00:01:43+01:00",
+  "checkedAt": "2026-11-30T00:01:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH",
-  "eventCount": 56,
+  "eventCount": 54,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "b4338d2c7fdebe20",
-      "dateIso": "2026-09-01",
-      "dateLabel": "2026-09-01",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskveld : Korpskveld - Søksøvelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-    },
-    {
-      "id": "72f0526c90f0e45a",
-      "dateIso": "2026-09-01",
-      "dateLabel": "2026-09-01",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Ski+Enebakk Korpskvelder: Søk og redning",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-    },
     {
       "id": "9c059ff17b10ab81",
       "dateIso": "2026-09-02",

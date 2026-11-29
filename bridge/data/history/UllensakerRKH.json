@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "61f1292993c69ed56f6776fe",
+      "observedAt": "2026-11-30T00:01:35+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0978898c73fe9444",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Blødninger",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "6a4a9aa33e373a2a662b6e6c",
       "observedAt": "2026-11-29T00:00:34+01:00",
       "organization": "UllensakerRKH",
@@ -2402,5 +2417,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:00:34+01:00"
+  "updatedAt": "2026-11-30T00:01:35+01:00"
 }
