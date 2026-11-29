@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T22:26:29+01:00",
-  "checkedAt": "2026-11-29T22:26:29+01:00",
+  "updatedAt": "2026-11-29T22:41:36+01:00",
+  "checkedAt": "2026-11-29T22:41:36+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH",
-  "eventCount": 97,
+  "eventCount": 102,
   "changes": {
-    "added": 6,
+    "added": 5,
     "removed": 0,
-    "changed": 0
+    "changed": 5
   },
   "events": [
     {
@@ -558,12 +558,30 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
+      "id": "a0fead0603f28f7f",
+      "dateIso": "2027-01-09",
+      "dateLabel": "2027-01-09",
+      "time": "08:00",
+      "type": "Sanitetsvakt",
+      "description": "Snarøya Vintercup 2027: Unity Arena",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
       "id": "abf4416e276cefef",
       "dateIso": "2027-01-09",
       "dateLabel": "2027-01-09",
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "RK34: Supplering for OUS: Ordinær OUS vakt",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
+      "id": "23ac16b879746117",
+      "dateIso": "2027-01-10",
+      "dateLabel": "2027-01-10",
+      "time": "08:00",
+      "type": "Sanitetsvakt",
+      "description": "Snarøya Vintercup 2027: Unity Arena",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
@@ -675,48 +693,48 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
-      "id": "915b37e94944ff9c",
+      "id": "29e49c4663c831b5",
       "dateIso": "2027-02-11",
       "dateLabel": "2027-02-11",
       "time": "08:00",
       "type": "Sanitetsvakt",
-      "description": "Brolier: Opprigg Broiler",
+      "description": "Konsert: Brolier: Opprigg",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
-      "id": "cfb579dd45054d63",
+      "id": "165ce7171e6d4fd2",
       "dateIso": "2027-02-12",
       "dateLabel": "2027-02-12",
       "time": "08:00",
       "type": "Sanitetsvakt",
-      "description": "Brolier: Opprigg Broiler",
+      "description": "Konsert: Brolier: Opprigg",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
-      "id": "bbd6a117f304e590",
+      "id": "2b62025de783aeca",
       "dateIso": "2027-02-13",
       "dateLabel": "2027-02-13",
       "time": "08:00",
       "type": "Sanitetsvakt",
-      "description": "Brolier: Opprigg Broiler",
+      "description": "Konsert: Brolier: Opprigg",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
-      "id": "943ea08c9fb4b5a5",
+      "id": "a53a22ea4fddcbdc",
       "dateIso": "2027-02-13",
       "dateLabel": "2027-02-13",
       "time": "17:00",
       "type": "Sanitetsvakt",
-      "description": "Brolier: Unity Arena",
+      "description": "Konsert: Brolier: Unity Arena",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
-      "id": "1a8bd3565869937f",
+      "id": "97401e00374440a7",
       "dateIso": "2027-02-14",
       "dateLabel": "2027-02-14",
       "time": "08:00",
       "type": "Sanitetsvakt",
-      "description": "Brolier: Nedrigg Broiler",
+      "description": "Konsert: Brolier: Nedrigg",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
@@ -837,6 +855,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
+      "id": "416829e124a833bc",
+      "dateIso": "2027-05-08",
+      "dateLabel": "2027-05-08",
+      "time": "17:00",
+      "type": "Sanitetsvakt",
+      "description": "Konsert: Sombr: Unity Arena",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
       "id": "3d9cd0578a1cb27e",
       "dateIso": "2027-05-19",
       "dateLabel": "2027-05-19",
@@ -873,6 +900,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {
+      "id": "b62c605563a6467f",
+      "dateIso": "2027-07-09",
+      "dateLabel": "2027-07-09",
+      "time": "17:00",
+      "type": "Sanitetsvakt",
+      "description": "Konsert: Nickelback: Unity Arena",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
       "id": "17a0fd14c51bbaa3",
       "dateIso": "2027-09-08",
       "dateLabel": "2027-09-08",
@@ -888,6 +924,15 @@
       "time": "18:00",
       "type": "Korpskveld",
       "description": "Korpskveld 2027: Info kommer.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
+      "id": "c227117bef38a0b9",
+      "dateIso": "2027-09-25",
+      "dateLabel": "2027-09-25",
+      "time": "10:30",
+      "type": "Sanitetsvakt",
+      "description": "Konsert: KPop Demon Hunters: Unity Arena",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     }
   ]
