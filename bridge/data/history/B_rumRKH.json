@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7c4d5f02ee7f659b002fff32",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "a3300e07055f2b56",
+        "dateIso": "2027-02-19",
+        "dateLabel": "2027-02-19",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Five Finger Death Punch: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "172ce66cb7535ddbd59870c7",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "770d310a7a33c5a2",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Teddy Swims: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "637debc17294b19b02b4c6fc",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "3cb9ec32509543e6",
+        "dateIso": "2027-03-13",
+        "dateLabel": "2027-03-13",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Årets hjemmesnekk: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "89e0e0b3034004ad09ad6ba7",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "3c5c398758f913b7",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert: Rush: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "9af89c36d68f89e8bd71ad62",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "6ed92ea69323201f",
+        "dateIso": "2027-04-27",
+        "dateLabel": "2027-04-27",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert: Clair Obscur Expedition 33: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "d664635def7dabdc51160ea7",
+      "observedAt": "2026-11-29T22:26:29+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "209ada1bd6609dd3",
+        "dateIso": "2027-04-28",
+        "dateLabel": "2027-04-28",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert: Chase Atlantic: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "4dc8339de5873290f7c39fa6",
       "observedAt": "2026-11-29T22:11:30+01:00",
       "organization": "BærumRKH",
@@ -1736,5 +1826,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T22:11:30+01:00"
+  "updatedAt": "2026-11-29T22:26:29+01:00"
 }
