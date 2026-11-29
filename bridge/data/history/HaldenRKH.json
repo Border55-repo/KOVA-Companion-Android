@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9fde838f006b80656e9bfcdc",
+      "observedAt": "2026-11-29T05:50:35+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "fd55a7898ad92f4d",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "Fagansvarlig møte: Fagansvarlig møte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "1206d0c44e972ca4b3ccc2f2",
+      "observedAt": "2026-11-29T05:50:35+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e28d9d2101e9473c",
+        "dateIso": "2026-12-01",
+        "dateLabel": "2026-12-01",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "Fagansvarlig møte: Fagansvarlig møte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "d08428ba690cb018045ccc90",
       "observedAt": "2026-11-29T00:15:30+01:00",
       "organization": "HaldenRKH",
@@ -2492,5 +2522,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:15:30+01:00"
+  "updatedAt": "2026-11-29T05:50:35+01:00"
 }
