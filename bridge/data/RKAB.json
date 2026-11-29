@@ -7,10 +7,10 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T13:40:29+01:00",
-  "checkedAt": "2026-11-29T23:56:30+01:00",
+  "updatedAt": "2026-11-30T00:16:28+01:00",
+  "checkedAt": "2026-11-30T00:16:28+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 217,
+  "eventCount": 218,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -1965,6 +1965,15 @@
       "id": "3878f17a7748f9cc",
       "dateIso": "2027-11-26",
       "dateLabel": "2027-11-26",
+      "time": "16:00",
+      "type": "Ambulansevakt",
+      "description": "AMK November 2027: #fordeles senere i turnus",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "1ded1a3f21fbe74e",
+      "dateIso": "2027-11-29",
+      "dateLabel": "2027-11-29",
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "AMK November 2027: #fordeles senere i turnus",

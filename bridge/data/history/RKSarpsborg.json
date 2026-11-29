@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "90335859ebd6808c3e38a133",
+      "observedAt": "2026-11-30T00:16:31+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "ea49a06ae867e334",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs: Hybi Østfold: Sarpsborg helsehus kl. 18:30-20:00. Velkomne til mat kl. 17:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "3318d8ca3d4f71d9adc0b7af",
+      "observedAt": "2026-11-30T00:16:31+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "6320c3e005fbd29f",
+        "dateIso": "2026-09-01",
+        "dateLabel": "2026-09-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpsmøte: HLR",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "01167f66193f72f53e3c4c9e",
       "observedAt": "2026-11-27T00:10:56+01:00",
       "organization": "RKSarpsborg",
@@ -1151,5 +1181,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-27T00:10:56+01:00"
+  "updatedAt": "2026-11-30T00:16:31+01:00"
 }
