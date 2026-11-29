@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T01:01:03+01:00",
+  "updatedAt": "2026-11-29T01:20:43+01:00",
   "sent": {
+    "e771bb83c4c5cccba3962f6c": "2026-11-29T01:20:43+01:00",
+    "4870d34ee0c961264e86da46": "2026-11-29T01:20:43+01:00",
+    "20eb975eeaa913847465c9b0": "2026-11-29T01:20:43+01:00",
+    "280355a3821ca965643be7c7": "2026-11-29T01:20:43+01:00",
+    "4a19840af2daac08143edd79": "2026-11-29T01:20:43+01:00",
+    "59c2f13d9fd4dfb0d0938e1c": "2026-11-29T01:20:43+01:00",
+    "03b909c843b290e6d186ba2b": "2026-11-29T01:20:43+01:00",
+    "b1cb082d260a45194f08fa4b": "2026-11-29T01:20:43+01:00",
+    "ff265213a88cde1d67a2f3a7": "2026-11-29T01:20:43+01:00",
+    "2ee975a81636e3ee78f3de46": "2026-11-29T01:20:43+01:00",
     "231f90d3c17197e18c46ef6b": "2026-11-29T01:01:03+01:00",
     "fefa30615f3f55310a2a7173": "2026-11-29T01:01:03+01:00",
     "095495d929d9f1af886bb407": "2026-11-29T01:01:03+01:00",
@@ -1991,169 +2001,9 @@
     "e596fd9acc588920255d80ea": "2026-09-23T19:32:11+02:00",
     "764fcdcaefa8930da106ff3f": "2026-09-23T18:06:38+02:00",
     "33a4d392f371d3306121f5b9": "2026-09-23T17:57:58+02:00",
-    "c239d9f1268d8e32acf22aae": "2026-09-23T15:40:06+02:00",
-    "9d8b40e816b9625250787e7d": "2026-09-23T15:40:06+02:00",
-    "05ea57aa5f5ce17153990e42": "2026-09-23T14:28:17+02:00",
-    "8f97be91a68e56e3337ca2d7": "2026-09-23T14:28:13+02:00",
-    "7c61bc020714a5a2239f8379": "2026-09-23T13:50:35+02:00",
-    "3a13e593ee80a4cffa620e50": "2026-09-23T13:36:00+02:00",
-    "e625240504ae60090b8ca961": "2026-09-23T10:53:34+02:00",
-    "45bf27472dda21c7e03cc429": "2026-09-23T10:21:10+02:00",
-    "a883f12a3754e755f9505e6a": "2026-09-23T09:48:42+02:00",
-    "da945dd1eefdd06b2777b944": "2026-09-23T09:48:42+02:00",
-    "97f1dea598f6682d8687fb8d": "2026-09-23T01:26:37+02:00"
+    "c239d9f1268d8e32acf22aae": "2026-09-23T15:40:06+02:00"
   },
   "pending": {
-    "e771bb83c4c5cccba3962f6c": {
-      "changeId": "e771bb83c4c5cccba3962f6c",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "1e61e60b90af6631",
-        "dateIso": "2027-08-05",
-        "dateLabel": "2027-08-05",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "4870d34ee0c961264e86da46": {
-      "changeId": "4870d34ee0c961264e86da46",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "a36776de3344c9ef",
-        "dateIso": "2027-08-14",
-        "dateLabel": "2027-08-14",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V75",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "20eb975eeaa913847465c9b0": {
-      "changeId": "20eb975eeaa913847465c9b0",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "46f4cac314abe307",
-        "dateIso": "2027-08-23",
-        "dateLabel": "2027-08-23",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "280355a3821ca965643be7c7": {
-      "changeId": "280355a3821ca965643be7c7",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "b4203a9b948ec5af",
-        "dateIso": "2027-09-04",
-        "dateLabel": "2027-09-04",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V75",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "4a19840af2daac08143edd79": {
-      "changeId": "4a19840af2daac08143edd79",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "6a3a7075f3bca849",
-        "dateIso": "2027-09-16",
-        "dateLabel": "2027-09-16",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "59c2f13d9fd4dfb0d0938e1c": {
-      "changeId": "59c2f13d9fd4dfb0d0938e1c",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "65216725248a4532",
-        "dateIso": "2027-09-26",
-        "dateLabel": "2027-09-26",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "03b909c843b290e6d186ba2b": {
-      "changeId": "03b909c843b290e6d186ba2b",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "397bcc8783fb252a",
-        "dateIso": "2027-10-07",
-        "dateLabel": "2027-10-07",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "b1cb082d260a45194f08fa4b": {
-      "changeId": "b1cb082d260a45194f08fa4b",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "56d8cd3574a0dfca",
-        "dateIso": "2027-10-16",
-        "dateLabel": "2027-10-16",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V75",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "ff265213a88cde1d67a2f3a7": {
-      "changeId": "ff265213a88cde1d67a2f3a7",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "a2e19babe239b45e",
-        "dateIso": "2027-10-29",
-        "dateLabel": "2027-10-29",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "2ee975a81636e3ee78f3de46": {
-      "changeId": "2ee975a81636e3ee78f3de46",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "dd7266049fa75a8c",
-        "dateIso": "2027-11-11",
-        "dateLabel": "2027-11-11",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
     "430a6558ba35eb0fcc50d554": {
       "changeId": "430a6558ba35eb0fcc50d554",
       "observedAt": "2026-11-29T00:45:31+01:00",
@@ -2421,6 +2271,1296 @@
         "time": "16:00",
         "type": "Ambulansevakt",
         "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "28c2032ed30f37020881c6ad": {
+      "changeId": "28c2032ed30f37020881c6ad",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "345a74562e83211c",
+        "dateIso": "2027-02-01",
+        "dateLabel": "2027-02-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f70040997b1b33904fb9fbaa": {
+      "changeId": "f70040997b1b33904fb9fbaa",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "48a6806d13189bd4",
+        "dateIso": "2027-02-05",
+        "dateLabel": "2027-02-05",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "bf1f37e1dd5ad56ece52204a": {
+      "changeId": "bf1f37e1dd5ad56ece52204a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "bf1f53c17b2a71b6",
+        "dateIso": "2027-02-08",
+        "dateLabel": "2027-02-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f82f43f2df449cd53fb25fe2": {
+      "changeId": "f82f43f2df449cd53fb25fe2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "13797fd3bc7291a4",
+        "dateIso": "2027-02-12",
+        "dateLabel": "2027-02-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "c7ab019534bba954af41043c": {
+      "changeId": "c7ab019534bba954af41043c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d74fc1687c4f3891",
+        "dateIso": "2027-02-15",
+        "dateLabel": "2027-02-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "ba1a0c2e11a6ee31e95c59d3": {
+      "changeId": "ba1a0c2e11a6ee31e95c59d3",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3006929a1a2700d6",
+        "dateIso": "2027-02-19",
+        "dateLabel": "2027-02-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "7506f766f1562dec16d692d9": {
+      "changeId": "7506f766f1562dec16d692d9",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "7d0ccbd9598bdb88",
+        "dateIso": "2027-02-22",
+        "dateLabel": "2027-02-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "0b43ef0f20795258f4fd63dc": {
+      "changeId": "0b43ef0f20795258f4fd63dc",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "240ee0a22e38217b",
+        "dateIso": "2027-02-26",
+        "dateLabel": "2027-02-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Februar 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "a15942b742840770d50f5669": {
+      "changeId": "a15942b742840770d50f5669",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "88c55c845a56b839",
+        "dateIso": "2027-03-01",
+        "dateLabel": "2027-03-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "54c188268b374f0b004ec6d5": {
+      "changeId": "54c188268b374f0b004ec6d5",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "9a9f6458c0d17f8a",
+        "dateIso": "2027-03-05",
+        "dateLabel": "2027-03-05",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "569b2378b05cb1ce27d5e5b7": {
+      "changeId": "569b2378b05cb1ce27d5e5b7",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "933e7f0613a2d109",
+        "dateIso": "2027-03-08",
+        "dateLabel": "2027-03-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "7a8b2f6e1b59197e6120f244": {
+      "changeId": "7a8b2f6e1b59197e6120f244",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "e979a07ac930a015",
+        "dateIso": "2027-03-12",
+        "dateLabel": "2027-03-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "277ccf9d31de55e37c1564d1": {
+      "changeId": "277ccf9d31de55e37c1564d1",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3d904889143d5479",
+        "dateIso": "2027-03-15",
+        "dateLabel": "2027-03-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "9652c317f78a0abcfbb99718": {
+      "changeId": "9652c317f78a0abcfbb99718",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "b8f0d488b193eb56",
+        "dateIso": "2027-03-19",
+        "dateLabel": "2027-03-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "99e6ef55aa53cf6417a13f4b": {
+      "changeId": "99e6ef55aa53cf6417a13f4b",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f4b94e10446a6db6",
+        "dateIso": "2027-03-22",
+        "dateLabel": "2027-03-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "6c0e27af98dc1d5b928bd668": {
+      "changeId": "6c0e27af98dc1d5b928bd668",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "9b3b9778427ee8b8",
+        "dateIso": "2027-03-26",
+        "dateLabel": "2027-03-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f78f9afb6f0ca4c9c42855c2": {
+      "changeId": "f78f9afb6f0ca4c9c42855c2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "167aa07466784af8",
+        "dateIso": "2027-03-29",
+        "dateLabel": "2027-03-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mars 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "bafbef7c2a4987d6c008edcb": {
+      "changeId": "bafbef7c2a4987d6c008edcb",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "5eaba50b02c7e42b",
+        "dateIso": "2027-04-02",
+        "dateLabel": "2027-04-02",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "2085e866e88aab4ca1a6c082": {
+      "changeId": "2085e866e88aab4ca1a6c082",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "59587aeefa8faf1a",
+        "dateIso": "2027-04-05",
+        "dateLabel": "2027-04-05",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "b9e5a4102c4fdc1bc439544a": {
+      "changeId": "b9e5a4102c4fdc1bc439544a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "381d8318f3d5d1bf",
+        "dateIso": "2027-04-09",
+        "dateLabel": "2027-04-09",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "29164e5433e0ccf1432a6998": {
+      "changeId": "29164e5433e0ccf1432a6998",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "2ca04f17bce0d39a",
+        "dateIso": "2027-04-12",
+        "dateLabel": "2027-04-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "7ab36ff8b457e27d0c64eb28": {
+      "changeId": "7ab36ff8b457e27d0c64eb28",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8d9265a38d962042",
+        "dateIso": "2027-04-16",
+        "dateLabel": "2027-04-16",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "198932595fe79436374f07fe": {
+      "changeId": "198932595fe79436374f07fe",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8fba79df3b12ce7e",
+        "dateIso": "2027-04-19",
+        "dateLabel": "2027-04-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "9a6720ce0c1b914f5a0de59e": {
+      "changeId": "9a6720ce0c1b914f5a0de59e",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "acad5d84dc2f62d5",
+        "dateIso": "2027-04-23",
+        "dateLabel": "2027-04-23",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "0cec617f008b54de58180b9a": {
+      "changeId": "0cec617f008b54de58180b9a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4570e58c71ac5551",
+        "dateIso": "2027-04-26",
+        "dateLabel": "2027-04-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "46488b42ab0e7e9e9feb54ec": {
+      "changeId": "46488b42ab0e7e9e9feb54ec",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "2899b24bdcce7ca8",
+        "dateIso": "2027-04-30",
+        "dateLabel": "2027-04-30",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK April 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1597977e0c16fe349e778421": {
+      "changeId": "1597977e0c16fe349e778421",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "16b7fa41b86fecc2",
+        "dateIso": "2027-05-03",
+        "dateLabel": "2027-05-03",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "a67fde747910308ff413315c": {
+      "changeId": "a67fde747910308ff413315c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "10bca754bb231822",
+        "dateIso": "2027-05-07",
+        "dateLabel": "2027-05-07",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "30ca6b8d9a57fe1dd646592a": {
+      "changeId": "30ca6b8d9a57fe1dd646592a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "734e362300d4e252",
+        "dateIso": "2027-05-10",
+        "dateLabel": "2027-05-10",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f24700209ae2f9cc053525fb": {
+      "changeId": "f24700209ae2f9cc053525fb",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "5d54f69801ad75ab",
+        "dateIso": "2027-05-14",
+        "dateLabel": "2027-05-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1a3e9337c63c29e8ae485113": {
+      "changeId": "1a3e9337c63c29e8ae485113",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "bd63a5a967a44977",
+        "dateIso": "2027-05-17",
+        "dateLabel": "2027-05-17",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "509c1318919d794fa8fced46": {
+      "changeId": "509c1318919d794fa8fced46",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "399061aae5088441",
+        "dateIso": "2027-05-21",
+        "dateLabel": "2027-05-21",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f4cfcadf1abfe355dfebf965": {
+      "changeId": "f4cfcadf1abfe355dfebf965",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "b6ca95ec924d38b1",
+        "dateIso": "2027-05-24",
+        "dateLabel": "2027-05-24",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "25bafcf3262c3e200dba98d9": {
+      "changeId": "25bafcf3262c3e200dba98d9",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "00aabb929264e131",
+        "dateIso": "2027-05-28",
+        "dateLabel": "2027-05-28",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "6e030023e59541b2ffbe4704": {
+      "changeId": "6e030023e59541b2ffbe4704",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c0df8cd5b45cae56",
+        "dateIso": "2027-05-31",
+        "dateLabel": "2027-05-31",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Mai 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "047cbdf42b9eab2f646d8ea2": {
+      "changeId": "047cbdf42b9eab2f646d8ea2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "2d63c6d4853dcc5c",
+        "dateIso": "2027-06-04",
+        "dateLabel": "2027-06-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "41a6c0d2c3a73b55ff9cb6d3": {
+      "changeId": "41a6c0d2c3a73b55ff9cb6d3",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "1277f752fa0daaf7",
+        "dateIso": "2027-06-07",
+        "dateLabel": "2027-06-07",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "61291087c4ef37adc5bf47a7": {
+      "changeId": "61291087c4ef37adc5bf47a7",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f46cba0ee4501727",
+        "dateIso": "2027-06-11",
+        "dateLabel": "2027-06-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "a7de52f0f823b9754c62e980": {
+      "changeId": "a7de52f0f823b9754c62e980",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "877db5d0a212753c",
+        "dateIso": "2027-06-14",
+        "dateLabel": "2027-06-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "d63c4811fe96c70441e8387a": {
+      "changeId": "d63c4811fe96c70441e8387a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "31387c37117abc26",
+        "dateIso": "2027-06-18",
+        "dateLabel": "2027-06-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "7f3ee06dfd4b295ccee03bc8": {
+      "changeId": "7f3ee06dfd4b295ccee03bc8",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "ed687aaaa56610f8",
+        "dateIso": "2027-06-21",
+        "dateLabel": "2027-06-21",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "fb289f8f4901b09ebb59f401": {
+      "changeId": "fb289f8f4901b09ebb59f401",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c59e620c0304fa2b",
+        "dateIso": "2027-06-25",
+        "dateLabel": "2027-06-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "83269489e2962bfa6219e49c": {
+      "changeId": "83269489e2962bfa6219e49c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "0e3a5397b5a17b1d",
+        "dateIso": "2027-06-28",
+        "dateLabel": "2027-06-28",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juni 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "2444fd770a7a06af9f66b7c4": {
+      "changeId": "2444fd770a7a06af9f66b7c4",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "29d0a4c6b0fa4366",
+        "dateIso": "2027-07-02",
+        "dateLabel": "2027-07-02",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "71dd7557108c2f0fa8bab58d": {
+      "changeId": "71dd7557108c2f0fa8bab58d",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "67b078eea540c8da",
+        "dateIso": "2027-07-05",
+        "dateLabel": "2027-07-05",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "8091123c231f60b93214cadf": {
+      "changeId": "8091123c231f60b93214cadf",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f0593492ecbd1c62",
+        "dateIso": "2027-07-09",
+        "dateLabel": "2027-07-09",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "a1b73ac71f368b69ce03f105": {
+      "changeId": "a1b73ac71f368b69ce03f105",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "79b76307dc61bd30",
+        "dateIso": "2027-07-12",
+        "dateLabel": "2027-07-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "75d40dd6078c7ecec0e1605d": {
+      "changeId": "75d40dd6078c7ecec0e1605d",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c6185b99de3ba130",
+        "dateIso": "2027-07-16",
+        "dateLabel": "2027-07-16",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "41b54d5624abff88a9a9080d": {
+      "changeId": "41b54d5624abff88a9a9080d",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4bfa632277cac672",
+        "dateIso": "2027-07-19",
+        "dateLabel": "2027-07-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "c6c4baadaab0a55e2b4b81c7": {
+      "changeId": "c6c4baadaab0a55e2b4b81c7",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "16669d253269dcf2",
+        "dateIso": "2027-07-23",
+        "dateLabel": "2027-07-23",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "70002697809f641822ab6aa4": {
+      "changeId": "70002697809f641822ab6aa4",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8e41e8001d41890c",
+        "dateIso": "2027-07-26",
+        "dateLabel": "2027-07-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "2e94298b85c7c510a8d7f157": {
+      "changeId": "2e94298b85c7c510a8d7f157",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "6393c87a139926fc",
+        "dateIso": "2027-07-30",
+        "dateLabel": "2027-07-30",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Juli 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "88e944d03126f01f111e3c5c": {
+      "changeId": "88e944d03126f01f111e3c5c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "9d20d797a01ccf34",
+        "dateIso": "2027-08-02",
+        "dateLabel": "2027-08-02",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "ea6de3a300fde407b5720e21": {
+      "changeId": "ea6de3a300fde407b5720e21",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "7dd538ec04bc2fb1",
+        "dateIso": "2027-08-06",
+        "dateLabel": "2027-08-06",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "03b932df2858b4434c120a49": {
+      "changeId": "03b932df2858b4434c120a49",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "0e0901ac0c82b09d",
+        "dateIso": "2027-08-09",
+        "dateLabel": "2027-08-09",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "5e437b83cfe3f9fb3dba5a0f": {
+      "changeId": "5e437b83cfe3f9fb3dba5a0f",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "945cde64b79d51c9",
+        "dateIso": "2027-08-13",
+        "dateLabel": "2027-08-13",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "d8edc05480db3d5598d41f5f": {
+      "changeId": "d8edc05480db3d5598d41f5f",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4782acc777e5c3f3",
+        "dateIso": "2027-08-16",
+        "dateLabel": "2027-08-16",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "eb6333d87d921c4b49c18ea2": {
+      "changeId": "eb6333d87d921c4b49c18ea2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "eedf07ed54908814",
+        "dateIso": "2027-08-20",
+        "dateLabel": "2027-08-20",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "0d19dad68db08d4c6baf0098": {
+      "changeId": "0d19dad68db08d4c6baf0098",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "cd439b777585cb3a",
+        "dateIso": "2027-08-23",
+        "dateLabel": "2027-08-23",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "b424402cfcfc6f034a1762c2": {
+      "changeId": "b424402cfcfc6f034a1762c2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "e83c9be34dc05989",
+        "dateIso": "2027-08-27",
+        "dateLabel": "2027-08-27",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "879271af6aac53be5f282c7d": {
+      "changeId": "879271af6aac53be5f282c7d",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3f49d28db76d59aa",
+        "dateIso": "2027-08-30",
+        "dateLabel": "2027-08-30",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK August 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "385bbaa85188dcc92d1231fa": {
+      "changeId": "385bbaa85188dcc92d1231fa",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c0f647380c12f239",
+        "dateIso": "2027-09-03",
+        "dateLabel": "2027-09-03",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "917203ebf8887735675d26c9": {
+      "changeId": "917203ebf8887735675d26c9",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "fed392b26ba061a5",
+        "dateIso": "2027-09-06",
+        "dateLabel": "2027-09-06",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1a258f92bf718274447e9676": {
+      "changeId": "1a258f92bf718274447e9676",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "cd07fdb78b187ca1",
+        "dateIso": "2027-09-10",
+        "dateLabel": "2027-09-10",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "e4c9d5fb7a57f70ccb1b9a4d": {
+      "changeId": "e4c9d5fb7a57f70ccb1b9a4d",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f31bf68216a67c15",
+        "dateIso": "2027-09-13",
+        "dateLabel": "2027-09-13",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "647fab8e3343b74339284436": {
+      "changeId": "647fab8e3343b74339284436",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "56b5f1ed80e77a98",
+        "dateIso": "2027-09-17",
+        "dateLabel": "2027-09-17",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "12f4a4e0b0d6221ec8e2ddfd": {
+      "changeId": "12f4a4e0b0d6221ec8e2ddfd",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "80dd926d23170dfc",
+        "dateIso": "2027-09-20",
+        "dateLabel": "2027-09-20",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "b6bedde84c9645c98a05e679": {
+      "changeId": "b6bedde84c9645c98a05e679",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8d9083511991665c",
+        "dateIso": "2027-09-24",
+        "dateLabel": "2027-09-24",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "37e4adacaa25150a0b4b4d66": {
+      "changeId": "37e4adacaa25150a0b4b4d66",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8f2b34bbbb6fcc36",
+        "dateIso": "2027-09-27",
+        "dateLabel": "2027-09-27",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK September 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f2536c640f48dce18e574bd8": {
+      "changeId": "f2536c640f48dce18e574bd8",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "adde500f73e9b195",
+        "dateIso": "2027-10-01",
+        "dateLabel": "2027-10-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "3f45680869b8892bd2d19082": {
+      "changeId": "3f45680869b8892bd2d19082",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "ee97c1f7ac9e3d12",
+        "dateIso": "2027-10-04",
+        "dateLabel": "2027-10-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "40a24ac56178ba304860b678": {
+      "changeId": "40a24ac56178ba304860b678",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "cc6442ef6825ea5b",
+        "dateIso": "2027-10-08",
+        "dateLabel": "2027-10-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f6e1d371c62cdc722f7b5d9c": {
+      "changeId": "f6e1d371c62cdc722f7b5d9c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f7d86d0e355585b4",
+        "dateIso": "2027-10-11",
+        "dateLabel": "2027-10-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "37feb6702f330781bf01e10c": {
+      "changeId": "37feb6702f330781bf01e10c",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "0ea786ec9ab754ba",
+        "dateIso": "2027-10-15",
+        "dateLabel": "2027-10-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "70f75b6193183a6922571e9f": {
+      "changeId": "70f75b6193183a6922571e9f",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f28ebfd8111a73eb",
+        "dateIso": "2027-10-18",
+        "dateLabel": "2027-10-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "05e7d5ce354c2b35dadaccdb": {
+      "changeId": "05e7d5ce354c2b35dadaccdb",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "28afe530b6c2dc08",
+        "dateIso": "2027-10-22",
+        "dateLabel": "2027-10-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "475a9cc5371c6896b34d7429": {
+      "changeId": "475a9cc5371c6896b34d7429",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "452b47a5fbf32cc1",
+        "dateIso": "2027-10-25",
+        "dateLabel": "2027-10-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "02f7192ee988e1f682a4cde3": {
+      "changeId": "02f7192ee988e1f682a4cde3",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "96d91275a6008df7",
+        "dateIso": "2027-10-29",
+        "dateLabel": "2027-10-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Oktober 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "5fc24182d46bcd5f3d849d8a": {
+      "changeId": "5fc24182d46bcd5f3d849d8a",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "642499033b804ed5",
+        "dateIso": "2027-11-01",
+        "dateLabel": "2027-11-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "e25431709edacd42783f05a5": {
+      "changeId": "e25431709edacd42783f05a5",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "55e7036d0623693c",
+        "dateIso": "2027-11-05",
+        "dateLabel": "2027-11-05",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "cb1b5812aa276b46a4c813c7": {
+      "changeId": "cb1b5812aa276b46a4c813c7",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8608265cced8eff9",
+        "dateIso": "2027-11-08",
+        "dateLabel": "2027-11-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "d0481359b0fd5d898a73a2a2": {
+      "changeId": "d0481359b0fd5d898a73a2a2",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4623926e9ba1e93c",
+        "dateIso": "2027-11-12",
+        "dateLabel": "2027-11-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "52a7d87ced742eb82189fe77": {
+      "changeId": "52a7d87ced742eb82189fe77",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "e910733c1f3bcdd4",
+        "dateIso": "2027-11-15",
+        "dateLabel": "2027-11-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "41e55853ee79f73414178e42": {
+      "changeId": "41e55853ee79f73414178e42",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "040ead163c3d9ffe",
+        "dateIso": "2027-11-19",
+        "dateLabel": "2027-11-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "f2dacaf5dce0cfa29e765561": {
+      "changeId": "f2dacaf5dce0cfa29e765561",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "38c6741b5da70a9a",
+        "dateIso": "2027-11-22",
+        "dateLabel": "2027-11-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "2a01e1c2a3f3730c6da76568": {
+      "changeId": "2a01e1c2a3f3730c6da76568",
+      "observedAt": "2026-11-29T01:20:33+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3878f17a7748f9cc",
+        "dateIso": "2027-11-26",
+        "dateLabel": "2027-11-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK November 2027: #fordeles senere i turnus",
         "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
       }
     }
