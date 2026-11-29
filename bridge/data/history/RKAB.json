@@ -2,6 +2,261 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8ebbf2cb5ebff8901acaad94",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "64729db8bb1083ad",
+        "dateIso": "2026-12-04",
+        "dateLabel": "2026-12-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "1c74ce0df566d50833c72b96",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f6bfb275a5678b62",
+        "dateIso": "2026-12-07",
+        "dateLabel": "2026-12-07",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "d5c4eadcd5aa96e36c688b1a",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4e198287800bf7c1",
+        "dateIso": "2026-12-11",
+        "dateLabel": "2026-12-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "1f3e2a9bb03c38718b56a9d2",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "025e24e10f69dcf7",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "970f9d86a1bb76ebf9650302",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8842c5254859a1dc",
+        "dateIso": "2026-12-18",
+        "dateLabel": "2026-12-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "9efc69e46199eee5ad624321",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "dea68dec614b793b",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "cae5c790a32c22afdd1aaad4",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d749c0e23e32679f",
+        "dateIso": "2026-12-25",
+        "dateLabel": "2026-12-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "417df70768d868b396dc4855",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "7ccb3445ca6c54b7",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "d9c6ce5e0a4d5daf0bca2cdf",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4e4d1943edc629bd",
+        "dateIso": "2027-01-01",
+        "dateLabel": "2027-01-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "9acad19c268f125cd7923f53",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8a28385ed322c6f3",
+        "dateIso": "2027-01-04",
+        "dateLabel": "2027-01-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "50e6a29c6bd8ad8cfe0b0964",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c8182e143b980114",
+        "dateIso": "2027-01-08",
+        "dateLabel": "2027-01-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "6300b4d94be7169313cacde1",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "dc510d7c72357a4c",
+        "dateIso": "2027-01-11",
+        "dateLabel": "2027-01-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "1a8f91c45c92a79030dc4784",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "a8bc071eca75cc34",
+        "dateIso": "2027-01-15",
+        "dateLabel": "2027-01-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "7a497297ed2ad32fc125521d",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "838657f721bdc188",
+        "dateIso": "2027-01-18",
+        "dateLabel": "2027-01-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "8f57fefc9cc8978315b55333",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "6217775a771a7a1a",
+        "dateIso": "2027-01-22",
+        "dateLabel": "2027-01-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "542cfd7a3249be916bc482e1",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3211acc0f4cca94e",
+        "dateIso": "2027-01-25",
+        "dateLabel": "2027-01-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "9662c6f8f17834a28405d323",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f48e3933ee070ff9",
+        "dateIso": "2027-01-29",
+        "dateLabel": "2027-01-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "99caa99d6d4a798df67a1e4c",
       "observedAt": "2026-11-29T00:45:31+01:00",
       "organization": "RKAB",
@@ -1253,5 +1508,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:45:31+01:00"
+  "updatedAt": "2026-11-29T01:00:44+01:00"
 }

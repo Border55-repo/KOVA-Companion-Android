@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T00:45:44+01:00",
+  "updatedAt": "2026-11-29T01:01:03+01:00",
   "sent": {
+    "231f90d3c17197e18c46ef6b": "2026-11-29T01:01:03+01:00",
+    "fefa30615f3f55310a2a7173": "2026-11-29T01:01:03+01:00",
+    "095495d929d9f1af886bb407": "2026-11-29T01:01:03+01:00",
+    "27aba21c8b100a9efd56e0b3": "2026-11-29T01:01:03+01:00",
+    "4cf9b73eea0c36177132f4da": "2026-11-29T01:01:03+01:00",
+    "218e00028cfd0596febd4f03": "2026-11-29T01:01:03+01:00",
+    "6992255409be0bfcee9776d8": "2026-11-29T01:01:03+01:00",
+    "ef445fabf6f9db863d92ce0b": "2026-11-29T01:01:03+01:00",
+    "71d3ea98497f05639d1b98bc": "2026-11-29T01:01:03+01:00",
+    "2d0053229264d1ba2af0429b": "2026-11-29T01:01:03+01:00",
     "99caa99d6d4a798df67a1e4c": "2026-11-29T00:45:44+01:00",
     "a890094bb2acfa1a909df78f": "2026-11-29T00:45:44+01:00",
     "19dc877a099bddc59b2bc479": "2026-11-29T00:45:44+01:00",
@@ -1991,169 +2001,9 @@
     "45bf27472dda21c7e03cc429": "2026-09-23T10:21:10+02:00",
     "a883f12a3754e755f9505e6a": "2026-09-23T09:48:42+02:00",
     "da945dd1eefdd06b2777b944": "2026-09-23T09:48:42+02:00",
-    "97f1dea598f6682d8687fb8d": "2026-09-23T01:26:37+02:00",
-    "31155ab791a688b5eae390d5": "2026-09-23T01:26:36+02:00",
-    "2795228c41d4bca5c6e40a35": "2026-09-23T01:26:36+02:00",
-    "bd0f30d11b7e1d2066b512a7": "2026-09-23T01:26:36+02:00",
-    "88feb1dfc807a9ddd65f6d66": "2026-09-23T01:26:35+02:00",
-    "0c12c2cf106150bb2f23afac": "2026-09-23T01:26:33+02:00",
-    "ddb49a7912a20edc39a04946": "2026-09-23T01:26:33+02:00",
-    "7e62d9a7f7e33e2ef7413185": "2026-09-23T01:26:31+02:00",
-    "3600159acbb640fae97ca520": "2026-09-23T01:26:31+02:00",
-    "661245972d39b523908518f2": "2026-09-23T01:26:31+02:00",
-    "1b90266c46ac08e26cda6473": "2026-09-23T01:26:31+02:00"
+    "97f1dea598f6682d8687fb8d": "2026-09-23T01:26:37+02:00"
   },
   "pending": {
-    "231f90d3c17197e18c46ef6b": {
-      "changeId": "231f90d3c17197e18c46ef6b",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "c07ad18ef5968f95",
-        "dateIso": "2027-04-18",
-        "dateLabel": "2027-04-18",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "fefa30615f3f55310a2a7173": {
-      "changeId": "fefa30615f3f55310a2a7173",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "0b8efa63effc8b2d",
-        "dateIso": "2027-04-29",
-        "dateLabel": "2027-04-29",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "095495d929d9f1af886bb407": {
-      "changeId": "095495d929d9f1af886bb407",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "cea6cefa74e371df",
-        "dateIso": "2027-05-06",
-        "dateLabel": "2027-05-06",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "27aba21c8b100a9efd56e0b3": {
-      "changeId": "27aba21c8b100a9efd56e0b3",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "989b35ef390f03b9",
-        "dateIso": "2027-05-20",
-        "dateLabel": "2027-05-20",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "4cf9b73eea0c36177132f4da": {
-      "changeId": "4cf9b73eea0c36177132f4da",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "3c71b88579e7d14c",
-        "dateIso": "2027-05-29",
-        "dateLabel": "2027-05-29",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V75",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "218e00028cfd0596febd4f03": {
-      "changeId": "218e00028cfd0596febd4f03",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "32cbd9b03d0865bf",
-        "dateIso": "2027-06-10",
-        "dateLabel": "2027-06-10",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "6992255409be0bfcee9776d8": {
-      "changeId": "6992255409be0bfcee9776d8",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "b53317073500f266",
-        "dateIso": "2027-06-20",
-        "dateLabel": "2027-06-20",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "ef445fabf6f9db863d92ce0b": {
-      "changeId": "ef445fabf6f9db863d92ce0b",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "a4a1c8ded211b7db",
-        "dateIso": "2027-07-06",
-        "dateLabel": "2027-07-06",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V75M",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "71d3ea98497f05639d1b98bc": {
-      "changeId": "71d3ea98497f05639d1b98bc",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "cbe9c0f8989e7290",
-        "dateIso": "2027-07-15",
-        "dateLabel": "2027-07-15",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
-    "2d0053229264d1ba2af0429b": {
-      "changeId": "2d0053229264d1ba2af0429b",
-      "observedAt": "2026-11-29T00:45:31+01:00",
-      "organization": "RKAB",
-      "kind": "added",
-      "event": {
-        "id": "5173147238f9e322",
-        "dateIso": "2027-07-25",
-        "dateLabel": "2027-07-25",
-        "time": "16:00",
-        "type": "Ambulansevakt",
-        "description": "Bergen Travpark 2027: V65",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-      }
-    },
     "e771bb83c4c5cccba3962f6c": {
       "changeId": "e771bb83c4c5cccba3962f6c",
       "observedAt": "2026-11-29T00:45:31+01:00",
@@ -2316,6 +2166,261 @@
         "time": "16:00",
         "type": "Ambulansevakt",
         "description": "Bergen Travpark 2027: V65",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "8ebbf2cb5ebff8901acaad94": {
+      "changeId": "8ebbf2cb5ebff8901acaad94",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "64729db8bb1083ad",
+        "dateIso": "2026-12-04",
+        "dateLabel": "2026-12-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1c74ce0df566d50833c72b96": {
+      "changeId": "1c74ce0df566d50833c72b96",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f6bfb275a5678b62",
+        "dateIso": "2026-12-07",
+        "dateLabel": "2026-12-07",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "d5c4eadcd5aa96e36c688b1a": {
+      "changeId": "d5c4eadcd5aa96e36c688b1a",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4e198287800bf7c1",
+        "dateIso": "2026-12-11",
+        "dateLabel": "2026-12-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1f3e2a9bb03c38718b56a9d2": {
+      "changeId": "1f3e2a9bb03c38718b56a9d2",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "025e24e10f69dcf7",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "970f9d86a1bb76ebf9650302": {
+      "changeId": "970f9d86a1bb76ebf9650302",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8842c5254859a1dc",
+        "dateIso": "2026-12-18",
+        "dateLabel": "2026-12-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "9efc69e46199eee5ad624321": {
+      "changeId": "9efc69e46199eee5ad624321",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "dea68dec614b793b",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "cae5c790a32c22afdd1aaad4": {
+      "changeId": "cae5c790a32c22afdd1aaad4",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d749c0e23e32679f",
+        "dateIso": "2026-12-25",
+        "dateLabel": "2026-12-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "417df70768d868b396dc4855": {
+      "changeId": "417df70768d868b396dc4855",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "7ccb3445ca6c54b7",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2026: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "d9c6ce5e0a4d5daf0bca2cdf": {
+      "changeId": "d9c6ce5e0a4d5daf0bca2cdf",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "4e4d1943edc629bd",
+        "dateIso": "2027-01-01",
+        "dateLabel": "2027-01-01",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "9acad19c268f125cd7923f53": {
+      "changeId": "9acad19c268f125cd7923f53",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8a28385ed322c6f3",
+        "dateIso": "2027-01-04",
+        "dateLabel": "2027-01-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "50e6a29c6bd8ad8cfe0b0964": {
+      "changeId": "50e6a29c6bd8ad8cfe0b0964",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c8182e143b980114",
+        "dateIso": "2027-01-08",
+        "dateLabel": "2027-01-08",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "6300b4d94be7169313cacde1": {
+      "changeId": "6300b4d94be7169313cacde1",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "dc510d7c72357a4c",
+        "dateIso": "2027-01-11",
+        "dateLabel": "2027-01-11",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "1a8f91c45c92a79030dc4784": {
+      "changeId": "1a8f91c45c92a79030dc4784",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "a8bc071eca75cc34",
+        "dateIso": "2027-01-15",
+        "dateLabel": "2027-01-15",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "7a497297ed2ad32fc125521d": {
+      "changeId": "7a497297ed2ad32fc125521d",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "838657f721bdc188",
+        "dateIso": "2027-01-18",
+        "dateLabel": "2027-01-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "8f57fefc9cc8978315b55333": {
+      "changeId": "8f57fefc9cc8978315b55333",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "6217775a771a7a1a",
+        "dateIso": "2027-01-22",
+        "dateLabel": "2027-01-22",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "542cfd7a3249be916bc482e1": {
+      "changeId": "542cfd7a3249be916bc482e1",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3211acc0f4cca94e",
+        "dateIso": "2027-01-25",
+        "dateLabel": "2027-01-25",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Mandag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    "9662c6f8f17834a28405d323": {
+      "changeId": "9662c6f8f17834a28405d323",
+      "observedAt": "2026-11-29T01:00:44+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "f48e3933ee070ff9",
+        "dateIso": "2027-01-29",
+        "dateLabel": "2027-01-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Januar 2027: Fredag",
         "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
       }
     }
