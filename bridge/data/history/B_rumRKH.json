@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1669e4ba5984d911b26b6063",
+      "observedAt": "2026-11-29T23:21:30+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7cac0170e12b0f40",
+        "dateIso": "2026-12-17",
+        "dateLabel": "2026-12-17",
+        "time": "15:30",
+        "type": "Sanitetsvakt",
+        "description": "Stabæk - Odd: Nadderud stadion",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "3173be3f51234783a48d4f12",
       "observedAt": "2026-11-29T22:41:36+01:00",
       "organization": "BærumRKH",
@@ -2021,5 +2036,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T22:41:36+01:00"
+  "updatedAt": "2026-11-29T23:21:30+01:00"
 }
