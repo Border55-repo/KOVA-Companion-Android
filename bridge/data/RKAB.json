@@ -7,12 +7,12 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T02:00:36+01:00",
-  "checkedAt": "2026-11-29T02:20:37+01:00",
+  "updatedAt": "2026-11-29T02:40:34+01:00",
+  "checkedAt": "2026-11-29T02:40:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 215,
+  "eventCount": 216,
   "changes": {
-    "added": 5,
+    "added": 1,
     "removed": 0,
     "changed": 0
   },
@@ -645,6 +645,15 @@
       "time": "16:45",
       "type": "Sanitetsvakt",
       "description": "Brann: UEFA kamp (sein, kampstart kl 1845, tilstede 1 time før til 1 etter)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "c7826cbad6b2c5a9",
+      "dateIso": "2026-12-10",
+      "dateLabel": "2026-12-10",
+      "time": "18:00",
+      "type": "Interne kurs",
+      "description": "Fagkveld EKG med Max mekker: Fagkveld EKG med Max",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     },
     {

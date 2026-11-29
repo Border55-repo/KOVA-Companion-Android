@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2cc615d38885e81b15873c79",
+      "observedAt": "2026-11-29T02:40:34+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "c7826cbad6b2c5a9",
+        "dateIso": "2026-12-10",
+        "dateLabel": "2026-12-10",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Fagkveld EKG med Max mekker: Fagkveld EKG med Max",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "044427ac7cf535e7ded3bd9f",
       "observedAt": "2026-11-29T02:00:36+01:00",
       "organization": "RKAB",
@@ -2948,5 +2963,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T02:00:36+01:00"
+  "updatedAt": "2026-11-29T02:40:34+01:00"
 }
