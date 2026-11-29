@@ -2,6 +2,192 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "23c62c5131e09e7178661a16",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "05e9e5fb89cc8fc9",
+        "dateIso": "2027-03-21",
+        "dateLabel": "2027-03-21",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely Påske Del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "a114cd6aa43c2d67bf7727a7",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "254f0a690cc36ccf",
+        "dateIso": "2027-03-24",
+        "dateLabel": "2027-03-24",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely Påske Del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "d249eab86e1fd5b1298139ba",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "changed",
+      "event": {
+        "id": "7710d156ce7f50c6",
+        "dateIso": "2027-03-19",
+        "dateLabel": "2027-03-19",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 11 - Første helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      },
+      "oldEvent": {
+        "id": "5f1c20ce5016774d",
+        "dateIso": "2027-03-19",
+        "dateLabel": "2027-03-19",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 11 - Påske 1. helg",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "3f531eb9decf9d492a9f12e7",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "changed",
+      "event": {
+        "id": "0f02031447125743",
+        "dateIso": "2027-03-26",
+        "dateLabel": "2027-03-26",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 12 - Andre helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      },
+      "oldEvent": {
+        "id": "febac12c43d4cb19",
+        "dateIso": "2027-03-26",
+        "dateLabel": "2027-03-26",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 12 - Påske 2. helg",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "769fcee2948872a409250e4f",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "changed",
+      "event": {
+        "id": "79cdd42b53103a9f",
+        "dateIso": "2027-04-02",
+        "dateLabel": "2027-04-02",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 13",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      },
+      "oldEvent": {
+        "id": "a31adf9e2115c99a",
+        "dateIso": "2027-04-02",
+        "dateLabel": "2027-04-02",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 13- Første helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "83b41669d05fe3fe72992685",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "changed",
+      "event": {
+        "id": "d1f5ec13b2347423",
+        "dateIso": "2027-04-09",
+        "dateLabel": "2027-04-09",
+        "time": "00:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 14",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      },
+      "oldEvent": {
+        "id": "6860600f2cde6382",
+        "dateIso": "2027-04-09",
+        "dateLabel": "2027-04-09",
+        "time": "00:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 14 - Andre helg påske",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "55ea556ad148ea070c9bf604",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c9e8c099228d7cc3",
+        "dateIso": "2027-04-04",
+        "dateLabel": "2027-04-04",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely- Påsken del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "645113223f79e946a1c1cd60",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c1a1f5056edbca97",
+        "dateIso": "2027-04-07",
+        "dateLabel": "2027-04-07",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely- Påsken Del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "2befcb31ae161f293aa4466c",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "03eaf2860b13a04f",
+        "dateIso": "2027-04-16",
+        "dateLabel": "2027-04-16",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 15",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "5ee67093d07a7d867026ec6d",
+      "observedAt": "2026-11-29T20:46:33+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "f07827ad3f03735b",
+        "dateIso": "2027-04-23",
+        "dateLabel": "2027-04-23",
+        "time": "18:00",
+        "type": "Vintervakt",
+        "description": "Vintervakt Kvamskogen : Vintervakt Føykely 16",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "88298c62ee4ff740e723997d",
       "observedAt": "2026-11-29T20:31:28+01:00",
       "organization": "Bergen RKH",
@@ -1904,5 +2090,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T20:31:28+01:00"
+  "updatedAt": "2026-11-29T20:46:33+01:00"
 }
