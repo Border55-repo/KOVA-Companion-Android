@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c831ea644d947054c12fd0e1",
+      "observedAt": "2026-11-30T14:01:30+01:00",
+      "organization": "AÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "51d56b2428bea9ca",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "22:00",
+        "type": "Sanitetsvakt",
+        "description": "Nyttårsvakt Bergen Sentrum:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "e4d3dbd8a768d3e4ce28eb6f",
       "observedAt": "2026-11-29T00:10:37+01:00",
       "organization": "AÅRKH",
@@ -197,5 +212,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:10:37+01:00"
+  "updatedAt": "2026-11-30T14:01:30+01:00"
 }
