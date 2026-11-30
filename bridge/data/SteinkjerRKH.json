@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T00:10:32+01:00",
-  "checkedAt": "2026-11-30T17:21:23+01:00",
+  "updatedAt": "2026-11-30T17:41:29+01:00",
+  "checkedAt": "2026-11-30T17:41:29+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH",
-  "eventCount": 35,
+  "eventCount": 41,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 6,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -330,6 +330,60 @@
       "time": "00:00",
       "type": "Sanitetsvakt",
       "description": "Nattcup 2026: Vakt 2",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "df4a011b36f941d8",
+      "dateIso": "2026-12-21",
+      "dateLabel": "2026-12-21",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "d400e3acdb0ec802",
+      "dateIso": "2026-12-28",
+      "dateLabel": "2026-12-28",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "33055df667a638f2",
+      "dateIso": "2027-01-04",
+      "dateLabel": "2027-01-04",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "a46e98bafceb2654",
+      "dateIso": "2027-01-11",
+      "dateLabel": "2027-01-11",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "7104ab8c0d7bf24b",
+      "dateIso": "2027-01-18",
+      "dateLabel": "2027-01-18",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "b18131aaed6dcde3",
+      "dateIso": "2027-01-25",
+      "dateLabel": "2027-01-25",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Korpskveld",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     }
   ]
