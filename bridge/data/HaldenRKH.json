@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:06:29+01:00",
-  "checkedAt": "2026-11-30T20:46:39+01:00",
+  "updatedAt": "2026-11-30T21:06:38+01:00",
+  "checkedAt": "2026-11-30T21:06:38+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
   "eventCount": 119,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -531,21 +531,21 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
-      "id": "e05dee045477e049",
-      "dateIso": "2026-12-02",
-      "dateLabel": "2026-12-02",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Lokalrådsmøte :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
       "id": "db3c19fd7edb6cbe",
       "dateIso": "2026-12-02",
       "dateLabel": "2026-12-02",
       "time": "18:30",
       "type": "Eksterne møter",
       "description": "Aksjonsgruppemøte:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+    },
+    {
+      "id": "c779dff47b695448",
+      "dateIso": "2026-12-02",
+      "dateLabel": "2026-12-02",
+      "time": "19:30",
+      "type": "Interne møter",
+      "description": "Lokalrådsmøte :",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
