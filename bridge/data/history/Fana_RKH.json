@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5220e246147d697b88c07882",
+      "observedAt": "2026-11-30T19:46:25+01:00",
+      "organization": "Fana RKH",
+      "kind": "added",
+      "event": {
+        "id": "285fde1e1b583210",
+        "dateIso": "2026-11-28",
+        "dateLabel": "2026-11-28",
+        "time": "19:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - JULESHOW - EDVARD GRIEG HOTELL: SANITETSVAKT - JuleSHOW - EDVARD GRIEG HOTELL",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "1a21600014296e8e56a1aaed",
+      "observedAt": "2026-11-30T19:46:25+01:00",
+      "organization": "Fana RKH",
+      "kind": "added",
+      "event": {
+        "id": "7a45a3c69c021d2e",
+        "dateIso": "2026-11-28",
+        "dateLabel": "2026-11-28",
+        "time": "19:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - JULESHOW - EDVARD GRIEG HOTELL: SANITETSVAKT . JULESHOW - EDVARD GRIEG HOTELL",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "b3289a2718ac368c2eb4ade0",
       "observedAt": "2026-11-28T18:35:33+01:00",
       "organization": "Fana RKH",
@@ -1145,5 +1175,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T18:35:33+01:00"
+  "updatedAt": "2026-11-30T19:46:25+01:00"
 }
