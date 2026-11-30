@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a386ae2e3d94b612e41f3593",
+      "observedAt": "2026-12-01T00:11:30+01:00",
+      "organization": "AHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "acbc4b5017e69790",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "NM-Cupkamp AFSK og LSK Menn: Oppmøte på lokalet kl.17:00 Avreise fra lokalet kl.17:15",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "c6fdf2bc8911327f94c9ec6b",
       "observedAt": "2026-11-25T14:00:32+01:00",
       "organization": "AHRKH",
@@ -689,5 +704,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-25T14:00:32+01:00"
+  "updatedAt": "2026-12-01T00:11:30+01:00"
 }

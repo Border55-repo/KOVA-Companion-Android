@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "93e126ab59cab2074a0238fb",
+      "observedAt": "2026-12-01T00:11:23+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1818ac48f43eebd0",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "75660dd826e72cc5cfb06dd3",
+      "observedAt": "2026-12-01T00:11:23+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "8ee720767f092797",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "19:00",
+        "type": "Eksterne møter",
+        "description": "Aksjonsledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "5220e246147d697b88c07882",
       "observedAt": "2026-11-30T19:46:25+01:00",
       "organization": "Fana RKH",
@@ -1175,5 +1205,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T19:46:25+01:00"
+  "updatedAt": "2026-12-01T00:11:23+01:00"
 }
