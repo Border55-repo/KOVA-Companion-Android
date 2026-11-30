@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d9fd3c9dd0e17a7a4ae83bf0",
+      "observedAt": "2026-12-01T00:16:26+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e62c05e0951528be",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "16:00",
+        "type": "Aktivitet",
+        "description": "Gjennomgang og merking av depot:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "812ab99c30342375d1bf0906",
+      "observedAt": "2026-12-01T00:16:26+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3b3c5fac49cdf5b5",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "19:00",
+        "type": "Eksterne møter",
+        "description": "Aksjonsledermøte: Aksjonsledermøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "87f6d33f58f8a7dbcb222a54",
+      "observedAt": "2026-12-01T00:16:26+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "5102391a52543b5a",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "20:00",
+        "type": "Aktivitet",
+        "description": "NM møte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "12548cd83c583ff94bd5d8e6",
+      "observedAt": "2026-12-01T00:16:26+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ec676329c8b37c44",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "22:00",
+        "type": "Aktivitet",
+        "description": "NM møte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "4db800e20973354430af4270",
       "observedAt": "2026-11-30T00:11:29+01:00",
       "organization": "LaksevaagRKH",
@@ -1445,5 +1505,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:11:29+01:00"
+  "updatedAt": "2026-12-01T00:16:26+01:00"
 }

@@ -7,52 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:11:29+01:00",
-  "checkedAt": "2026-11-30T23:56:29+01:00",
+  "updatedAt": "2026-12-01T00:16:26+01:00",
+  "checkedAt": "2026-12-01T00:16:26+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 75,
+  "eventCount": 71,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "e62c05e0951528be",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "16:00",
-      "type": "Aktivitet",
-      "description": "Gjennomgang og merking av depot:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "3b3c5fac49cdf5b5",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "19:00",
-      "type": "Eksterne møter",
-      "description": "Aksjonsledermøte: Aksjonsledermøte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "5102391a52543b5a",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "20:00",
-      "type": "Aktivitet",
-      "description": "NM møte:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "ec676329c8b37c44",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "22:00",
-      "type": "Aktivitet",
-      "description": "NM møte:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "ff0426709adec4d1",
       "dateIso": "2026-09-03",

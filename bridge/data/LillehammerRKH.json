@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-25T13:25:39+01:00",
-  "checkedAt": "2026-11-30T23:56:30+01:00",
+  "updatedAt": "2026-12-01T00:16:33+01:00",
+  "checkedAt": "2026-12-01T00:16:33+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 35,
+  "eventCount": 34,
   "changes": {
     "added": 0,
     "removed": 1,
-    "changed": 2
+    "changed": 0
   },
   "events": [
-    {
-      "id": "70ec167df2c1cbc6",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "17:30",
-      "type": "Sanitetsvakt",
-      "description": "Sørdals-karusellen: Vegmuseumsløpet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
     {
       "id": "38110b1908d2a39c",
       "dateIso": "2026-09-03",
