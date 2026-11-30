@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cd4c5cc5160c4ecfedd6d4c1",
+      "observedAt": "2026-12-01T00:01:50+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "14a36b319b6ea6d0",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "1b98b47402d6476e02dfeec9",
       "observedAt": "2026-11-29T11:40:31+01:00",
       "organization": "PorsgrunnRKH",
@@ -494,5 +509,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T11:40:31+01:00"
+  "updatedAt": "2026-12-01T00:01:50+01:00"
 }

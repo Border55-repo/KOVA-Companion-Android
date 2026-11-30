@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "03e257c908ab86b2e864dbeb",
+      "observedAt": "2026-12-01T00:01:42+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9149bbd18f75d75c",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Ledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "61f1292993c69ed56f6776fe",
       "observedAt": "2026-11-30T00:01:35+01:00",
       "organization": "UllensakerRKH",
@@ -2417,5 +2432,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:01:35+01:00"
+  "updatedAt": "2026-12-01T00:01:42+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8e0fb1928a46cf1868f3f455",
+      "observedAt": "2026-12-01T00:01:30+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8e93119a09dbdfca",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:00",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte - troika: Felles Øvre Romerike",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "6c3738e2da313efbc03521fe",
       "observedAt": "2026-11-30T00:01:26+01:00",
       "organization": "EHRKH",
@@ -1082,5 +1097,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:01:26+01:00"
+  "updatedAt": "2026-12-01T00:01:30+01:00"
 }

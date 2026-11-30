@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bca391f5d267fc5a273387b0",
+      "observedAt": "2026-12-01T00:01:55+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "d33d985ba38b4371",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "13:00",
+        "type": "Eksterne kurs",
+        "description": "Kurs for mat og restaurant fag: 12.05-13.50",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "270f0ab4dd2b5639ae9cd541",
       "observedAt": "2026-11-30T16:36:37+01:00",
       "organization": "SRKH",
@@ -1016,5 +1031,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T16:36:37+01:00"
+  "updatedAt": "2026-12-01T00:01:55+01:00"
 }

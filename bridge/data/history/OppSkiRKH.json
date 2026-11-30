@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ec56dc6f9f884f9035b3a80d",
+      "observedAt": "2026-12-01T00:01:45+01:00",
+      "organization": "OppSkiRKH",
+      "kind": "removed",
+      "event": {
+        "id": "45db2d8c9f4dc015",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Follotrimmen - Vestbyhallen: Sanitetsvakt - oppmøte F3: kl. 17",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OppSkiRKH"
+      }
+    },
+    {
       "changeId": "9fc4287b0e3224473b1e7b4d",
       "observedAt": "2026-11-28T00:11:02+01:00",
       "organization": "OppSkiRKH",
@@ -311,5 +326,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:11:02+01:00"
+  "updatedAt": "2026-12-01T00:01:45+01:00"
 }

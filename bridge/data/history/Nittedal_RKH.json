@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "550ff9071b145a53bb58e9ac",
+      "observedAt": "2026-12-01T00:01:34+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "a8f506874cbd2e90",
+        "dateIso": "2026-09-02",
+        "dateLabel": "2026-09-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Oppfølging KFØR Teori: Ta e-læring på Didac før korpskvelden",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "a9e8861b8a31a91d4870c987",
       "observedAt": "2026-11-26T00:00:26+01:00",
       "organization": "Nittedal RKH",
@@ -1637,5 +1652,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-26T00:00:26+01:00"
+  "updatedAt": "2026-12-01T00:01:34+01:00"
 }

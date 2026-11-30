@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-26T00:00:26+01:00",
-  "checkedAt": "2026-11-30T23:56:26+01:00",
+  "updatedAt": "2026-12-01T00:01:34+01:00",
+  "checkedAt": "2026-12-01T00:01:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 101,
+  "eventCount": 100,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a8f506874cbd2e90",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Oppfølging KFØR Teori: Ta e-læring på Didac før korpskvelden",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "1420d01885b49909",
       "dateIso": "2026-09-04",

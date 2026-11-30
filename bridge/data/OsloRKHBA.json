@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:16:23+01:00",
-  "checkedAt": "2026-11-30T23:41:25+01:00",
+  "updatedAt": "2026-12-01T00:01:48+01:00",
+  "checkedAt": "2026-12-01T00:01:48+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA",
-  "eventCount": 32,
+  "eventCount": 31,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "336d3c1c9025a5f9",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "16:00",
-      "type": "Ambulansevakt",
-      "description": "Ordinærvakt OUS: Ordinærvakt OUS",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
-    },
     {
       "id": "7b9827591eb9110e",
       "dateIso": "2026-09-03",

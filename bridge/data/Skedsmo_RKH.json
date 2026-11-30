@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:01:31+01:00",
-  "checkedAt": "2026-11-30T23:56:27+01:00",
+  "updatedAt": "2026-12-01T00:01:37+01:00",
+  "checkedAt": "2026-12-01T00:01:37+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 95,
+  "eventCount": 93,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a893c992d4d52ab1",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "17:00",
-      "type": "Aktivitet",
-      "description": "Ungdom låner hjelpekorpsrommet :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
-    {
-      "id": "466467c6845a4b19",
-      "dateIso": "2026-09-02",
-      "dateLabel": "2026-09-02",
-      "time": "19:00",
-      "type": "Interne kurs",
-      "description": "Styremøte:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
     {
       "id": "49da04ca4e3bace0",
       "dateIso": "2026-09-04",
