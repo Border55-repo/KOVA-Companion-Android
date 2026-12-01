@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:01:34+01:00",
-  "checkedAt": "2026-12-01T11:40:48+01:00",
+  "updatedAt": "2026-12-01T11:45:51+01:00",
+  "checkedAt": "2026-12-01T11:45:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 100,
+  "eventCount": 101,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -798,6 +798,15 @@
       "time": "09:00",
       "type": "Sanitetsvakt",
       "description": "Sanitet: NM i bane : Vakt for Asker RKH",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+    },
+    {
+      "id": "c3fb48e78294580f",
+      "dateIso": "2026-12-02",
+      "dateLabel": "2026-12-02",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Sosial aften med litt DHLR?:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {
