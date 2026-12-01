@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T20:50:58+01:00",
-  "checkedAt": "2026-12-01T23:30:55+01:00",
+  "updatedAt": "2026-12-01T23:50:57+01:00",
+  "checkedAt": "2026-12-01T23:50:57+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 59,
+  "eventCount": 60,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -402,6 +402,15 @@
       "time": "18:00",
       "type": "Interne møter",
       "description": "Medlemsmøte: Tema: brudd og bruddskader",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+    },
+    {
+      "id": "91943450a679df5a",
+      "dateIso": "2026-12-09",
+      "dateLabel": "2026-12-09",
+      "time": "17:00",
+      "type": "Eksterne møter",
+      "description": "Møte NM: Gjøvik",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
     },
     {

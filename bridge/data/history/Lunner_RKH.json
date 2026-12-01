@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d6f163d960636f09df22ee84",
+      "observedAt": "2026-12-01T23:50:57+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "91943450a679df5a",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "17:00",
+        "type": "Eksterne møter",
+        "description": "Møte NM: Gjøvik",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "6c1193509d5409e698c8155d",
       "observedAt": "2026-12-01T20:50:58+01:00",
       "organization": "Lunner RKH",
@@ -1076,5 +1091,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T20:50:58+01:00"
+  "updatedAt": "2026-12-01T23:50:57+01:00"
 }
