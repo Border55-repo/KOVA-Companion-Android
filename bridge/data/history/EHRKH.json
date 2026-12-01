@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4b8cda79d1dde1ae9ba7e8b3",
+      "observedAt": "2026-12-02T00:00:45+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "23b18e7b59e75b2d",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "08:30",
+        "type": "Sanitetsvakt",
+        "description": "Fotballturnering: Fotballturnering på ØRI",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "8e0fb1928a46cf1868f3f455",
       "observedAt": "2026-12-01T00:01:30+01:00",
       "organization": "EHRKH",
@@ -1097,5 +1112,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:30+01:00"
+  "updatedAt": "2026-12-02T00:00:45+01:00"
 }

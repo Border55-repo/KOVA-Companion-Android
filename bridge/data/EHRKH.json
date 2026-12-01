@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:01:30+01:00",
-  "checkedAt": "2026-12-01T23:55:50+01:00",
+  "updatedAt": "2026-12-02T00:00:45+01:00",
+  "checkedAt": "2026-12-02T00:00:45+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH",
-  "eventCount": 46,
+  "eventCount": 45,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "23b18e7b59e75b2d",
-      "dateIso": "2026-09-03",
-      "dateLabel": "2026-09-03",
-      "time": "08:30",
-      "type": "Sanitetsvakt",
-      "description": "Fotballturnering: Fotballturnering på ØRI",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
-    },
     {
       "id": "0ff3d756b0dfe34b",
       "dateIso": "2026-09-06",
