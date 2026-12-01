@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T11:45:51+01:00",
-  "checkedAt": "2026-12-01T13:16:01+01:00",
+  "updatedAt": "2026-12-01T13:20:54+01:00",
+  "checkedAt": "2026-12-01T13:20:54+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 101,
+  "eventCount": 102,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -852,6 +852,15 @@
       "time": "17:30",
       "type": "Interne kurs",
       "description": "Kurs: Grunnleggende pedagogikk: Fysisk samling",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+    },
+    {
+      "id": "b3a33a9ed728429c",
+      "dateIso": "2026-12-15",
+      "dateLabel": "2026-12-15",
+      "time": "18:00",
+      "type": "Interne kurs",
+      "description": "Regodkjenning: Hjelpekorpsprøve:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {

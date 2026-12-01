@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f1ecc755f6112b48a6a34484",
+      "observedAt": "2026-12-01T13:20:54+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "added",
+      "event": {
+        "id": "b3a33a9ed728429c",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Regodkjenning: Hjelpekorpsprøve:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "8f6ac97530b11d54eb9f02e2",
       "observedAt": "2026-12-01T11:45:51+01:00",
       "organization": "Nittedal RKH",
@@ -1667,5 +1682,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T11:45:51+01:00"
+  "updatedAt": "2026-12-01T13:20:54+01:00"
 }
