@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "56d93395e0a2f3fc2537775e",
+      "observedAt": "2026-12-01T18:46:11+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "af8f9205167e8011",
+        "dateIso": "2026-12-01",
+        "dateLabel": "2026-12-01",
+        "time": "17:30",
+        "type": "Øvelse",
+        "description": "VHF sambandstest : Jörg ansvarlig",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "4b7457db7a57864332baa13c",
       "observedAt": "2026-12-01T00:11:27+01:00",
       "organization": "HaldenRKH",
@@ -2576,5 +2591,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:11:27+01:00"
+  "updatedAt": "2026-12-01T18:46:11+01:00"
 }
