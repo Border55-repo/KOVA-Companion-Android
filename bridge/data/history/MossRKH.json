@@ -2,6 +2,78 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d06632fa1d59e9788b3311a7",
+      "observedAt": "2026-12-01T10:50:58+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "7460034daf705423",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "e8cf37a07abac5cc",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "d39935b9721736aecc79c70e",
+      "observedAt": "2026-12-01T10:50:58+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "619e8e62b26cb255",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "7994209029dccb75",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "fd968e1d2d478de39dce7f9a",
+      "observedAt": "2026-12-01T10:50:58+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "b6ceb2245dc3a67e",
+        "dateIso": "2026-12-30",
+        "dateLabel": "2026-12-30",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "0a51c0abea08571a",
+        "dateIso": "2026-12-30",
+        "dateLabel": "2026-12-30",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Bassengtrening: Bassengtrening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "2011c759585646317bb2592a",
       "observedAt": "2026-11-30T00:11:34+01:00",
       "organization": "MossRKH",
@@ -1073,5 +1145,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:11:34+01:00"
+  "updatedAt": "2026-12-01T10:50:58+01:00"
 }

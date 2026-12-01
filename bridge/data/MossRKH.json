@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:11:34+01:00",
-  "checkedAt": "2026-12-01T10:30:58+01:00",
+  "updatedAt": "2026-12-01T10:50:58+01:00",
+  "checkedAt": "2026-12-01T10:50:58+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
   "eventCount": 48,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 3
   },
   "events": [
     {
@@ -351,10 +351,10 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "e8cf37a07abac5cc",
+      "id": "7460034daf705423",
       "dateIso": "2026-12-02",
       "dateLabel": "2026-12-02",
-      "time": "18:30",
+      "time": "18:00",
       "type": "Øvelse",
       "description": "Bassengtrening: Bassengtrening",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
@@ -396,10 +396,10 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "7994209029dccb75",
+      "id": "619e8e62b26cb255",
       "dateIso": "2026-12-09",
       "dateLabel": "2026-12-09",
-      "time": "18:30",
+      "time": "18:00",
       "type": "Øvelse",
       "description": "Bassengtrening: Bassengtrening",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
@@ -423,10 +423,10 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "0a51c0abea08571a",
+      "id": "b6ceb2245dc3a67e",
       "dateIso": "2026-12-30",
       "dateLabel": "2026-12-30",
-      "time": "18:30",
+      "time": "18:00",
       "type": "Øvelse",
       "description": "Bassengtrening: Bassengtrening",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
