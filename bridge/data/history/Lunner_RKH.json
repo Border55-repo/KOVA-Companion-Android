@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6c1193509d5409e698c8155d",
+      "observedAt": "2026-12-01T20:50:58+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "2b4e614d8e7f3a49",
+        "dateIso": "2026-11-30",
+        "dateLabel": "2026-11-30",
+        "time": "11:00",
+        "type": "Aktivitet",
+        "description": "Taks av Scooter:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "8d569e6a0e1dda49c3ed6992",
       "observedAt": "2026-12-01T00:16:35+01:00",
       "organization": "Lunner RKH",
@@ -1061,5 +1076,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:16:35+01:00"
+  "updatedAt": "2026-12-01T20:50:58+01:00"
 }
