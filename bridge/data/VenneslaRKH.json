@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:01:41+01:00",
-  "checkedAt": "2026-12-01T08:01:34+01:00",
+  "updatedAt": "2026-12-01T08:21:34+01:00",
+  "checkedAt": "2026-12-01T08:21:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH",
   "eventCount": 44,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -162,10 +162,10 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
     },
     {
-      "id": "acbc8213a13dd959",
+      "id": "5bd4b2a8284ace3e",
       "dateIso": "2026-12-06",
       "dateLabel": "2026-12-06",
-      "time": "10:00",
+      "time": "12:00",
       "type": "Aktivitet",
       "description": "Dugnad på RK huset: Avslutter dugnad med julemat",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
