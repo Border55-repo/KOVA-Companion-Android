@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T18:46:11+01:00",
-  "checkedAt": "2026-12-01T19:25:52+01:00",
+  "updatedAt": "2026-12-01T19:45:53+01:00",
+  "checkedAt": "2026-12-01T19:45:53+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 119,
+  "eventCount": 120,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -807,6 +807,15 @@
       "time": "18:30",
       "type": "Eksterne møter",
       "description": "Lagledermøte:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+    },
+    {
+      "id": "aa1bf9aeaf40c443",
+      "dateIso": "2027-04-28",
+      "dateLabel": "2027-04-28",
+      "time": "18:00",
+      "type": "Eksterne møter",
+      "description": "Beredskapssamling Østfold Røde Kors: Tema: Krig i Norge (Tune Rådhus)",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
