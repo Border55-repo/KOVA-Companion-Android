@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a19dc8d75b1d0d6062e5eb75",
+      "observedAt": "2026-12-01T17:10:50+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "ece17f0651a8b895",
+        "dateIso": "2027-11-12",
+        "dateLabel": "2027-11-12",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert: Scooter: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "e046380ebae9405a2951fe1f",
       "observedAt": "2026-12-01T00:16:23+01:00",
       "organization": "BærumRKH",
@@ -2066,5 +2081,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:16:23+01:00"
+  "updatedAt": "2026-12-01T17:10:50+01:00"
 }

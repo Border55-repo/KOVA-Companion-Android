@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:16:23+01:00",
-  "checkedAt": "2026-12-01T16:50:54+01:00",
+  "updatedAt": "2026-12-01T17:10:50+01:00",
+  "checkedAt": "2026-12-01T17:10:50+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH",
-  "eventCount": 101,
+  "eventCount": 102,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -924,6 +924,15 @@
       "time": "10:30",
       "type": "Sanitetsvakt",
       "description": "Konsert: KPop Demon Hunters: Unity Arena",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
+      "id": "ece17f0651a8b895",
+      "dateIso": "2027-11-12",
+      "dateLabel": "2027-11-12",
+      "time": "17:00",
+      "type": "Sanitetsvakt",
+      "description": "Konsert: Scooter: Unity Arena",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     }
   ]
