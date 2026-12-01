@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0e5aa9c68c72cd5236156b80",
+      "observedAt": "2026-12-02T00:05:50+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "24d2849ed5e245e4",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "08:30",
+        "type": "Eksterne møter",
+        "description": "NØDNETT FAGDAG.: NØDNETT FAGDAG.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "93e126ab59cab2074a0238fb",
       "observedAt": "2026-12-01T00:11:23+01:00",
       "organization": "Fana RKH",
@@ -1205,5 +1220,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:11:23+01:00"
+  "updatedAt": "2026-12-02T00:05:50+01:00"
 }

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ee5710401cf2e692f7bee567",
+      "observedAt": "2026-12-02T00:05:53+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "9766fb709f8eeb60",
+        "dateIso": "2027-12-01",
+        "dateLabel": "2027-12-01",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "D-rådsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "84c58c97aa4bf59c76811493",
+      "observedAt": "2026-12-02T00:05:53+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9481579435d12e5c",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "15:00",
+        "type": "Aktivitet",
+        "description": "Norgesmesterskap i Hjelpekorps: I Voss",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "89d4c7892ec4c1ccb2f87dbc",
       "observedAt": "2026-12-01T19:45:53+01:00",
       "organization": "HaldenRKH",
@@ -2606,5 +2636,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T19:45:53+01:00"
+  "updatedAt": "2026-12-02T00:05:53+01:00"
 }
