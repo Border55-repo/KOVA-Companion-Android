@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bcac2bb72aa34a46cc548415",
+      "observedAt": "2026-12-02T00:15:53+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "9d0c2ba526795254",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Skolefotballcup montessoriskolen: Sanitetsvakt fotballcup",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "23c62c5131e09e7178661a16",
       "observedAt": "2026-11-29T20:46:33+01:00",
       "organization": "Bergen RKH",
@@ -2090,5 +2105,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T20:46:33+01:00"
+  "updatedAt": "2026-12-02T00:15:53+01:00"
 }
