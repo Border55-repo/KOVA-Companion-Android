@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "40377a965f2feedc610c9c0f",
+      "observedAt": "2026-12-01T23:55:57+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "653b73e27c8aa1af",
+        "dateIso": "2027-08-14",
+        "dateLabel": "2027-08-14",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Pyttane opp 2027: Ikke bekreftet noe informasjon",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "bca391f5d267fc5a273387b0",
       "observedAt": "2026-12-01T00:01:55+01:00",
       "organization": "SRKH",
@@ -1031,5 +1046,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:55+01:00"
+  "updatedAt": "2026-12-01T23:55:57+01:00"
 }
