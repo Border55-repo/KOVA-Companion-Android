@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "89c953344e42fd210655943f",
+      "observedAt": "2026-12-01T18:50:59+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "f69421aed8fed476",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "Lokalrådsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      },
+      "oldEvent": {
+        "id": "9de0cc610950c0ac",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Lokalrådsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "03e257c908ab86b2e864dbeb",
       "observedAt": "2026-12-01T00:01:42+01:00",
       "organization": "UllensakerRKH",
@@ -2432,5 +2456,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:42+01:00"
+  "updatedAt": "2026-12-01T18:50:59+01:00"
 }
