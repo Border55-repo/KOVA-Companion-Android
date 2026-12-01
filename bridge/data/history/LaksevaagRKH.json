@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9fd2f2e7536004ed080d5ef6",
+      "observedAt": "2026-12-02T00:10:52+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ff0426709adec4d1",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "08:00",
+        "type": "Aktivitet",
+        "description": "NM frivillige Voss:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "14858aa1be976471fc96672d",
+      "observedAt": "2026-12-02T00:10:52+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "722390a4fb502d8b",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sosial spillkveld: Vi inviterer til en sosial kveld med pizza, quiz og spill. Ta gjerne med ditt favorittspill!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "d9fd3c9dd0e17a7a4ae83bf0",
       "observedAt": "2026-12-01T00:16:26+01:00",
       "organization": "LaksevaagRKH",
@@ -1505,5 +1535,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:16:26+01:00"
+  "updatedAt": "2026-12-02T00:10:52+01:00"
 }

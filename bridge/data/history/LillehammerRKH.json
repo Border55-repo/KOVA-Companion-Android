@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c6275278df37b14b51728285",
+      "observedAt": "2026-12-02T00:10:55+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "38110b1908d2a39c",
+        "dateIso": "2026-09-03",
+        "dateLabel": "2026-09-03",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Kart og kompass: Medlemskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "4d379ef6c880036735f8d093",
       "observedAt": "2026-12-01T00:16:33+01:00",
       "organization": "LillehammerRKH",
@@ -464,5 +479,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:16:33+01:00"
+  "updatedAt": "2026-12-02T00:10:55+01:00"
 }

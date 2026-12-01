@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:16:33+01:00",
-  "checkedAt": "2026-12-01T23:50:56+01:00",
+  "updatedAt": "2026-12-02T00:10:55+01:00",
+  "checkedAt": "2026-12-02T00:10:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 34,
+  "eventCount": 33,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "38110b1908d2a39c",
-      "dateIso": "2026-09-03",
-      "dateLabel": "2026-09-03",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Kart og kompass: Medlemskveld",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
     {
       "id": "02fb0e3b4335c918",
       "dateIso": "2026-09-09",

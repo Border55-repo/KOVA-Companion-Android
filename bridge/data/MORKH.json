@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-30T00:11:33+01:00",
-  "checkedAt": "2026-12-01T23:50:59+01:00",
+  "updatedAt": "2026-12-02T00:10:58+01:00",
+  "checkedAt": "2026-12-02T00:10:58+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 106,
+  "eventCount": 105,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7e5d5fe35e763406",
-      "dateIso": "2026-09-03",
-      "dateLabel": "2026-09-03",
-      "time": "00:00",
-      "type": "Sanitetsvakt",
-      "description": "Travvakt LAG 2: Torsdag Bruk 5.2 oppmøte RK 17:30 første løp 17:58 siste løp ca 21:05",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "8ce9f7923ce75386",
       "dateIso": "2026-09-04",

@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:16:26+01:00",
-  "checkedAt": "2026-12-01T23:50:55+01:00",
+  "updatedAt": "2026-12-02T00:10:52+01:00",
+  "checkedAt": "2026-12-02T00:10:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 71,
+  "eventCount": 69,
   "changes": {
     "added": 0,
-    "removed": 4,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "ff0426709adec4d1",
-      "dateIso": "2026-09-03",
-      "dateLabel": "2026-09-03",
-      "time": "08:00",
-      "type": "Aktivitet",
-      "description": "NM frivillige Voss:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "722390a4fb502d8b",
-      "dateIso": "2026-09-03",
-      "dateLabel": "2026-09-03",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Sosial spillkveld: Vi inviterer til en sosial kveld med pizza, quiz og spill. Ta gjerne med ditt favorittspill!",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "2553eb2a42168103",
       "dateIso": "2026-09-04",
