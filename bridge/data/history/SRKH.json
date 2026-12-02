@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "574f537cc959aab0e750cfd6",
+      "observedAt": "2026-12-03T00:11:44+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "df618f199808a6b5",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "NM på Voss:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "b52d9a8836e34d7e7ebdc9c9",
       "observedAt": "2026-12-02T00:16:01+01:00",
       "organization": "SRKH",
@@ -1061,5 +1076,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:16:01+01:00"
+  "updatedAt": "2026-12-03T00:11:44+01:00"
 }

@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:15:53+01:00",
-  "checkedAt": "2026-12-02T23:51:11+01:00",
+  "updatedAt": "2026-12-03T00:11:26+01:00",
+  "checkedAt": "2026-12-03T00:11:26+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 86,
+  "eventCount": 84,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "b39a5cb51c1e7e64",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "11:00",
-      "type": "Sanitetsvakt",
-      "description": "Bergen Matfestival: Bergen Matfestival Fredag Dag",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "7ebe9d2ea1e907eb",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "15:45",
-      "type": "Sanitetsvakt",
-      "description": "Bergen Matfestival: Bergen Matfestival Fredag Kveld",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "38ca8fced82cc2fa",
       "dateIso": "2026-09-05",

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9b6db02991a2e9ff0d418ccb",
+      "observedAt": "2026-12-03T00:11:34+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "64b8c25543fccc48",
+        "dateIso": "2027-12-02",
+        "dateLabel": "2027-12-02",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Bergen Travpark 2027: V65",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "eae9ac8357dc43bfe9454b10",
+      "observedAt": "2026-12-03T00:11:34+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "c79a151a9c992ff6",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK 2026 (august/september): AMK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "a3ffb1b6019816161111cf91",
       "observedAt": "2026-11-30T00:16:28+01:00",
       "organization": "RKAB",
@@ -2993,5 +3023,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T00:16:28+01:00"
+  "updatedAt": "2026-12-03T00:11:34+01:00"
 }

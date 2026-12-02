@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "025cbeb10839ca0bc109db97",
+      "observedAt": "2026-12-03T00:11:39+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "added",
+      "event": {
+        "id": "b2aa32d1d438e761",
+        "dateIso": "2027-12-02",
+        "dateLabel": "2027-12-02",
+        "time": "18:30",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte: Lokalrådsmøte desember 2027",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "203e74ba79205476a20de8ed",
+      "observedAt": "2026-12-03T00:11:39+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "d7f46a4ce250519b",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Bistand Fredrikstad - FFK kamp: Oppmøte Fredrikstad RK kl 17.00 Kampstart kl 19.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "5027a01c5686aa5840614446",
       "observedAt": "2026-12-02T15:55:59+01:00",
       "organization": "RKSarpsborg",
@@ -1220,5 +1250,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T15:55:59+01:00"
+  "updatedAt": "2026-12-03T00:11:39+01:00"
 }

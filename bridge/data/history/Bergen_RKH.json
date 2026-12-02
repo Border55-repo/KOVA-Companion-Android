@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "81e8408682490d71310c5767",
+      "observedAt": "2026-12-03T00:11:26+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "b39a5cb51c1e7e64",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "11:00",
+        "type": "Sanitetsvakt",
+        "description": "Bergen Matfestival: Bergen Matfestival Fredag Dag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "88f36d021bc52153c7ba3bb0",
+      "observedAt": "2026-12-03T00:11:26+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "7ebe9d2ea1e907eb",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "15:45",
+        "type": "Sanitetsvakt",
+        "description": "Bergen Matfestival: Bergen Matfestival Fredag Kveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "bcac2bb72aa34a46cc548415",
       "observedAt": "2026-12-02T00:15:53+01:00",
       "organization": "Bergen RKH",
@@ -2105,5 +2135,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:15:53+01:00"
+  "updatedAt": "2026-12-03T00:11:26+01:00"
 }
