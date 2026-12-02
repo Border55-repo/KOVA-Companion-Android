@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T13:20:54+01:00",
-  "checkedAt": "2026-12-02T23:56:17+01:00",
+  "updatedAt": "2026-12-03T00:01:18+01:00",
+  "checkedAt": "2026-12-03T00:01:18+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 102,
+  "eventCount": 101,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1420d01885b49909",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "16:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Landslagsturnering Åpningssermoni Handball og fotball",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "d85ef53d9ba3d458",
       "dateIso": "2026-09-05",

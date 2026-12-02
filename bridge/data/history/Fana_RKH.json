@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6d43c8fb01b6e07c657a3a64",
+      "observedAt": "2026-12-03T00:01:27+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "77d20ec6282ed491",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "15:00",
+        "type": "Øvelse",
+        "description": "NM:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "0e5aa9c68c72cd5236156b80",
       "observedAt": "2026-12-02T00:05:50+01:00",
       "organization": "Fana RKH",
@@ -1220,5 +1235,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:05:50+01:00"
+  "updatedAt": "2026-12-03T00:01:27+01:00"
 }

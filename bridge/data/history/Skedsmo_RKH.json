@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ef642663176d0ec6c935e7e1",
+      "observedAt": "2026-12-03T00:01:20+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "49da04ca4e3bace0",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsturneringen 2026: Åpningseremonie for landsturnerningen 2026,51 i bruk",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "00a987378da6d18631d03e06",
       "observedAt": "2026-12-01T00:01:37+01:00",
       "organization": "Skedsmo RKH",
@@ -1475,5 +1490,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:37+01:00"
+  "updatedAt": "2026-12-03T00:01:20+01:00"
 }

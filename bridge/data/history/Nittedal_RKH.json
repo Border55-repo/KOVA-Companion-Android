@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3ca046987d3a6ed94186491b",
+      "observedAt": "2026-12-03T00:01:18+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1420d01885b49909",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt: Landslagsturnering Åpningssermoni Handball og fotball",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "f1ecc755f6112b48a6a34484",
       "observedAt": "2026-12-01T13:20:54+01:00",
       "organization": "Nittedal RKH",
@@ -1682,5 +1697,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T13:20:54+01:00"
+  "updatedAt": "2026-12-03T00:01:18+01:00"
 }
