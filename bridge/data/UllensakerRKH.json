@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T18:50:59+01:00",
-  "checkedAt": "2026-12-02T17:15:48+01:00",
+  "updatedAt": "2026-12-02T17:20:55+01:00",
+  "checkedAt": "2026-12-02T17:20:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 141,
+  "eventCount": 142,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -825,6 +825,15 @@
       "time": "17:00",
       "type": "Interne møter",
       "description": "Lokalrådsmøte:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+    },
+    {
+      "id": "6dd379aa7b6235f8",
+      "dateIso": "2026-12-02",
+      "dateLabel": "2026-12-02",
+      "time": "18:30",
+      "type": "Aktivitet",
+      "description": "Ambulanse møte :",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
     },
     {

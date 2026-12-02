@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "993d52970254f164d31ba6b9",
+      "observedAt": "2026-12-02T17:20:55+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "added",
+      "event": {
+        "id": "6dd379aa7b6235f8",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "18:30",
+        "type": "Aktivitet",
+        "description": "Ambulanse møte :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "89c953344e42fd210655943f",
       "observedAt": "2026-12-01T18:50:59+01:00",
       "organization": "UllensakerRKH",
@@ -2456,5 +2471,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T18:50:59+01:00"
+  "updatedAt": "2026-12-02T17:20:55+01:00"
 }
