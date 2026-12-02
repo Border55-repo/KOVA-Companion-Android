@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7e90aa6083b6326dbb4a05b5",
+      "observedAt": "2026-12-02T17:05:54+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "19e4d51445ba623c",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Kommunikasjon. Ole ansvar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "1ef392bca3392822",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Kommunikasjon. Ole ansvar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "452e87c1f029a1e8e6329102",
       "observedAt": "2026-12-02T13:45:53+01:00",
       "organization": "HaldenRKH",
@@ -2651,5 +2675,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T13:45:53+01:00"
+  "updatedAt": "2026-12-02T17:05:54+01:00"
 }

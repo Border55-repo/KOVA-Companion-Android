@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T13:45:53+01:00",
-  "checkedAt": "2026-12-02T16:45:57+01:00",
+  "updatedAt": "2026-12-02T17:05:54+01:00",
+  "checkedAt": "2026-12-02T17:05:54+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
   "eventCount": 119,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -549,21 +549,21 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
+      "id": "19e4d51445ba623c",
+      "dateIso": "2026-12-08",
+      "dateLabel": "2026-12-08",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "Korpskvelder: Kommunikasjon. Ole ansvar",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+    },
+    {
       "id": "fd55a7898ad92f4d",
       "dateIso": "2026-12-08",
       "dateLabel": "2026-12-08",
       "time": "17:00",
       "type": "Interne møter",
       "description": "Fagansvarlig møte: Fagansvarlig møte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "1ef392bca3392822",
-      "dateIso": "2026-12-08",
-      "dateLabel": "2026-12-08",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskvelder: Kommunikasjon. Ole ansvar",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
