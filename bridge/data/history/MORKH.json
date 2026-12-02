@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a631c82d65a3dcfaaf28f9b3",
+      "observedAt": "2026-12-03T00:06:19+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "8ce9f7923ce75386",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "NM Hjelpekorps i Hordaland: Interesse?",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "5834abef68a2684a185c9bbf",
+      "observedAt": "2026-12-03T00:06:19+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "251cef4eedc7bf19",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "10:45",
+        "type": "Sanitetsvakt",
+        "description": "Nes Lenseteater: Oppmøte 11:30-14:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "04759ad4948bc95792100fb4",
+      "observedAt": "2026-12-03T00:06:19+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "0b1db085fab0bac5",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "16:45",
+        "type": "Sanitetsvakt",
+        "description": "Nes Lenseteater: Oppmøte 17:30-20:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "254fc7fdec2caefb78283902",
       "observedAt": "2026-12-02T00:10:58+01:00",
       "organization": "MORKH",
@@ -2357,5 +2402,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:10:58+01:00"
+  "updatedAt": "2026-12-03T00:06:19+01:00"
 }

@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:11:01+01:00",
-  "checkedAt": "2026-12-02T23:46:25+01:00",
+  "updatedAt": "2026-12-03T00:06:27+01:00",
+  "checkedAt": "2026-12-03T00:06:27+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 133,
+  "eventCount": 130,
   "changes": {
-    "added": 1,
-    "removed": 2,
+    "added": 0,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0f717dbd81e96768",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "09:00",
-      "type": "Sanitetsvakt",
-      "description": "KnarvikMila 2026: UngdomsMila",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
-    {
-      "id": "b20f132a2938118d",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "17:30",
-      "type": "Sanitetsvakt",
-      "description": "KnarvikMila 2026: Sparebanken Norge-stafetten",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
-    {
-      "id": "d45a3fc2709d571b",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "KnarvikMila 2026: Løpere - Sparebanken Norge-stafetten",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "c911ebd04b1e207f",
       "dateIso": "2026-09-05",

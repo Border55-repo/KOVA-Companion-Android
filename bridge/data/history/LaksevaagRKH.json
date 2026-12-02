@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "fb86c77fab06f2169db2e1b4",
+      "observedAt": "2026-12-03T00:06:13+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2553eb2a42168103",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Frivillige til NM:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "5d15fbedba6ec61b40ab380c",
       "observedAt": "2026-12-02T17:10:52+01:00",
       "organization": "LaksevaagRKH",
@@ -1550,5 +1565,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T17:10:52+01:00"
+  "updatedAt": "2026-12-03T00:06:13+01:00"
 }

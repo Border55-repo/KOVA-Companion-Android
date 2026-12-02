@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:10:58+01:00",
-  "checkedAt": "2026-12-02T23:46:23+01:00",
+  "updatedAt": "2026-12-03T00:06:19+01:00",
+  "checkedAt": "2026-12-03T00:06:19+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 105,
+  "eventCount": 102,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8ce9f7923ce75386",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "00:00",
-      "type": "Aktivitet",
-      "description": "NM Hjelpekorps i Hordaland: Interesse?",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "251cef4eedc7bf19",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "10:45",
-      "type": "Sanitetsvakt",
-      "description": "Nes Lenseteater: Oppmøte 11:30-14:00",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "0b1db085fab0bac5",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "16:45",
-      "type": "Sanitetsvakt",
-      "description": "Nes Lenseteater: Oppmøte 17:30-20:00",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "d9557457a0359ab7",
       "dateIso": "2026-09-05",
