@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:10:52+01:00",
-  "checkedAt": "2026-12-02T16:50:52+01:00",
+  "updatedAt": "2026-12-02T17:10:52+01:00",
+  "checkedAt": "2026-12-02T17:10:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 69,
+  "eventCount": 70,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -564,6 +564,15 @@
       "time": "17:00",
       "type": "Sanitetsvakt",
       "description": "SANITETSVAKT: Fakkeltog i Alvøen: Årets koseligste vakt! Fakkeltog fra Alvøen skole",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+    },
+    {
+      "id": "28e5744ee73a54dd",
+      "dateIso": "2026-12-01",
+      "dateLabel": "2026-12-01",
+      "time": "19:00",
+      "type": "Korpskveld",
+      "description": "Al-møte:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
     },
     {

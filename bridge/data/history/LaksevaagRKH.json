@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5d15fbedba6ec61b40ab380c",
+      "observedAt": "2026-12-02T17:10:52+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "28e5744ee73a54dd",
+        "dateIso": "2026-12-01",
+        "dateLabel": "2026-12-01",
+        "time": "19:00",
+        "type": "Korpskveld",
+        "description": "Al-møte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "9fd2f2e7536004ed080d5ef6",
       "observedAt": "2026-12-02T00:10:52+01:00",
       "organization": "LaksevaagRKH",
@@ -1535,5 +1550,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:10:52+01:00"
+  "updatedAt": "2026-12-02T17:10:52+01:00"
 }
