@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-29T00:10:39+01:00",
-  "checkedAt": "2026-12-02T23:56:19+01:00",
+  "updatedAt": "2026-12-03T00:16:16+01:00",
+  "checkedAt": "2026-12-03T00:16:16+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH",
-  "eventCount": 20,
+  "eventCount": 19,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7f2969dd6d80f9cc",
-      "dateIso": "2026-09-04",
-      "dateLabel": "2026-09-04",
-      "time": "10:00",
-      "type": "Sanitetsvakt",
-      "description": "Granstafetten:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
-    },
     {
       "id": "fe37744f6122d86e",
       "dateIso": "2026-09-14",

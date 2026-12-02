@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9eee9d373bb479d015b00160",
+      "observedAt": "2026-12-03T00:16:16+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7f2969dd6d80f9cc",
+        "dateIso": "2026-09-04",
+        "dateLabel": "2026-09-04",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Granstafetten:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "0abc2650f4a6796d5dcc0987",
       "observedAt": "2026-11-29T00:10:39+01:00",
       "organization": "BrandbuRKH",
@@ -275,5 +290,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:10:39+01:00"
+  "updatedAt": "2026-12-03T00:16:16+01:00"
 }
