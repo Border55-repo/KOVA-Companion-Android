@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "988e769026ad43eadfc2232f",
+      "observedAt": "2026-12-02T19:30:59+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "changed",
+      "event": {
+        "id": "5751653a12e1dbd9",
+        "dateIso": "2026-11-29",
+        "dateLabel": "2026-11-29",
+        "time": "09:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs - Haukelifjell skisenter: Haukelifjellskisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      },
+      "oldEvent": {
+        "id": "e0a77ce27bb222cb",
+        "dateIso": "2026-11-29",
+        "dateLabel": "2026-11-29",
+        "time": "10:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs - Haukelifjell skisenter: Haukelifjellskisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "cd4c5cc5160c4ecfedd6d4c1",
       "observedAt": "2026-12-01T00:01:50+01:00",
       "organization": "PorsgrunnRKH",
@@ -509,5 +533,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:50+01:00"
+  "updatedAt": "2026-12-02T19:30:59+01:00"
 }
