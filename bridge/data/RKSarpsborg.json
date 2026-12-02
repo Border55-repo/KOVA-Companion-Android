@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T00:01:53+01:00",
-  "checkedAt": "2026-12-02T15:36:08+01:00",
+  "updatedAt": "2026-12-02T15:55:59+01:00",
+  "checkedAt": "2026-12-02T15:55:59+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
   "eventCount": 67,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -432,12 +432,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
     },
     {
-      "id": "75de84883db55564",
+      "id": "c3cee4bd91b4cdc8",
       "dateIso": "2026-12-03",
       "dateLabel": "2026-12-03",
       "time": "06:45",
       "type": "Øvelse",
-      "description": "Øvelse SØ: Oppmøte på Kalnes kl. 06:45",
+      "description": "AVLYST - Øvelse SØ: Oppmøte på Kalnes kl. 06:45",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
     },
     {

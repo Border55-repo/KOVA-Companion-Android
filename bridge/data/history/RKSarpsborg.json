@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5027a01c5686aa5840614446",
+      "observedAt": "2026-12-02T15:55:59+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "changed",
+      "event": {
+        "id": "c3cee4bd91b4cdc8",
+        "dateIso": "2026-12-03",
+        "dateLabel": "2026-12-03",
+        "time": "06:45",
+        "type": "Øvelse",
+        "description": "AVLYST - Øvelse SØ: Oppmøte på Kalnes kl. 06:45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      },
+      "oldEvent": {
+        "id": "75de84883db55564",
+        "dateIso": "2026-12-03",
+        "dateLabel": "2026-12-03",
+        "time": "06:45",
+        "type": "Øvelse",
+        "description": "Øvelse SØ: Oppmøte på Kalnes kl. 06:45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "a8861b60e7e16bcb3bef95aa",
       "observedAt": "2026-12-01T00:01:53+01:00",
       "organization": "RKSarpsborg",
@@ -1196,5 +1220,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T00:01:53+01:00"
+  "updatedAt": "2026-12-02T15:55:59+01:00"
 }
