@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "452e87c1f029a1e8e6329102",
+      "observedAt": "2026-12-02T13:45:53+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3cea18dda47d7ef6",
+        "dateIso": "2026-12-03",
+        "dateLabel": "2026-12-03",
+        "time": "06:00",
+        "type": "Øvelse",
+        "description": "Markører på øvelse på Kalnes: Kjør fra RK huset kl. 06.00 (oppmøte Kalnes 06.30) bruk elbil + ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "ee5710401cf2e692f7bee567",
       "observedAt": "2026-12-02T00:05:53+01:00",
       "organization": "HaldenRKH",
@@ -2636,5 +2651,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:05:53+01:00"
+  "updatedAt": "2026-12-02T13:45:53+01:00"
 }

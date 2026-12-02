@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:05:53+01:00",
-  "checkedAt": "2026-12-02T13:26:07+01:00",
+  "updatedAt": "2026-12-02T13:45:53+01:00",
+  "checkedAt": "2026-12-02T13:45:53+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 120,
+  "eventCount": 119,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 1,
     "changed": 0
   },
@@ -537,15 +537,6 @@
       "time": "19:30",
       "type": "Interne møter",
       "description": "Lokalrådsmøte :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "3cea18dda47d7ef6",
-      "dateIso": "2026-12-03",
-      "dateLabel": "2026-12-03",
-      "time": "06:00",
-      "type": "Øvelse",
-      "description": "Markører på øvelse på Kalnes: Kjør fra RK huset kl. 06.00 (oppmøte Kalnes 06.30) bruk elbil + ambulanse",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
