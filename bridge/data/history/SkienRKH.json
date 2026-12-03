@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "192c538608d5c3d7c373f7f2",
+      "observedAt": "2026-12-04T00:01:23+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "dde3285515808ed2",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "08:45",
+        "type": "Sanitetsvakt",
+        "description": "Børsesjø Våtmarksenter:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "3bf5a144d9fc66ebdedc140a",
+      "observedAt": "2026-12-04T00:01:23+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4515b19d9803a6e7",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "14:30",
+        "type": "Sanitetsvakt",
+        "description": "Skagerak arena: Odd - Strømsgodset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "74ab55af93599ba2c410be69",
       "observedAt": "2026-11-28T00:15:51+01:00",
       "organization": "SkienRKH",
@@ -941,5 +971,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:15:51+01:00"
+  "updatedAt": "2026-12-04T00:01:23+01:00"
 }

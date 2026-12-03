@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "475f0475c6753ba4a1bbc2ff",
+      "observedAt": "2026-12-04T00:01:26+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a56a311325a61c72",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "14:45",
+        "type": "Sanitetsvakt",
+        "description": "Vindbjart - Hinna FK : Kamp 15.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "e0b26da9ec11f0e49d961189",
       "observedAt": "2026-12-01T08:21:34+01:00",
       "organization": "VenneslaRKH",
@@ -803,5 +818,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T08:21:34+01:00"
+  "updatedAt": "2026-12-04T00:01:26+01:00"
 }

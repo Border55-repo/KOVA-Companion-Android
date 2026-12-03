@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-01T17:10:50+01:00",
-  "checkedAt": "2026-12-03T23:46:19+01:00",
+  "updatedAt": "2026-12-04T00:01:30+01:00",
+  "checkedAt": "2026-12-04T00:01:30+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH",
-  "eventCount": 102,
+  "eventCount": 100,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8d6b207d7bcdf84b",
-      "dateIso": "2026-09-05",
-      "dateLabel": "2026-09-05",
-      "time": "10:00",
-      "type": "Ambulansevakt",
-      "description": "RK34: Supplering for OUS: Ordinær OUS vakt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
-    },
-    {
-      "id": "9507c55570030f51",
-      "dateIso": "2026-09-05",
-      "dateLabel": "2026-09-05",
-      "time": "18:30",
-      "type": "Sanitetsvakt",
-      "description": "OBOS-ligaen: Stabæk - Moss",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
-    },
     {
       "id": "b3e1eb69bc9e6fa0",
       "dateIso": "2026-09-07",
