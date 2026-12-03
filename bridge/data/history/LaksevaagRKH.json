@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "737f37e7a2166a8ec65b2a7a",
+      "observedAt": "2026-12-03T10:51:18+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "6eb90f16dfcb4f3d",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "17:00",
+        "type": "Interne kurs",
+        "description": "Startkurs nye frivillige: Oppmøte: Bergen Røde Kors, Sjøgata 66",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "fb86c77fab06f2169db2e1b4",
       "observedAt": "2026-12-03T00:06:13+01:00",
       "organization": "LaksevaagRKH",
@@ -1565,5 +1580,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:06:13+01:00"
+  "updatedAt": "2026-12-03T10:51:18+01:00"
 }
