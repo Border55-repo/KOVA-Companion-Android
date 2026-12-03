@@ -8,12 +8,12 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-12-03T14:56:29+01:00",
-  "lastSuccessfulRunAt": "2026-12-03T14:56:29+01:00",
-  "lastFullySuccessfulRunAt": "2026-12-03T14:56:29+01:00",
+  "checkedAt": "2026-12-03T15:56:28+01:00",
+  "lastSuccessfulRunAt": "2026-12-03T15:56:28+01:00",
+  "lastFullySuccessfulRunAt": "2026-12-03T15:56:28+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-12-03T13:51:34+01:00",
+  "lastPushAt": "2026-12-03T15:56:28+01:00",
   "lastPushCount": 1,
   "organizationCount": 42,
   "helpCorpsCount": 38,
@@ -27,7 +27,7 @@
       "status": "ok",
       "eventCount": 45,
       "updatedAt": "2026-12-02T00:00:45+01:00",
-      "checkedAt": "2026-12-03T14:56:18+01:00",
+      "checkedAt": "2026-12-03T15:56:17+01:00",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "status": "ok",
       "eventCount": 101,
       "updatedAt": "2026-12-03T00:01:18+01:00",
-      "checkedAt": "2026-12-03T14:56:18+01:00",
+      "checkedAt": "2026-12-03T15:56:18+01:00",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "eventCount": 92,
       "updatedAt": "2026-12-03T00:01:20+01:00",
-      "checkedAt": "2026-12-03T14:56:19+01:00",
+      "checkedAt": "2026-12-03T15:56:19+01:00",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "status": "ok",
       "eventCount": 142,
       "updatedAt": "2026-12-03T13:51:19+01:00",
-      "checkedAt": "2026-12-03T14:56:20+01:00",
+      "checkedAt": "2026-12-03T15:56:19+01:00",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "status": "ok",
       "eventCount": 18,
       "updatedAt": "2026-12-01T00:01:45+01:00",
-      "checkedAt": "2026-12-03T14:56:20+01:00",
+      "checkedAt": "2026-12-03T15:56:20+01:00",
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "status": "ok",
       "eventCount": 30,
       "updatedAt": "2026-12-02T00:15:55+01:00",
-      "checkedAt": "2026-12-03T14:56:21+01:00",
+      "checkedAt": "2026-12-03T15:56:20+01:00",
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "status": "ok",
       "eventCount": 27,
       "updatedAt": "2026-12-02T19:30:59+01:00",
-      "checkedAt": "2026-12-03T14:56:21+01:00",
+      "checkedAt": "2026-12-03T15:56:20+01:00",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "status": "ok",
       "eventCount": 4,
       "updatedAt": "2026-11-24T00:10:31+01:00",
-      "checkedAt": "2026-12-03T14:56:22+01:00",
+      "checkedAt": "2026-12-03T15:56:21+01:00",
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "status": "ok",
       "eventCount": 217,
       "updatedAt": "2026-12-03T11:36:22+01:00",
-      "checkedAt": "2026-12-03T14:56:23+01:00",
+      "checkedAt": "2026-12-03T15:56:22+01:00",
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "status": "ok",
       "eventCount": 67,
       "updatedAt": "2026-12-03T00:11:39+01:00",
-      "checkedAt": "2026-12-03T14:56:23+01:00",
+      "checkedAt": "2026-12-03T15:56:22+01:00",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "status": "ok",
       "eventCount": 25,
       "updatedAt": "2026-11-29T00:05:35+01:00",
-      "checkedAt": "2026-12-03T14:56:24+01:00",
+      "checkedAt": "2026-12-03T15:56:23+01:00",
       "error": null
     },
     {
@@ -146,9 +146,9 @@
       "category": "hjelpekorps",
       "file": "SRKH.json",
       "status": "ok",
-      "eventCount": 41,
-      "updatedAt": "2026-12-03T00:11:44+01:00",
-      "checkedAt": "2026-12-03T14:56:24+01:00",
+      "eventCount": 42,
+      "updatedAt": "2026-12-03T15:56:23+01:00",
+      "checkedAt": "2026-12-03T15:56:24+01:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "status": "ok",
       "eventCount": 30,
       "updatedAt": "2026-11-29T12:15:35+01:00",
-      "checkedAt": "2026-12-03T14:56:25+01:00",
+      "checkedAt": "2026-12-03T15:56:25+01:00",
       "error": null
     },
     {
@@ -170,7 +170,7 @@
       "status": "ok",
       "eventCount": 19,
       "updatedAt": "2026-12-03T00:16:16+01:00",
-      "checkedAt": "2026-12-03T14:56:25+01:00",
+      "checkedAt": "2026-12-03T15:56:25+01:00",
       "error": null
     }
   ]

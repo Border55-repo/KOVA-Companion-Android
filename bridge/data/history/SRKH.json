@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4e0cd1d937515588282f0752",
+      "observedAt": "2026-12-03T15:56:23+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "e84cfcad3f39a990",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Lagledersamling : Påmelding kommer, hvis alt går etter planen, er dette en du ikke vil gå glipp av",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "574f537cc959aab0e750cfd6",
       "observedAt": "2026-12-03T00:11:44+01:00",
       "organization": "SRKH",
@@ -1076,5 +1091,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:11:44+01:00"
+  "updatedAt": "2026-12-03T15:56:23+01:00"
 }
