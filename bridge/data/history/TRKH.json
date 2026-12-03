@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "88b6f5b02d0e111a23a84a68",
+      "observedAt": "2026-12-03T20:01:20+01:00",
+      "organization": "TRKH",
+      "kind": "changed",
+      "event": {
+        "id": "61cc1b05eb265ec9",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld desember: Juleavslutning + faglig tema (spjelk og PRICE-prinsippet)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      },
+      "oldEvent": {
+        "id": "025bc2807e43bdf7",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld desember: Juleavslutning + faglig tema (TBA)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "9caf8d5e48f8d229a5cf1e82",
       "observedAt": "2026-11-29T00:10:34+01:00",
       "organization": "TRKH",
@@ -590,5 +614,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:10:34+01:00"
+  "updatedAt": "2026-12-03T20:01:20+01:00"
 }
