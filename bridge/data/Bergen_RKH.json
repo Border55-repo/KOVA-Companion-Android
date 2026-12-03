@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-03T00:11:26+01:00",
-  "checkedAt": "2026-12-03T23:51:27+01:00",
+  "updatedAt": "2026-12-04T00:06:34+01:00",
+  "checkedAt": "2026-12-04T00:06:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 84,
+  "eventCount": 81,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "38ca8fced82cc2fa",
-      "dateIso": "2026-09-05",
-      "dateLabel": "2026-09-05",
-      "time": "10:00",
-      "type": "Sanitetsvakt",
-      "description": "Bergen Matfestival: Bergen Matfestival Lørdag Dag",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "f462d78c1aba35b0",
-      "dateIso": "2026-09-05",
-      "dateLabel": "2026-09-05",
-      "time": "14:45",
-      "type": "Sanitetsvakt",
-      "description": "Bergen Matfestival: Bergen Matfestival Lørdag Kveld",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "2334b426e5d0479e",
-      "dateIso": "2026-09-05",
-      "dateLabel": "2026-09-05",
-      "time": "16:30",
-      "type": "Sanitetsvakt",
-      "description": "Brann mot Lillestrøm: Brann mot Lillestrøm",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "09d0d6a2b9f3123f",
       "dateIso": "2026-09-07",

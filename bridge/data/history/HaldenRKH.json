@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0cad63109547a2be654b7c22",
+      "observedAt": "2026-12-04T00:06:27+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "fc98a37edaf66a87",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "08:00",
+        "type": "Øvelse",
+        "description": "RECCEX øvelse: CBRNE øvelse i Moss (oppmøte på RK huset i Moss kl.09.00)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "7e90aa6083b6326dbb4a05b5",
       "observedAt": "2026-12-02T17:05:54+01:00",
       "organization": "HaldenRKH",
@@ -2675,5 +2690,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T17:05:54+01:00"
+  "updatedAt": "2026-12-04T00:06:27+01:00"
 }

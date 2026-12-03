@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "baac08a2e3d55456376949fc",
+      "observedAt": "2026-12-04T00:06:30+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "f89a296114cbfb9d",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "10:30",
+        "type": "Beredskap",
+        "description": "Beredskapsdagen: Oppmøte på huset 10:30, vaktstart 11:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
+      "changeId": "35ee55c6cfb78756a86f9d12",
+      "observedAt": "2026-12-04T00:06:30+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "8a9b08d6860f12c8",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "13:45",
+        "type": "Sanitetsvakt",
+        "description": "FKH Herrer - Sogndal: Oppmøte på huset 13:45, vaktstart 14:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "772d5a87a52b1622ef5ef751",
       "observedAt": "2026-11-28T00:01:13+01:00",
       "organization": "Haugesund",
@@ -365,5 +395,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-28T00:01:13+01:00"
+  "updatedAt": "2026-12-04T00:06:30+01:00"
 }

@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f17734215b755eb1c6024334",
+      "observedAt": "2026-12-04T00:06:21+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "75879271bcac5b49",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "07:30",
+        "type": "Øvelse",
+        "description": "NM:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "2426b62c88685bcf18b18947",
+      "observedAt": "2026-12-04T00:06:21+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "de4a4cd5118e84f9",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "13:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - BISTAND TIL RKAB.: sanitetsvakt - BISTAND TIL RKAB.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "a4d0d37710e687f2ed127f21",
+      "observedAt": "2026-12-04T00:06:21+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "5eea9eaf6b83406f",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - TRAV - BISTAND TIL RKAB.: SANITETSVAKT - TRAV - BISTAND TIL RKAB.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "6d43c8fb01b6e07c657a3a64",
       "observedAt": "2026-12-03T00:01:27+01:00",
       "organization": "Fana RKH",
@@ -1235,5 +1280,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:01:27+01:00"
+  "updatedAt": "2026-12-04T00:06:21+01:00"
 }

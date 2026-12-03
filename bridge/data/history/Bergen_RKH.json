@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5ae3d159f94f1d814593d689",
+      "observedAt": "2026-12-04T00:06:34+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "38ca8fced82cc2fa",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Bergen Matfestival: Bergen Matfestival Lørdag Dag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "c24759afe1fbbd953a0fd29e",
+      "observedAt": "2026-12-04T00:06:34+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "f462d78c1aba35b0",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "14:45",
+        "type": "Sanitetsvakt",
+        "description": "Bergen Matfestival: Bergen Matfestival Lørdag Kveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "d4a2faa28fe1931fe715ef58",
+      "observedAt": "2026-12-04T00:06:34+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "2334b426e5d0479e",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Brann mot Lillestrøm: Brann mot Lillestrøm",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "81e8408682490d71310c5767",
       "observedAt": "2026-12-03T00:11:26+01:00",
       "organization": "Bergen RKH",
@@ -2135,5 +2180,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:11:26+01:00"
+  "updatedAt": "2026-12-04T00:06:34+01:00"
 }
