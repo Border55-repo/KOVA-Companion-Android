@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-03T01:01:11+01:00",
-  "count": 43,
-  "helpCorpsCount": 39,
+  "updatedAt": "2026-12-03T12:46:09+01:00",
+  "count": 42,
+  "helpCorpsCount": 38,
   "organizations": [
     {
       "name": "Arna og Åsane Røde Kors Hjelpekorps",
@@ -38,11 +38,6 @@
     {
       "name": "Bø og Sauherad Røde Kors Hjelpekorps",
       "code": "BøSauheradRKH",
-      "category": "hjelpekorps"
-    },
-    {
-      "name": "Drangedal Røde Kors Hjelpekorps",
-      "code": "DRKH",
       "category": "hjelpekorps"
     },
     {
