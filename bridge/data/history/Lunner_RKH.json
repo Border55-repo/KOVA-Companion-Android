@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "57b9a282e381ef2a9b42356a",
+      "observedAt": "2026-12-04T00:11:18+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "ce4a21ed7c2e56fa",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Quad cross:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "bc0e2d624b4aaca7a6fdd9cc",
       "observedAt": "2026-12-03T20:11:22+01:00",
       "organization": "Lunner RKH",
@@ -1121,5 +1136,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T20:11:22+01:00"
+  "updatedAt": "2026-12-04T00:11:18+01:00"
 }

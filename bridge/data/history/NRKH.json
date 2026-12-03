@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b38be51484d5c76c236cdf13",
+      "observedAt": "2026-12-04T00:11:26+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c911ebd04b1e207f",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "09:45",
+        "type": "Sanitetsvakt",
+        "description": "KnarvikMila 2026: HalvMaraton/10km/5km",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "753cc3c15b0d4b808cdac787",
       "observedAt": "2026-12-03T00:06:27+01:00",
       "organization": "NRKH",
@@ -1397,5 +1412,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:06:27+01:00"
+  "updatedAt": "2026-12-04T00:11:26+01:00"
 }

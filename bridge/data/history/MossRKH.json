@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "13d8488e586b8b9f87b45d4b",
+      "observedAt": "2026-12-04T00:11:24+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "39775a611385c9b3",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "10:30",
+        "type": "Sanitetsvakt",
+        "description": "Son Tryathlon: Sanitetsvakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "d06632fa1d59e9788b3311a7",
       "observedAt": "2026-12-01T10:50:58+01:00",
       "organization": "MossRKH",
@@ -1145,5 +1160,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T10:50:58+01:00"
+  "updatedAt": "2026-12-04T00:11:24+01:00"
 }

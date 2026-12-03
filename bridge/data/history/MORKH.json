@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a04a9f64088e70b4ace2b623",
+      "observedAt": "2026-12-04T00:11:20+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "d9557457a0359ab7",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "09:15",
+        "type": "Øvelse",
+        "description": "Reccex Øvelse: Reccex Moss. Oppmøte Moss havn 10:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "0a7aea5deeb9a4bf27795560",
+      "observedAt": "2026-12-04T00:11:20+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "fc892856459ca89f",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "5.2 på Nes: 5.2 på Nes lenseteater",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "49dee644f22e2e0fe2247c64",
+      "observedAt": "2026-12-04T00:11:20+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "85089c9689dced3f",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "14:15",
+        "type": "Sanitetsvakt",
+        "description": "Nes Lenseteater: Oppmøte 15:00-17:30 Bruk 5.3",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "a631c82d65a3dcfaaf28f9b3",
       "observedAt": "2026-12-03T00:06:19+01:00",
       "organization": "MORKH",
@@ -2402,5 +2447,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:06:19+01:00"
+  "updatedAt": "2026-12-04T00:11:20+01:00"
 }
