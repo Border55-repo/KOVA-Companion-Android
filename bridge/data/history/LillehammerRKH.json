@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "012a853bd34fce5709738046",
+      "observedAt": "2026-12-03T21:51:16+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "457723ebc5715bd8",
+        "dateIso": "2026-12-10",
+        "dateLabel": "2026-12-10",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Båresurring: Medlemskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      },
+      "oldEvent": {
+        "id": "ad7f24217e2f6e71",
+        "dateIso": "2026-12-10",
+        "dateLabel": "2026-12-10",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vinterøvelse: Medlemskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "c6275278df37b14b51728285",
       "observedAt": "2026-12-02T00:10:55+01:00",
       "organization": "LillehammerRKH",
@@ -479,5 +503,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:10:55+01:00"
+  "updatedAt": "2026-12-03T21:51:16+01:00"
 }
