@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a9279c114db8f0dbf570260d",
+      "observedAt": "2026-12-03T19:53:28+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "changed",
+      "event": {
+        "id": "8da41eaa4706e1f9",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Julebord: Oppmøte røde kors huset.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      },
+      "oldEvent": {
+        "id": "aa487e098c337c06",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Julebord: Oppmøte røde kors huset.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "025cbeb10839ca0bc109db97",
       "observedAt": "2026-12-03T00:11:39+01:00",
       "organization": "RKSarpsborg",
@@ -1250,5 +1274,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:11:39+01:00"
+  "updatedAt": "2026-12-03T19:53:28+01:00"
 }
