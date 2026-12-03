@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6fa8a38d4ae7dab9afdb1b57",
+      "observedAt": "2026-12-04T00:16:30+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "c3aa535464558757",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "08:00",
+        "type": "Aktivitet",
+        "description": "RECCEX 2026 - MOSS: Oppmøte på huset i moss kl 10.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "a9279c114db8f0dbf570260d",
       "observedAt": "2026-12-03T19:53:28+01:00",
       "organization": "RKSarpsborg",
@@ -1274,5 +1289,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T19:53:28+01:00"
+  "updatedAt": "2026-12-04T00:16:30+01:00"
 }

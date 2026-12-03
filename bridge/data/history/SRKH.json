@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "86f5d34429004f171f922635",
+      "observedAt": "2026-12-04T00:16:32+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9888ef2a136576a3",
+        "dateIso": "2026-09-05",
+        "dateLabel": "2026-09-05",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Fotballvakt: Sotra - Vidar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "4e0cd1d937515588282f0752",
       "observedAt": "2026-12-03T15:56:23+01:00",
       "organization": "SRKH",
@@ -1091,5 +1106,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T15:56:23+01:00"
+  "updatedAt": "2026-12-04T00:16:32+01:00"
 }
