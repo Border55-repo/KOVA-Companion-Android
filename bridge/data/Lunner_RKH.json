@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-03T00:06:17+01:00",
-  "checkedAt": "2026-12-03T19:51:23+01:00",
+  "updatedAt": "2026-12-03T20:11:22+01:00",
+  "checkedAt": "2026-12-03T20:11:22+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 59,
+  "eventCount": 58,
   "changes": {
     "added": 0,
     "removed": 1,
@@ -384,15 +384,6 @@
       "time": "11:00",
       "type": "Aktivitet",
       "description": "Taks av Scooter:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
-    {
-      "id": "aca364bbcf5d1ed3",
-      "dateIso": "2026-12-03",
-      "dateLabel": "2026-12-03",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Medlemsmøte: Tema: brudd og bruddskader",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
     },
     {

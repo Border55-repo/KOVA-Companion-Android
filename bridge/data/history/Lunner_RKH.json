@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bc0e2d624b4aaca7a6fdd9cc",
+      "observedAt": "2026-12-03T20:11:22+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "aca364bbcf5d1ed3",
+        "dateIso": "2026-12-03",
+        "dateLabel": "2026-12-03",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Medlemsmøte: Tema: brudd og bruddskader",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "dcedfec425d948ff178522b6",
       "observedAt": "2026-12-03T00:06:17+01:00",
       "organization": "Lunner RKH",
@@ -1106,5 +1121,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:06:17+01:00"
+  "updatedAt": "2026-12-03T20:11:22+01:00"
 }
