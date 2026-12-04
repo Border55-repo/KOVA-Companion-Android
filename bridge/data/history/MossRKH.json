@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "88abcbce87e16feba7907dce",
+      "observedAt": "2026-12-05T00:10:41+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e35b2db84a2230d4",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "09:30",
+        "type": "Ambulansevakt",
+        "description": "Kråketråkken 2026: Ambulansevakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "13d8488e586b8b9f87b45d4b",
       "observedAt": "2026-12-04T00:11:24+01:00",
       "organization": "MossRKH",
@@ -1160,5 +1175,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:11:24+01:00"
+  "updatedAt": "2026-12-05T00:10:41+01:00"
 }

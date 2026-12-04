@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "41dfe4e2d8403d21909a0262",
+      "observedAt": "2026-12-05T00:10:39+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "723642a03fda23a5",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "09:00",
+        "type": "Ambulansevakt",
+        "description": "Bistand Moss: Ktåketråkken",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "2015a9a1be220ef856fc4e59",
+      "observedAt": "2026-12-05T00:10:39+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "cf0a06ed91ad5997",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "12:00",
+        "type": "Aktivitet",
+        "description": "Tauredningsgruppe: Kun for tauredningsgruppa hos Fred",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "df9c3b422e8eda4ec9eb3c01",
       "observedAt": "2026-12-04T13:11:20+01:00",
       "organization": "MORKH",
@@ -2471,5 +2501,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T13:11:20+01:00"
+  "updatedAt": "2026-12-05T00:10:39+01:00"
 }

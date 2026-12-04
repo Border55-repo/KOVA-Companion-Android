@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b185697c2e814b2585cc1d51",
+      "observedAt": "2026-12-05T00:10:43+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "175ae32ba5035bc1",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "09:45",
+        "type": "Sanitetsvakt",
+        "description": "KnarvikMila 2026: NaturMila/3km/MiniMila&KnøtteMila",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "b38be51484d5c76c236cdf13",
       "observedAt": "2026-12-04T00:11:26+01:00",
       "organization": "NRKH",
@@ -1412,5 +1427,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:11:26+01:00"
+  "updatedAt": "2026-12-05T00:10:43+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-11-22T22:20:02+01:00",
-  "checkedAt": "2026-12-04T23:55:42+01:00",
+  "updatedAt": "2026-12-05T00:10:47+01:00",
+  "checkedAt": "2026-12-05T00:10:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH",
-  "eventCount": 31,
+  "eventCount": 30,
   "changes": {
     "added": 0,
-    "removed": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7af2b10286df418f",
-      "dateIso": "2026-09-06",
-      "dateLabel": "2026-09-06",
-      "time": "09:30",
-      "type": "Øvelse",
-      "description": "NRH-samling:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH"
-    },
     {
       "id": "f40a09b49535969b",
       "dateIso": "2026-09-14",

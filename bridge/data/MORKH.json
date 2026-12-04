@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T13:11:20+01:00",
-  "checkedAt": "2026-12-04T23:50:40+01:00",
+  "updatedAt": "2026-12-05T00:10:39+01:00",
+  "checkedAt": "2026-12-05T00:10:39+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 99,
+  "eventCount": 97,
   "changes": {
     "added": 0,
-    "removed": 0,
-    "changed": 1
+    "removed": 2,
+    "changed": 0
   },
   "events": [
-    {
-      "id": "723642a03fda23a5",
-      "dateIso": "2026-09-06",
-      "dateLabel": "2026-09-06",
-      "time": "09:00",
-      "type": "Ambulansevakt",
-      "description": "Bistand Moss: Ktåketråkken",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "cf0a06ed91ad5997",
-      "dateIso": "2026-09-06",
-      "dateLabel": "2026-09-06",
-      "time": "12:00",
-      "type": "Aktivitet",
-      "description": "Tauredningsgruppe: Kun for tauredningsgruppa hos Fred",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "058c488cb8176e82",
       "dateIso": "2026-09-07",

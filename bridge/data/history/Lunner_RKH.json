@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "308dc2701701916a7d4c309f",
+      "observedAt": "2026-12-05T00:10:37+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "7df17dbd9c47699f",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "11:30",
+        "type": "Sanitetsvakt",
+        "description": "Løp for meg: Harestua",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "57b9a282e381ef2a9b42356a",
       "observedAt": "2026-12-04T00:11:18+01:00",
       "organization": "Lunner RKH",
@@ -1136,5 +1151,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:11:18+01:00"
+  "updatedAt": "2026-12-05T00:10:37+01:00"
 }

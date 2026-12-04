@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c2eb5d67a1d7ad2e5f6f0a80",
+      "observedAt": "2026-12-05T00:10:47+01:00",
+      "organization": "BøSauheradRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7af2b10286df418f",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "09:30",
+        "type": "Øvelse",
+        "description": "NRH-samling:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH"
+      }
+    },
+    {
       "changeId": "257d7012923cc8f873a86c71",
       "observedAt": "2026-11-04T19:35:32+01:00",
       "organization": "BøSauheradRKH",
@@ -1022,5 +1037,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-04T19:35:32+01:00"
+  "updatedAt": "2026-12-05T00:10:47+01:00"
 }
