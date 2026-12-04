@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T00:11:20+01:00",
-  "checkedAt": "2026-12-04T12:51:12+01:00",
+  "updatedAt": "2026-12-04T13:11:20+01:00",
+  "checkedAt": "2026-12-04T13:11:20+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
   "eventCount": 99,
   "changes": {
     "added": 0,
-    "removed": 3,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -648,12 +648,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "91d32546f2f13cd6",
+      "id": "dbf5beabe4fe9139",
       "dateIso": "2026-12-08",
       "dateLabel": "2026-12-08",
       "time": "18:30",
       "type": "Korpskveld",
-      "description": "Korpskveld: Tema kommer",
+      "description": "Korpskveld: Søksøvelse i nærområdet - Vi får også besøk fra Moss! Klær etter vær.",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
