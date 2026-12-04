@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "aeeab0b20701a010e643c316",
+      "observedAt": "2026-12-05T00:15:42+01:00",
+      "organization": "SRKH AMB",
+      "kind": "removed",
+      "event": {
+        "id": "b1469cce6f661fe7",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt OUS: Suppleringsvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH+AMB"
+      }
+    },
+    {
       "changeId": "edcbe05863645668abd2ae63",
       "observedAt": "2026-12-03T00:16:19+01:00",
       "organization": "SRKH AMB",
@@ -62,5 +77,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:16:19+01:00"
+  "updatedAt": "2026-12-05T00:15:42+01:00"
 }

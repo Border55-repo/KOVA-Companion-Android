@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0f7e221a29f6470d22abe283",
+      "observedAt": "2026-12-05T00:15:40+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "be746670c73aae72",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "S08-vakt: Vålerenga: Kampstart kl. 17:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "6fa8a38d4ae7dab9afdb1b57",
       "observedAt": "2026-12-04T00:16:30+01:00",
       "organization": "RKSarpsborg",
@@ -1289,5 +1304,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:16:30+01:00"
+  "updatedAt": "2026-12-05T00:15:40+01:00"
 }
