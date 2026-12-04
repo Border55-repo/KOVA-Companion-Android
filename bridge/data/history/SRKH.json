@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "15d192e900d348d7749cad14",
+      "observedAt": "2026-12-04T13:16:20+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "2e77b64e1d45c1d0",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "20:00",
+        "type": "Sanitetsvakt",
+        "description": "Nyttårsvakt: Frivillig vakt, med de andre korpsene. Mer info kommer.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "86f5d34429004f171f922635",
       "observedAt": "2026-12-04T00:16:32+01:00",
       "organization": "SRKH",
@@ -1106,5 +1121,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:16:32+01:00"
+  "updatedAt": "2026-12-04T13:16:20+01:00"
 }
