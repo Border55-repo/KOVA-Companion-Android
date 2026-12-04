@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "834221116a9242f73bdb2507",
+      "observedAt": "2026-12-05T00:00:44+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "aa8860e3cf4a5643",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "07:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsturneringen 2026: 51 til, 53 tilbake",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "4db73a020d80c6e120c2ce4f",
+      "observedAt": "2026-12-05T00:00:44+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "ebd2f100c8f9ddcb",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "12:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsturneringen 2026: 53 til, 51 tilbake",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "f2c84b379fc6257aff59d504",
       "observedAt": "2026-12-04T00:01:17+01:00",
       "organization": "Skedsmo RKH",
@@ -1520,5 +1550,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:17+01:00"
+  "updatedAt": "2026-12-05T00:00:44+01:00"
 }

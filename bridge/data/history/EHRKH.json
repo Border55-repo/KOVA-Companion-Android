@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "040aa2d539c7cf8ca335694c",
+      "observedAt": "2026-12-05T00:00:39+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0ff3d756b0dfe34b",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "12:00",
+        "type": "Profilering",
+        "description": "Kom deg ut dagen: Kom deg ut dagen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "4b8cda79d1dde1ae9ba7e8b3",
       "observedAt": "2026-12-02T00:00:45+01:00",
       "organization": "EHRKH",
@@ -1112,5 +1127,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:00:45+01:00"
+  "updatedAt": "2026-12-05T00:00:39+01:00"
 }

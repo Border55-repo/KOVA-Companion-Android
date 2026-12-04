@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T00:01:14+01:00",
-  "checkedAt": "2026-12-04T23:55:36+01:00",
+  "updatedAt": "2026-12-05T00:00:42+01:00",
+  "checkedAt": "2026-12-05T00:00:42+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 99,
+  "eventCount": 98,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7d84bb8a2aad8e3b",
-      "dateIso": "2026-09-06",
-      "dateLabel": "2026-09-06",
-      "time": "08:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitet: Enduroritt Varingskollen: Sanitetsvakt under Endurorittet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "8dde526ae238fccf",
       "dateIso": "2026-09-08",

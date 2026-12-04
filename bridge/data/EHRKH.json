@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:00:45+01:00",
-  "checkedAt": "2026-12-04T23:55:36+01:00",
+  "updatedAt": "2026-12-05T00:00:39+01:00",
+  "checkedAt": "2026-12-05T00:00:39+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH",
-  "eventCount": 45,
+  "eventCount": 44,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0ff3d756b0dfe34b",
-      "dateIso": "2026-09-06",
-      "dateLabel": "2026-09-06",
-      "time": "12:00",
-      "type": "Profilering",
-      "description": "Kom deg ut dagen: Kom deg ut dagen",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
-    },
     {
       "id": "a0cdc60708e53850",
       "dateIso": "2026-09-08",

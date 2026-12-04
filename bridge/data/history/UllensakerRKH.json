@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "53985604410ec76b3cbd43b3",
+      "observedAt": "2026-12-05T00:00:48+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ea7faac92797355f",
+        "dateIso": "2026-09-06",
+        "dateLabel": "2026-09-06",
+        "time": "09:00",
+        "type": "Ambulansevakt",
+        "description": "Dragrace Gardermoen-Ambulanse:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "9dbdeb5f8e04c41b099c987a",
       "observedAt": "2026-12-04T00:01:21+01:00",
       "organization": "UllensakerRKH",
@@ -2516,5 +2531,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:21+01:00"
+  "updatedAt": "2026-12-05T00:00:48+01:00"
 }

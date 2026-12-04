@@ -8,13 +8,13 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-12-04T23:20:51+01:00",
-  "lastSuccessfulRunAt": "2026-12-04T23:20:51+01:00",
-  "lastFullySuccessfulRunAt": "2026-12-04T23:20:51+01:00",
+  "checkedAt": "2026-12-05T00:00:56+01:00",
+  "lastSuccessfulRunAt": "2026-12-05T00:00:56+01:00",
+  "lastFullySuccessfulRunAt": "2026-12-05T00:00:56+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-12-04T21:20:50+01:00",
-  "lastPushCount": 1,
+  "lastPushAt": "2026-12-05T00:00:56+01:00",
+  "lastPushCount": 5,
   "organizationCount": 41,
   "helpCorpsCount": 37,
   "polledThisRun": 14,
@@ -25,9 +25,9 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "eventCount": 45,
-      "updatedAt": "2026-12-02T00:00:45+01:00",
-      "checkedAt": "2026-12-04T23:20:37+01:00",
+      "eventCount": 44,
+      "updatedAt": "2026-12-05T00:00:39+01:00",
+      "checkedAt": "2026-12-05T00:00:41+01:00",
       "error": null
     },
     {
@@ -36,9 +36,9 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "eventCount": 99,
-      "updatedAt": "2026-12-04T00:01:14+01:00",
-      "checkedAt": "2026-12-04T23:20:37+01:00",
+      "eventCount": 98,
+      "updatedAt": "2026-12-05T00:00:42+01:00",
+      "checkedAt": "2026-12-05T00:00:44+01:00",
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "eventCount": 90,
-      "updatedAt": "2026-12-04T00:01:17+01:00",
-      "checkedAt": "2026-12-04T23:20:38+01:00",
+      "eventCount": 88,
+      "updatedAt": "2026-12-05T00:00:44+01:00",
+      "checkedAt": "2026-12-05T00:00:47+01:00",
       "error": null
     },
     {
@@ -58,9 +58,9 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "eventCount": 141,
-      "updatedAt": "2026-12-04T00:01:21+01:00",
-      "checkedAt": "2026-12-04T23:20:39+01:00",
+      "eventCount": 140,
+      "updatedAt": "2026-12-05T00:00:48+01:00",
+      "checkedAt": "2026-12-05T00:00:49+01:00",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "status": "ok",
       "eventCount": 71,
       "updatedAt": "2026-12-04T16:00:49+01:00",
-      "checkedAt": "2026-12-04T23:20:40+01:00",
+      "checkedAt": "2026-12-05T00:00:49+01:00",
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "status": "ok",
       "eventCount": 41,
       "updatedAt": "2026-11-30T17:41:29+01:00",
-      "checkedAt": "2026-12-04T23:20:40+01:00",
+      "checkedAt": "2026-12-05T00:00:50+01:00",
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "status": "ok",
       "eventCount": 17,
       "updatedAt": "2026-11-30T00:01:39+01:00",
-      "checkedAt": "2026-12-04T23:20:41+01:00",
+      "checkedAt": "2026-12-05T00:00:50+01:00",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "status": "ok",
       "eventCount": 41,
       "updatedAt": "2026-12-03T20:01:20+01:00",
-      "checkedAt": "2026-12-04T23:20:41+01:00",
+      "checkedAt": "2026-12-05T00:00:51+01:00",
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "status": "ok",
       "eventCount": 43,
       "updatedAt": "2026-12-04T00:01:26+01:00",
-      "checkedAt": "2026-12-04T23:20:42+01:00",
+      "checkedAt": "2026-12-05T00:00:52+01:00",
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "status": "ok",
       "eventCount": 2,
       "updatedAt": "2026-11-22T22:49:12+01:00",
-      "checkedAt": "2026-12-04T23:20:43+01:00",
+      "checkedAt": "2026-12-05T00:00:52+01:00",
       "error": null
     },
     {
@@ -137,40 +137,40 @@
       "status": "ok",
       "eventCount": 52,
       "updatedAt": "2026-12-04T00:01:27+01:00",
-      "checkedAt": "2026-12-04T23:20:43+01:00",
+      "checkedAt": "2026-12-05T00:00:53+01:00",
       "error": null
     },
     {
-      "name": "Arna og Åsane Røde Kors Hjelpekorps",
-      "code": "AÅRKH",
+      "name": "Asker Røde Kors Hjelpekorps",
+      "code": "AskerRKH",
       "category": "hjelpekorps",
-      "file": "A_RKH.json",
+      "file": "AskerRKH.json",
       "status": "ok",
-      "eventCount": 12,
-      "updatedAt": "2026-12-04T00:01:28+01:00",
-      "checkedAt": "2026-12-04T23:20:44+01:00",
+      "eventCount": 30,
+      "updatedAt": "2026-11-29T12:15:35+01:00",
+      "checkedAt": "2026-12-05T00:00:53+01:00",
       "error": null
     },
     {
-      "name": "Bærum Røde Kors Hjelpekorps",
-      "code": "BærumRKH",
+      "name": "Brandbu Røde Kors Hjelpekorps",
+      "code": "BrandbuRKH",
       "category": "hjelpekorps",
-      "file": "B_rumRKH.json",
+      "file": "BrandbuRKH.json",
       "status": "ok",
-      "eventCount": 101,
-      "updatedAt": "2026-12-04T11:36:19+01:00",
-      "checkedAt": "2026-12-04T23:20:44+01:00",
+      "eventCount": 19,
+      "updatedAt": "2026-12-03T00:16:16+01:00",
+      "checkedAt": "2026-12-05T00:00:54+01:00",
       "error": null
     },
     {
-      "name": "Halden Røde Kors Hjelpekorps",
-      "code": "HaldenRKH",
+      "name": "Fana Røde Kors Hjelpekorps",
+      "code": "Fana RKH",
       "category": "hjelpekorps",
-      "file": "HaldenRKH.json",
+      "file": "Fana_RKH.json",
       "status": "ok",
-      "eventCount": 118,
-      "updatedAt": "2026-12-04T21:20:43+01:00",
-      "checkedAt": "2026-12-04T23:20:46+01:00",
+      "eventCount": 67,
+      "updatedAt": "2026-12-04T00:06:21+01:00",
+      "checkedAt": "2026-12-05T00:00:55+01:00",
       "error": null
     }
   ]
