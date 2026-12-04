@@ -2,6 +2,336 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dace06da5bce7a7ed75d4f0d",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "de00f5d9cb54bda8",
+        "dateIso": "2027-03-15",
+        "dateLabel": "2027-03-15",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "723f8383ac775d5b15e46a75",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "c67e88942af07719",
+        "dateIso": "2027-03-26",
+        "dateLabel": "2027-03-26",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "22af90a86012c8a281a42df0",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "fadcb3b41be8a9dc",
+        "dateIso": "2027-03-27",
+        "dateLabel": "2027-03-27",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "ccc13d48d88bb90bf5a06d02",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "6db457f6173afdae",
+        "dateIso": "2027-04-11",
+        "dateLabel": "2027-04-11",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "730e84df8fd2540a18fd9869",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "5307749ba5ecf429",
+        "dateIso": "2027-04-30",
+        "dateLabel": "2027-04-30",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "fd42077ac0aae1231f1fe246",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "860f113bb5f1fe16",
+        "dateIso": "2027-05-10",
+        "dateLabel": "2027-05-10",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "220b4f00de7e6afdda2d3275",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "ef297db7b5e7fc53",
+        "dateIso": "2027-06-02",
+        "dateLabel": "2027-06-02",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "e2599463412775c8abc0020b",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "f3e3354e95deca33",
+        "dateIso": "2027-06-11",
+        "dateLabel": "2027-06-11",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "282ba61e4cd181de489e3586",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "545cda445223e44c",
+        "dateIso": "2027-06-19",
+        "dateLabel": "2027-06-19",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "e02aae738d56a489ed9628a4",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "f3157a16b47dbb0c",
+        "dateIso": "2027-07-02",
+        "dateLabel": "2027-07-02",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "2f571fa18aae740cccbe27ff",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "9cdf72733a1f1e7c",
+        "dateIso": "2027-07-18",
+        "dateLabel": "2027-07-18",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "70b3a6924ddbff72a7c39170",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "7b10bbd47a2e0af8",
+        "dateIso": "2027-08-02",
+        "dateLabel": "2027-08-02",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "767e8de38fa84fc988a6aaf1",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "aa8a62fd57f44615",
+        "dateIso": "2027-08-12",
+        "dateLabel": "2027-08-12",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "329252ee6a58fc7c2f17ff15",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "db51fe193eccdd61",
+        "dateIso": "2027-08-19",
+        "dateLabel": "2027-08-19",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "8c4f9ac5249517589f1954c1",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "47a8b40f4f9b1115",
+        "dateIso": "2027-08-28",
+        "dateLabel": "2027-08-28",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "5cec4097d06d50bf87c38b24",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "8ae4940f5a8fc5d1",
+        "dateIso": "2027-09-10",
+        "dateLabel": "2027-09-10",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "ded90d5ef2976486fdd0a647",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "5ab4155b86b22e04",
+        "dateIso": "2027-09-24",
+        "dateLabel": "2027-09-24",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "67fcdb4c9d434deb2a8b90bf",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "87da239741e5a905",
+        "dateIso": "2027-10-09",
+        "dateLabel": "2027-10-09",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "25c7fff465c4e373d63f0b49",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "46c27b185343906c",
+        "dateIso": "2027-10-24",
+        "dateLabel": "2027-10-24",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "0f0e4bcabfa8ce9d6993e724",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "5f2ae16070952bc2",
+        "dateIso": "2027-11-04",
+        "dateLabel": "2027-11-04",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "bcf31a7a1848daf08d41c003",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "dd23943fd8148128",
+        "dateIso": "2027-11-15",
+        "dateLabel": "2027-11-15",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
+      "changeId": "fc815f6c0e8022ed48f767e0",
+      "observedAt": "2026-12-04T16:00:48+01:00",
+      "organization": "SkienRKH",
+      "kind": "added",
+      "event": {
+        "id": "eb39d8a39891153e",
+        "dateIso": "2027-11-28",
+        "dateLabel": "2027-11-28",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "b1a3676d29b4ffe3618dcabf",
       "observedAt": "2026-12-04T15:40:37+01:00",
       "organization": "SkienRKH",
@@ -986,5 +1316,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T15:40:37+01:00"
+  "updatedAt": "2026-12-04T16:00:48+01:00"
 }
