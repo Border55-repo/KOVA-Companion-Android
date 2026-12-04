@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-03T12:46:09+01:00",
-  "count": 42,
-  "helpCorpsCount": 38,
+  "updatedAt": "2026-12-04T01:01:18+01:00",
+  "count": 41,
+  "helpCorpsCount": 37,
   "organizations": [
     {
       "name": "Arna og Åsane Røde Kors Hjelpekorps",
@@ -48,11 +48,6 @@
     {
       "name": "Fana Røde Kors Hjelpekorps",
       "code": "Fana RKH",
-      "category": "hjelpekorps"
-    },
-    {
-      "name": "Gjøvik Røde Kors Hjelpekorps",
-      "code": "GRKH",
       "category": "hjelpekorps"
     },
     {
