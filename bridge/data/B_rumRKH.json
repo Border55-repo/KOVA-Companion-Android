@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T00:01:30+01:00",
-  "checkedAt": "2026-12-04T11:21:15+01:00",
+  "updatedAt": "2026-12-04T11:36:19+01:00",
+  "checkedAt": "2026-12-04T11:36:19+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH",
-  "eventCount": 100,
+  "eventCount": 101,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -519,6 +519,15 @@
       "time": "17:30",
       "type": "Interne møter",
       "description": "Lokalrådsmøte: Januar",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+    },
+    {
+      "id": "e46b8c6034ebd923",
+      "dateIso": "2027-01-06",
+      "dateLabel": "2027-01-06",
+      "time": "18:00",
+      "type": "Interne kurs",
+      "description": "Aspirantkveld: Grunnleggende førstehjelp",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
     },
     {

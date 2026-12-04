@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "334e29f53a7717edd56440ee",
+      "observedAt": "2026-12-04T11:36:19+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "e46b8c6034ebd923",
+        "dateIso": "2027-01-06",
+        "dateLabel": "2027-01-06",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Aspirantkveld: Grunnleggende førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "0ae4d43c01f976e26974d789",
       "observedAt": "2026-12-04T00:01:30+01:00",
       "organization": "BærumRKH",
@@ -2111,5 +2126,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:30+01:00"
+  "updatedAt": "2026-12-04T11:36:19+01:00"
 }
