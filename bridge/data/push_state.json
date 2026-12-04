@@ -1,7 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:20:48+01:00",
+  "updatedAt": "2026-12-04T16:40:51+01:00",
   "sent": {
+    "bcf31a7a1848daf08d41c003": "2026-12-04T16:40:51+01:00",
+    "fc815f6c0e8022ed48f767e0": "2026-12-04T16:40:51+01:00",
     "2f571fa18aae740cccbe27ff": "2026-12-04T16:20:48+01:00",
     "70b3a6924ddbff72a7c39170": "2026-12-04T16:20:48+01:00",
     "767e8de38fa84fc988a6aaf1": "2026-12-04T16:20:48+01:00",
@@ -1999,40 +2001,7 @@
     "4922ca40b98aa1333eba7830": "2026-10-05T15:11:33+02:00",
     "e24c9b0ec9388380e82e0a4e": "2026-10-05T11:26:36+02:00",
     "8bd4c0f6e986b183a4373b0a": "2026-10-05T10:36:32+02:00",
-    "fe767bd1dfd3b3755bfd744e": "2026-10-05T10:36:32+02:00",
-    "7e6fe70628a937e4934db77e": "2026-10-05T10:36:32+02:00",
-    "e24d7b98ed10502da0b20ffa": "2026-10-05T10:36:32+02:00"
+    "fe767bd1dfd3b3755bfd744e": "2026-10-05T10:36:32+02:00"
   },
-  "pending": {
-    "bcf31a7a1848daf08d41c003": {
-      "changeId": "bcf31a7a1848daf08d41c003",
-      "observedAt": "2026-12-04T16:00:48+01:00",
-      "organization": "SkienRKH",
-      "kind": "added",
-      "event": {
-        "id": "dd23943fd8148128",
-        "dateIso": "2027-11-15",
-        "dateLabel": "2027-11-15",
-        "time": "17:30",
-        "type": "Sanitetsvakt",
-        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
-      }
-    },
-    "fc815f6c0e8022ed48f767e0": {
-      "changeId": "fc815f6c0e8022ed48f767e0",
-      "observedAt": "2026-12-04T16:00:48+01:00",
-      "organization": "SkienRKH",
-      "kind": "added",
-      "event": {
-        "id": "eb39d8a39891153e",
-        "dateIso": "2027-11-28",
-        "dateLabel": "2027-11-28",
-        "time": "17:30",
-        "type": "Sanitetsvakt",
-        "description": "Klosterskogen Travbane: Usikkert tidspunkt",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
-      }
-    }
-  }
+  "pending": {}
 }
