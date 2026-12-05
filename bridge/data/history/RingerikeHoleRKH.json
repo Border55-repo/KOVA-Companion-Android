@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1c0d454ef1754ea1c84c6f35",
+      "observedAt": "2026-12-06T00:15:44+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "removed",
+      "event": {
+        "id": "5d80e755e6f8d6b9",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Faks kurs",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "541ac9fc4577128382399016",
       "observedAt": "2026-11-29T00:05:35+01:00",
       "organization": "RingerikeHoleRKH",
@@ -314,5 +329,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T00:05:35+01:00"
+  "updatedAt": "2026-12-06T00:15:44+01:00"
 }
