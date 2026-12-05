@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dc4313307af87d19b203ffe3",
+      "observedAt": "2026-12-05T13:55:37+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "daa8c36b784771cb",
+        "dateIso": "2027-04-11",
+        "dateLabel": "2027-04-11",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Sprintløp med Norgescup: Porsgrunn O-lag, tid er oppmøte på huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "3162e659065190975aefee7f",
       "observedAt": "2026-12-05T13:15:36+01:00",
       "organization": "PorsgrunnRKH",
@@ -683,5 +698,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T13:15:36+01:00"
+  "updatedAt": "2026-12-05T13:55:37+01:00"
 }

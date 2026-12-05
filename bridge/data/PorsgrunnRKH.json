@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T13:15:36+01:00",
-  "checkedAt": "2026-12-05T13:35:41+01:00",
+  "updatedAt": "2026-12-05T13:55:37+01:00",
+  "checkedAt": "2026-12-05T13:55:37+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH",
-  "eventCount": 35,
+  "eventCount": 36,
   "changes": {
-    "added": 9,
+    "added": 1,
     "removed": 0,
     "changed": 0
   },
@@ -330,6 +330,15 @@
       "time": "09:30",
       "type": "Vintervakt",
       "description": "Vintervakt: Haukelifjell skisenter",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+    },
+    {
+      "id": "daa8c36b784771cb",
+      "dateIso": "2027-04-11",
+      "dateLabel": "2027-04-11",
+      "time": "09:00",
+      "type": "Sanitetsvakt",
+      "description": "Sprintløp med Norgescup: Porsgrunn O-lag, tid er oppmøte på huset",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
     }
   ]
