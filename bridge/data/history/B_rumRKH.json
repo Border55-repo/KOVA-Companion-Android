@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "15dce261970a9814c9b17265",
+      "observedAt": "2026-12-06T00:05:48+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b3e1eb69bc9e6fa0",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "RK34: Supplering for OUS: Ordinær OUS vakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "334e29f53a7717edd56440ee",
       "observedAt": "2026-12-04T11:36:19+01:00",
       "organization": "BærumRKH",
@@ -2126,5 +2141,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T11:36:19+01:00"
+  "updatedAt": "2026-12-06T00:05:48+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1712b119bf3a182ab55eeede",
+      "observedAt": "2026-12-06T00:05:42+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a8710a87e6c091e0",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "20:00",
+        "type": "Eksterne møter",
+        "description": "Infomøte HK: Infomøte HK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "737f37e7a2166a8ec65b2a7a",
       "observedAt": "2026-12-03T10:51:18+01:00",
       "organization": "LaksevaagRKH",
@@ -1580,5 +1595,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T10:51:18+01:00"
+  "updatedAt": "2026-12-06T00:05:42+01:00"
 }
