@@ -2,6 +2,141 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3162e659065190975aefee7f",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "3e54db7a782ff84e",
+        "dateIso": "2027-02-13",
+        "dateLabel": "2027-02-13",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "8559680c111c8454183d3224",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "5bc873341ba65ac1",
+        "dateIso": "2027-02-14",
+        "dateLabel": "2027-02-14",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "0a87b839c0df55eab2965ecf",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "926bcd68340b7c0f",
+        "dateIso": "2027-02-15",
+        "dateLabel": "2027-02-15",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "9700ceceb9ab216fee87feff",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "3f3f7883eb6bb505",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "26b60f3157f000f2f7e131fa",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "82f1f44f6f4ca7dc",
+        "dateIso": "2027-02-17",
+        "dateLabel": "2027-02-17",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "42ddc5565e78462e45b5aaa1",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "ac275a63dcf5cba3",
+        "dateIso": "2027-02-18",
+        "dateLabel": "2027-02-18",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "fb274e0216306eb0a5ba3943",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "660b1b25603107d8",
+        "dateIso": "2027-02-19",
+        "dateLabel": "2027-02-19",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "8610c6e7f32883946a65085b",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "c50a5531d10b4a22",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "72355592ce1332f1d8d0be2b",
+      "observedAt": "2026-12-05T13:15:36+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "added",
+      "event": {
+        "id": "43eaa9532520780f",
+        "dateIso": "2027-02-21",
+        "dateLabel": "2027-02-21",
+        "time": "09:30",
+        "type": "Vintervakt",
+        "description": "Vintervakt: Haukelifjell skisenter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "319ef9586173e78696cb21d8",
       "observedAt": "2026-12-05T00:15:37+01:00",
       "organization": "PorsgrunnRKH",
@@ -548,5 +683,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:15:37+01:00"
+  "updatedAt": "2026-12-05T13:15:36+01:00"
 }
