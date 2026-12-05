@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c4be887bd87335e5af849bc4",
+      "observedAt": "2026-12-06T00:00:38+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "87e61ab023e9a83f",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "18:00",
+        "type": "Rådsmøte",
+        "description": "Ekstraordinært valgmøte 2026 og rådsmøte nr7: Ekstraordinært valgmøte 2026",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "b9919aa960c4f533477b5464",
       "observedAt": "2026-11-30T17:41:29+01:00",
       "organization": "SteinkjerRKH",
@@ -728,5 +743,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T17:41:29+01:00"
+  "updatedAt": "2026-12-06T00:00:38+01:00"
 }

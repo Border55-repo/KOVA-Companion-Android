@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T00:00:48+01:00",
-  "checkedAt": "2026-12-05T23:55:45+01:00",
+  "updatedAt": "2026-12-06T00:00:34+01:00",
+  "checkedAt": "2026-12-06T00:00:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 140,
+  "eventCount": 139,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "f2c0019d70542417",
-      "dateIso": "2026-09-07",
-      "dateLabel": "2026-09-07",
-      "time": "11:30",
-      "type": "Aktivitet",
-      "description": "RK 3.1 EU Kontroll:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "fcad9e521ee2a8a6",
       "dateIso": "2026-09-08",
