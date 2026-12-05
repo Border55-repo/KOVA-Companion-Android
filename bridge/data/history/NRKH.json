@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e92c198262d14ea3161b974e",
+      "observedAt": "2026-12-06T00:10:42+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b0352cfa21b91b23",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Interessepåmelding, Nordhordland 66: Patrulje/trening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "b185697c2e814b2585cc1d51",
       "observedAt": "2026-12-05T00:10:43+01:00",
       "organization": "NRKH",
@@ -1427,5 +1442,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:10:43+01:00"
+  "updatedAt": "2026-12-06T00:10:42+01:00"
 }

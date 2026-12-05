@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d7a2775178e44d97866d0173",
+      "observedAt": "2026-12-06T00:10:46+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "09d0d6a2b9f3123f",
+        "dateIso": "2026-09-07",
+        "dateLabel": "2026-09-07",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Mandagsmiddag og infomøte: September",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "5ae3d159f94f1d814593d689",
       "observedAt": "2026-12-04T00:06:34+01:00",
       "organization": "Bergen RKH",
@@ -2180,5 +2195,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:06:34+01:00"
+  "updatedAt": "2026-12-06T00:10:46+01:00"
 }
