@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "be6f2951ad27f525855f1809",
+      "observedAt": "2026-12-06T10:01:20+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "9bab8ed452224e64",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "15:30",
+        "type": "Sanitetsvakt",
+        "description": "Barnefyrverkeri Drøbak 2026: Barnefyrverkeri Drøbakk Havn",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "8ba365195d4f1cb9b94e8e0a",
       "observedAt": "2026-12-04T00:01:27+01:00",
       "organization": "VÅRKH",
@@ -1010,5 +1025,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:27+01:00"
+  "updatedAt": "2026-12-06T10:01:20+01:00"
 }
