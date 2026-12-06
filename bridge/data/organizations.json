@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-04T01:01:18+01:00",
-  "count": 41,
-  "helpCorpsCount": 37,
+  "updatedAt": "2026-12-06T01:00:35+01:00",
+  "count": 40,
+  "helpCorpsCount": 36,
   "organizations": [
     {
       "name": "Arna og Åsane Røde Kors Hjelpekorps",
@@ -53,11 +53,6 @@
     {
       "name": "Halden Røde Kors Hjelpekorps",
       "code": "HaldenRKH",
-      "category": "hjelpekorps"
-    },
-    {
-      "name": "Hamar Røde Kors Hjelpekorps",
-      "code": "Hamar RKH",
       "category": "hjelpekorps"
     },
     {
