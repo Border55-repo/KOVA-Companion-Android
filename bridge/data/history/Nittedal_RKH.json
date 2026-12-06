@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8e5454d6156b698a9109623a",
+      "observedAt": "2026-12-07T00:01:11+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "8dde526ae238fccf",
+        "dateIso": "2026-09-08",
+        "dateLabel": "2026-09-08",
+        "time": "18:30",
+        "type": "Interne kurs",
+        "description": "Kurs: Praktiske førstehjelpsøvelser: For hele lokalforeningen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "46ade947d14c9b0f19af34ef",
       "observedAt": "2026-12-05T00:00:42+01:00",
       "organization": "Nittedal RKH",
@@ -1742,5 +1757,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:00:42+01:00"
+  "updatedAt": "2026-12-07T00:01:11+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T00:00:39+01:00",
-  "checkedAt": "2026-12-06T23:56:08+01:00",
+  "updatedAt": "2026-12-07T00:01:08+01:00",
+  "checkedAt": "2026-12-07T00:01:08+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH",
-  "eventCount": 44,
+  "eventCount": 43,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a0cdc60708e53850",
-      "dateIso": "2026-09-08",
-      "dateLabel": "2026-09-08",
-      "time": "19:00",
-      "type": "Korpskveld",
-      "description": "Felles korpskveld med Nes : Praktisk øvelse førstehjelp - OPPMØTE HUSET 18:00",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
-    },
     {
       "id": "ea4e6a16bc9021b5",
       "dateIso": "2026-09-12",

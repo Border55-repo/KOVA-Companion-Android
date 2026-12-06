@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T00:00:44+01:00",
-  "checkedAt": "2026-12-06T23:56:10+01:00",
+  "updatedAt": "2026-12-07T00:01:12+01:00",
+  "checkedAt": "2026-12-07T00:01:12+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 88,
+  "eventCount": 87,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8c82e57cf54f2606",
-      "dateIso": "2026-09-08",
-      "dateLabel": "2026-09-08",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskvelder høst 2026: Ambulanse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
     {
       "id": "c3dbe0a25a8a83e5",
       "dateIso": "2026-09-09",

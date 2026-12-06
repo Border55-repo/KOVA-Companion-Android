@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f53ba85cd272d46c2d16e809",
+      "observedAt": "2026-12-07T00:01:22+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7a0d29684054edcf",
+        "dateIso": "2026-09-08",
+        "dateLabel": "2026-09-08",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Korpskveld - Førstehjelp/HLR",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "be6f2951ad27f525855f1809",
       "observedAt": "2026-12-06T10:01:20+01:00",
       "organization": "VÅRKH",
@@ -1025,5 +1040,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T10:01:20+01:00"
+  "updatedAt": "2026-12-07T00:01:22+01:00"
 }

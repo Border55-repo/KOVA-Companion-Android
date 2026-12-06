@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0dd9b8367f0b7f43dbfeebd5",
+      "observedAt": "2026-12-07T00:01:08+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a0cdc60708e53850",
+        "dateIso": "2026-09-08",
+        "dateLabel": "2026-09-08",
+        "time": "19:00",
+        "type": "Korpskveld",
+        "description": "Felles korpskveld med Nes : Praktisk øvelse førstehjelp - OPPMØTE HUSET 18:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "040aa2d539c7cf8ca335694c",
       "observedAt": "2026-12-05T00:00:39+01:00",
       "organization": "EHRKH",
@@ -1127,5 +1142,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:00:39+01:00"
+  "updatedAt": "2026-12-07T00:01:08+01:00"
 }

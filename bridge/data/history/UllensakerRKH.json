@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4791a7047f3ba7edb50551ee",
+      "observedAt": "2026-12-07T00:01:15+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "fcad9e521ee2a8a6",
+        "dateIso": "2026-09-08",
+        "dateLabel": "2026-09-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korskveld: Brann-/strømskader",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "674162db42dc8554b76d8177",
       "observedAt": "2026-12-06T00:00:34+01:00",
       "organization": "UllensakerRKH",
@@ -2546,5 +2561,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:00:34+01:00"
+  "updatedAt": "2026-12-07T00:01:15+01:00"
 }
