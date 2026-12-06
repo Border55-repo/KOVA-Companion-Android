@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9dc16a33b6a9cb22ae92d108",
+      "observedAt": "2026-12-06T19:56:22+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "added",
+      "event": {
+        "id": "3ca266303ca28930",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "09:00",
+        "type": "Øvelse",
+        "description": "Øvelse på Solli: Øvelse med 330 skvadron",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "71f94b9a952204877120f7e7",
+      "observedAt": "2026-12-06T19:56:22+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "51e0999e2cd415ae",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "08:00",
+        "type": "Øvelse",
+        "description": "Øvelse på Solli: Øvelse med 330",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "191871fcb4c9b0b16eb36996",
       "observedAt": "2026-12-06T19:16:18+01:00",
       "organization": "RKSarpsborg",
@@ -1319,5 +1349,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T19:16:18+01:00"
+  "updatedAt": "2026-12-06T19:56:22+01:00"
 }

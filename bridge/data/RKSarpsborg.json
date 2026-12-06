@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-06T19:16:18+01:00",
-  "checkedAt": "2026-12-06T19:36:21+01:00",
+  "updatedAt": "2026-12-06T19:56:22+01:00",
+  "checkedAt": "2026-12-06T19:56:22+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
   "eventCount": 66,
   "changes": {
     "added": 1,
-    "removed": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
@@ -441,12 +441,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
     },
     {
-      "id": "51e0999e2cd415ae",
+      "id": "3ca266303ca28930",
       "dateIso": "2026-12-12",
       "dateLabel": "2026-12-12",
-      "time": "08:00",
+      "time": "09:00",
       "type": "Øvelse",
-      "description": "Øvelse på Solli: Øvelse med 330",
+      "description": "Øvelse på Solli: Øvelse med 330 skvadron",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
     },
     {
