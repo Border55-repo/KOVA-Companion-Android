@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-06T19:56:22+01:00",
-  "checkedAt": "2026-12-06T23:56:16+01:00",
+  "updatedAt": "2026-12-07T00:16:27+01:00",
+  "checkedAt": "2026-12-07T00:16:27+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 66,
+  "eventCount": 64,
   "changes": {
-    "added": 1,
-    "removed": 1,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7b699df43efd8041",
-      "dateIso": "2026-09-08",
-      "dateLabel": "2026-09-08",
-      "time": "17:30",
-      "type": "Øvelse",
-      "description": "RECCEX 2026: Kl. 18:00-00:00",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
-    {
-      "id": "805a5f4cc3cb4db5",
-      "dateIso": "2026-09-08",
-      "dateLabel": "2026-09-08",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpsmøte: UTGÅR Hemmelig øvelse - Erstattes av RECCEX",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "0381c292c737f106",
       "dateIso": "2026-09-10",
