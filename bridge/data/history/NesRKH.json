@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9c40c6af61077f2234c7ad32",
+      "observedAt": "2026-12-07T00:11:24+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6216f7685c48cbf8",
+        "dateIso": "2026-09-08",
+        "dateLabel": "2026-09-08",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld : Praktisk og teoretisk før KFØR",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "67a35fa1339cae2bfb35e6b0",
       "observedAt": "2026-11-30T21:56:34+01:00",
       "organization": "NesRKH",
@@ -419,5 +434,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T21:56:34+01:00"
+  "updatedAt": "2026-12-07T00:11:24+01:00"
 }

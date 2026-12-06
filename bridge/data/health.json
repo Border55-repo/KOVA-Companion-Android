@@ -8,13 +8,13 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-12-07T00:01:25+01:00",
-  "lastSuccessfulRunAt": "2026-12-07T00:01:25+01:00",
-  "lastFullySuccessfulRunAt": "2026-12-07T00:01:25+01:00",
+  "checkedAt": "2026-12-07T00:11:28+01:00",
+  "lastSuccessfulRunAt": "2026-12-07T00:11:28+01:00",
+  "lastFullySuccessfulRunAt": "2026-12-07T00:11:28+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-12-07T00:01:25+01:00",
-  "lastPushCount": 6,
+  "lastPushAt": "2026-12-07T00:11:28+01:00",
+  "lastPushCount": 8,
   "organizationCount": 40,
   "helpCorpsCount": 36,
   "polledThisRun": 13,
@@ -27,7 +27,7 @@
       "status": "ok",
       "eventCount": 43,
       "updatedAt": "2026-12-07T00:01:08+01:00",
-      "checkedAt": "2026-12-07T00:01:10+01:00",
+      "checkedAt": "2026-12-07T00:11:07+01:00",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "status": "ok",
       "eventCount": 97,
       "updatedAt": "2026-12-07T00:01:11+01:00",
-      "checkedAt": "2026-12-07T00:01:12+01:00",
+      "checkedAt": "2026-12-07T00:11:08+01:00",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "eventCount": 87,
       "updatedAt": "2026-12-07T00:01:12+01:00",
-      "checkedAt": "2026-12-07T00:01:14+01:00",
+      "checkedAt": "2026-12-07T00:11:09+01:00",
       "error": null
     },
     {
@@ -60,106 +60,106 @@
       "status": "ok",
       "eventCount": 138,
       "updatedAt": "2026-12-07T00:01:15+01:00",
-      "checkedAt": "2026-12-07T00:01:16+01:00",
+      "checkedAt": "2026-12-07T00:11:10+01:00",
       "error": null
     },
     {
-      "name": "Asker Røde Kors Hjelpekorps",
-      "code": "AskerRKH",
+      "name": "Aurskog-Høland Røde Kors Hjelpekorps",
+      "code": "AHRKH",
       "category": "hjelpekorps",
-      "file": "AskerRKH.json",
+      "file": "AHRKH.json",
+      "status": "ok",
+      "eventCount": 36,
+      "updatedAt": "2026-12-02T00:05:57+01:00",
+      "checkedAt": "2026-12-07T00:11:10+01:00",
+      "error": null
+    },
+    {
+      "name": "Halden Røde Kors Hjelpekorps",
+      "code": "HaldenRKH",
+      "category": "hjelpekorps",
+      "file": "HaldenRKH.json",
+      "status": "ok",
+      "eventCount": 117,
+      "updatedAt": "2026-12-07T00:11:11+01:00",
+      "checkedAt": "2026-12-07T00:11:12+01:00",
+      "error": null
+    },
+    {
+      "name": "Lunner Røde Kors Hjelpekorps",
+      "code": "Lunner RKH",
+      "category": "hjelpekorps",
+      "file": "Lunner_RKH.json",
+      "status": "ok",
+      "eventCount": 56,
+      "updatedAt": "2026-12-05T00:10:37+01:00",
+      "checkedAt": "2026-12-07T00:11:13+01:00",
+      "error": null
+    },
+    {
+      "name": "Mysen og Omegn Røde Kors Hjelpekorps",
+      "code": "MORKH",
+      "category": "hjelpekorps",
+      "file": "MORKH.json",
+      "status": "ok",
+      "eventCount": 92,
+      "updatedAt": "2026-12-07T00:11:13+01:00",
+      "checkedAt": "2026-12-07T00:11:20+01:00",
+      "error": null
+    },
+    {
+      "name": "Moss Røde Kors Hjelpekorps",
+      "code": "MossRKH",
+      "category": "hjelpekorps",
+      "file": "MossRKH.json",
+      "status": "ok",
+      "eventCount": 45,
+      "updatedAt": "2026-12-07T00:11:20+01:00",
+      "checkedAt": "2026-12-07T00:11:22+01:00",
+      "error": null
+    },
+    {
+      "name": "Nordhordland Røde Kors Hjelpekorps",
+      "code": "NRKH",
+      "category": "hjelpekorps",
+      "file": "NRKH.json",
+      "status": "ok",
+      "eventCount": 126,
+      "updatedAt": "2026-12-07T00:11:22+01:00",
+      "checkedAt": "2026-12-07T00:11:24+01:00",
+      "error": null
+    },
+    {
+      "name": "Nes Røde Kors Hjelpekorps",
+      "code": "NesRKH",
+      "category": "hjelpekorps",
+      "file": "NesRKH.json",
+      "status": "ok",
+      "eventCount": 23,
+      "updatedAt": "2026-12-07T00:11:24+01:00",
+      "checkedAt": "2026-12-07T00:11:25+01:00",
+      "error": null
+    },
+    {
+      "name": "Oppegård/Ski Røde Kors Hjelpekorps",
+      "code": "OppSkiRKH",
+      "category": "hjelpekorps",
+      "file": "OppSkiRKH.json",
+      "status": "ok",
+      "eventCount": 18,
+      "updatedAt": "2026-12-01T00:01:45+01:00",
+      "checkedAt": "2026-12-07T00:11:25+01:00",
+      "error": null
+    },
+    {
+      "name": "Oslo Røde Kors Hjelpekorps Beredskapsambulanse",
+      "code": "OsloRKHBA",
+      "category": "hjelpekorps",
+      "file": "OsloRKHBA.json",
       "status": "ok",
       "eventCount": 30,
-      "updatedAt": "2026-11-29T12:15:35+01:00",
-      "checkedAt": "2026-12-07T00:01:16+01:00",
-      "error": null
-    },
-    {
-      "name": "Brandbu Røde Kors Hjelpekorps",
-      "code": "BrandbuRKH",
-      "category": "hjelpekorps",
-      "file": "BrandbuRKH.json",
-      "status": "ok",
-      "eventCount": 19,
-      "updatedAt": "2026-12-03T00:16:16+01:00",
-      "checkedAt": "2026-12-07T00:01:17+01:00",
-      "error": null
-    },
-    {
-      "name": "Skien Røde Kors Hjelpekorps",
-      "code": "SkienRKH",
-      "category": "hjelpekorps",
-      "file": "SkienRKH.json",
-      "status": "ok",
-      "eventCount": 71,
-      "updatedAt": "2026-12-04T16:00:49+01:00",
-      "checkedAt": "2026-12-07T00:01:17+01:00",
-      "error": null
-    },
-    {
-      "name": "Steinkjer Røde Kors Hjelpekorps",
-      "code": "SteinkjerRKH",
-      "category": "hjelpekorps",
-      "file": "SteinkjerRKH.json",
-      "status": "ok",
-      "eventCount": 40,
-      "updatedAt": "2026-12-06T00:00:38+01:00",
-      "checkedAt": "2026-12-07T00:01:18+01:00",
-      "error": null
-    },
-    {
-      "name": "Stavanger Røde Kors Omsorg",
-      "code": "StvRKO",
-      "category": "omsorg",
-      "file": "StvRKO.json",
-      "status": "ok",
-      "eventCount": 16,
-      "updatedAt": "2026-12-07T00:01:18+01:00",
-      "checkedAt": "2026-12-07T00:01:19+01:00",
-      "error": null
-    },
-    {
-      "name": "Tysnes Røde Kors Hjelpekorps",
-      "code": "TRKH",
-      "category": "hjelpekorps",
-      "file": "TRKH.json",
-      "status": "ok",
-      "eventCount": 41,
-      "updatedAt": "2026-12-03T20:01:20+01:00",
-      "checkedAt": "2026-12-07T00:01:20+01:00",
-      "error": null
-    },
-    {
-      "name": "Vennesla Røde Kors Hjelpekorps",
-      "code": "VenneslaRKH",
-      "category": "hjelpekorps",
-      "file": "VenneslaRKH.json",
-      "status": "ok",
-      "eventCount": 43,
-      "updatedAt": "2026-12-04T00:01:26+01:00",
-      "checkedAt": "2026-12-07T00:01:21+01:00",
-      "error": null
-    },
-    {
-      "name": "Voss Røde Kors Hjelpekorps",
-      "code": "VossRKH",
-      "category": "hjelpekorps",
-      "file": "VossRKH.json",
-      "status": "ok",
-      "eventCount": 2,
-      "updatedAt": "2026-11-22T22:49:12+01:00",
-      "checkedAt": "2026-12-07T00:01:21+01:00",
-      "error": null
-    },
-    {
-      "name": "Vestby og Ås Røde Kors Hjelpekorps",
-      "code": "VÅRKH",
-      "category": "hjelpekorps",
-      "file": "V_RKH.json",
-      "status": "ok",
-      "eventCount": 52,
-      "updatedAt": "2026-12-07T00:01:22+01:00",
-      "checkedAt": "2026-12-07T00:01:22+01:00",
+      "updatedAt": "2026-12-02T00:15:55+01:00",
+      "checkedAt": "2026-12-07T00:11:26+01:00",
       "error": null
     }
   ]
