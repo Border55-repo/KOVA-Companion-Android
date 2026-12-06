@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bc8052c9969b6e7845c71c7e",
+      "observedAt": "2026-12-06T14:06:17+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "92e11c279f411191",
+        "dateIso": "2027-01-25",
+        "dateLabel": "2027-01-25",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Aspirantkveld: Utstyr, HLR og rutiner",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "15dce261970a9814c9b17265",
       "observedAt": "2026-12-06T00:05:48+01:00",
       "organization": "BærumRKH",
@@ -2141,5 +2156,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:05:48+01:00"
+  "updatedAt": "2026-12-06T14:06:17+01:00"
 }
