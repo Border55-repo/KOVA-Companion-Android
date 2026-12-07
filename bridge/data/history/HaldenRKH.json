@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5b3781fc316ebdc72e1fb531",
+      "observedAt": "2026-12-07T18:26:13+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "830f6f7cf7afe535",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "08:30",
+        "type": "Eksterne møter",
+        "description": "Møte med Beredskapsrådet: Aremark",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "74a48a123f73dd0bf2cfcc22",
       "observedAt": "2026-12-07T00:11:11+01:00",
       "organization": "HaldenRKH",
@@ -2729,5 +2744,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:11:11+01:00"
+  "updatedAt": "2026-12-07T18:26:13+01:00"
 }
