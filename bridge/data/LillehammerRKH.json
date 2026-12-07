@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T13:21:25+01:00",
-  "checkedAt": "2026-12-07T14:01:17+01:00",
+  "updatedAt": "2026-12-07T14:21:15+01:00",
+  "checkedAt": "2026-12-07T14:21:15+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 39,
+  "eventCount": 42,
   "changes": {
-    "added": 6,
+    "added": 3,
     "removed": 0,
     "changed": 0
   },
@@ -366,6 +366,33 @@
       "time": "09:00",
       "type": "Aktivitet",
       "description": "Hopping: søndag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "fd5c035d35deefda",
+      "dateIso": "2027-01-30",
+      "dateLabel": "2027-01-30",
+      "time": "08:00",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp : Hoppbakken Lørdag 1. Vakt",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "c522a49b5336325d",
+      "dateIso": "2027-01-30",
+      "dateLabel": "2027-01-30",
+      "time": "12:45",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp : Hoppbakken Lørdag 2. vakt",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "ee6c84e22f042bf4",
+      "dateIso": "2027-01-31",
+      "dateLabel": "2027-01-31",
+      "time": "08:30",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp : Hoppbakken Søndag",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
     }
   ]
