@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c2ff5f87f18522841bd6e4a1",
+      "observedAt": "2026-12-07T18:01:30+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "aa5c28c3b0e3646a",
+        "dateIso": "2026-12-02",
+        "dateLabel": "2026-12-02",
+        "time": "17:00",
+        "type": "Rådsmøte",
+        "description": "Rådsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "1712b119bf3a182ab55eeede",
       "observedAt": "2026-12-06T00:05:42+01:00",
       "organization": "LaksevaagRKH",
@@ -1595,5 +1610,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:05:42+01:00"
+  "updatedAt": "2026-12-07T18:01:30+01:00"
 }
