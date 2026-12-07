@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-03T21:51:16+01:00",
-  "checkedAt": "2026-12-07T13:06:15+01:00",
+  "updatedAt": "2026-12-07T13:21:25+01:00",
+  "checkedAt": "2026-12-07T13:21:25+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 33,
+  "eventCount": 39,
   "changes": {
-    "added": 0,
+    "added": 6,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -285,6 +285,60 @@
       "time": "18:30",
       "type": "Korpskveld",
       "description": "Båresurring: Medlemskveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "aebc9d68944a5ba7",
+      "dateIso": "2026-12-18",
+      "dateLabel": "2026-12-18",
+      "time": "07:30",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: Hoppbakken fredag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "76d222b4a779436b",
+      "dateIso": "2026-12-18",
+      "dateLabel": "2026-12-18",
+      "time": "11:45",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: BSS fredag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "c73bf7dbce657763",
+      "dateIso": "2026-12-19",
+      "dateLabel": "2026-12-19",
+      "time": "08:00",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: Hoppbakken Lørdag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "36e8f6b34e291006",
+      "dateIso": "2026-12-19",
+      "dateLabel": "2026-12-19",
+      "time": "13:00",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: Birkebeiner skistadion Lørdag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "845151c2aae1a076",
+      "dateIso": "2026-12-20",
+      "dateLabel": "2026-12-20",
+      "time": "08:00",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: Hoppbakken Søndag",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+    },
+    {
+      "id": "8beac27df971e4ff",
+      "dateIso": "2026-12-20",
+      "dateLabel": "2026-12-20",
+      "time": "13:00",
+      "type": "Sanitetsvakt",
+      "description": "COC Hopp: Birkebeiner skistadion Søndag",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
     },
     {
