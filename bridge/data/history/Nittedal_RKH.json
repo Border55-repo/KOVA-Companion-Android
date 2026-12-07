@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c908c825ffecd5037656e07a",
+      "observedAt": "2026-12-08T00:01:19+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "9cabca0afc0d1274",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: KFØR praktiske øvelser: Trenger litt stab, så velg rolle du har lyst på",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "8e5454d6156b698a9109623a",
       "observedAt": "2026-12-07T00:01:11+01:00",
       "organization": "Nittedal RKH",
@@ -1757,5 +1772,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:01:11+01:00"
+  "updatedAt": "2026-12-08T00:01:19+01:00"
 }

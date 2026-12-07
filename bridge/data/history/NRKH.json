@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "400a52c698e6122a49cecd9e",
+      "observedAt": "2026-12-08T00:01:36+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6fcb6b9c2dba2f22",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder, høst 2026: Medlemskveld - Fri disp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "6f179028a45bba97f60cc958",
       "observedAt": "2026-12-07T00:11:22+01:00",
       "organization": "NRKH",
@@ -1457,5 +1472,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:11:22+01:00"
+  "updatedAt": "2026-12-08T00:01:36+01:00"
 }

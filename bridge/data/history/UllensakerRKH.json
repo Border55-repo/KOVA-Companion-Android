@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "83dd6b3f7332a0a4a6ac3cc2",
+      "observedAt": "2026-12-08T00:01:24+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8579215b1e86b729",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Thon Hotel, SIRK Norge:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "89fcacde6b3c12732c43d8c3",
+      "observedAt": "2026-12-08T00:01:24+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "352ee4ea9f12cc34",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "19:00",
+        "type": "Sanitetsvakt",
+        "description": "Thon Hotel, SIRK Norge: Oppmøte URKH 18:45 Oppmøte Thon Hotel 19:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "4791a7047f3ba7edb50551ee",
       "observedAt": "2026-12-07T00:01:15+01:00",
       "organization": "UllensakerRKH",
@@ -2561,5 +2591,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:01:15+01:00"
+  "updatedAt": "2026-12-08T00:01:24+01:00"
 }
