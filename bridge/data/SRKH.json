@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T13:16:20+01:00",
-  "checkedAt": "2026-12-07T21:46:20+01:00",
+  "updatedAt": "2026-12-07T22:06:26+01:00",
+  "checkedAt": "2026-12-07T22:06:26+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH",
-  "eventCount": 42,
+  "eventCount": 44,
   "changes": {
-    "added": 1,
+    "added": 2,
     "removed": 0,
     "changed": 0
   },
@@ -393,6 +393,24 @@
       "time": "08:00",
       "type": "Sanitetsvakt",
       "description": "Pyttane opp 2027: Ikke bekreftet noe informasjon",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+    },
+    {
+      "id": "251f8feecfee903d",
+      "dateIso": "2027-08-27",
+      "dateLabel": "2027-08-27",
+      "time": "19:00",
+      "type": "Sanitetsvakt",
+      "description": "Stølsfestivalen: Ikke bekreftet",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+    },
+    {
+      "id": "0ce8fa05be732ddd",
+      "dateIso": "2027-08-28",
+      "dateLabel": "2027-08-28",
+      "time": "20:00",
+      "type": "Sanitetsvakt",
+      "description": "Stølsfestivalen: Ikke bekreftet",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
     }
   ]
