@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d6ee990cacd311cfc11fe1ea",
+      "observedAt": "2026-12-07T18:41:25+01:00",
+      "organization": "OSRK",
+      "kind": "added",
+      "event": {
+        "id": "06b32235e170a3ad",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "00:00",
+        "type": "Sanitetsvakt",
+        "description": "NYTTÅRS Aften: SANITETSVAKT PÅ NYTTYÅRSKVELDEN",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "4d637b3c13235f6d926a5176",
       "observedAt": "2026-12-07T18:21:28+01:00",
       "organization": "OSRK",
@@ -326,5 +341,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T18:21:28+01:00"
+  "updatedAt": "2026-12-07T18:41:25+01:00"
 }

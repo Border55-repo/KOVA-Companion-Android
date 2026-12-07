@@ -7,14 +7,14 @@
     "category": "annet"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T18:21:28+01:00",
-  "checkedAt": "2026-12-07T18:21:28+01:00",
+  "updatedAt": "2026-12-07T18:41:25+01:00",
+  "checkedAt": "2026-12-07T18:41:25+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK",
-  "eventCount": 23,
+  "eventCount": 24,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -222,6 +222,15 @@
       "time": "16:45",
       "type": "Sanitetsvakt",
       "description": "BRANN STADION: EUROPA CUP PÅ BRANN STADION",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+    },
+    {
+      "id": "06b32235e170a3ad",
+      "dateIso": "2026-12-31",
+      "dateLabel": "2026-12-31",
+      "time": "00:00",
+      "type": "Sanitetsvakt",
+      "description": "NYTTÅRS Aften: SANITETSVAKT PÅ NYTTYÅRSKVELDEN",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
     }
   ]
