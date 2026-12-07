@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T00:06:21+01:00",
-  "checkedAt": "2026-12-07T23:56:21+01:00",
+  "updatedAt": "2026-12-08T00:16:11+01:00",
+  "checkedAt": "2026-12-08T00:16:11+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 67,
+  "eventCount": 65,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "889a76b53657adf1",
-      "dateIso": "2026-09-09",
-      "dateLabel": "2026-09-09",
-      "time": "17:00",
-      "type": "Interne møter",
-      "description": "AU møte: AU møte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "6b3c90656de3be08",
-      "dateIso": "2026-09-09",
-      "dateLabel": "2026-09-09",
-      "time": "18:00",
-      "type": "Rådsmøte",
-      "description": "RÅDSMØTE HJELPEKORPS - ONSDAG 9. SEPTEMBER.: RÅDSMØTE HJELPEKORPS - ONSDAG 9. SEPTEMBER.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "1edf74a3a212ab09",
       "dateIso": "2026-09-10",

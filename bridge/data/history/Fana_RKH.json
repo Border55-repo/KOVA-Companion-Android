@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1c8f9b1a341bf01e0f84885f",
+      "observedAt": "2026-12-08T00:16:11+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "889a76b53657adf1",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "AU møte: AU møte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "647aec87863908e25b58eaf7",
+      "observedAt": "2026-12-08T00:16:11+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "6b3c90656de3be08",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:00",
+        "type": "Rådsmøte",
+        "description": "RÅDSMØTE HJELPEKORPS - ONSDAG 9. SEPTEMBER.: RÅDSMØTE HJELPEKORPS - ONSDAG 9. SEPTEMBER.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "f17734215b755eb1c6024334",
       "observedAt": "2026-12-04T00:06:21+01:00",
       "organization": "Fana RKH",
@@ -1280,5 +1310,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:06:21+01:00"
+  "updatedAt": "2026-12-08T00:16:11+01:00"
 }
