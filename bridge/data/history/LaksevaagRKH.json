@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b0aaa99d6cd7121c93dd82bb",
+      "observedAt": "2026-12-07T19:01:47+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "36b4b021a07b94de",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Årsmøte Laksevåg Røde Kors:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "c2ff5f87f18522841bd6e4a1",
       "observedAt": "2026-12-07T18:01:30+01:00",
       "organization": "LaksevaagRKH",
@@ -1610,5 +1625,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T18:01:30+01:00"
+  "updatedAt": "2026-12-07T19:01:47+01:00"
 }

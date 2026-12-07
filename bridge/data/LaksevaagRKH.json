@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T18:01:30+01:00",
-  "checkedAt": "2026-12-07T18:41:24+01:00",
+  "updatedAt": "2026-12-07T19:01:47+01:00",
+  "checkedAt": "2026-12-07T19:01:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 70,
+  "eventCount": 71,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -627,6 +627,15 @@
       "time": "18:30",
       "type": "Interne møter",
       "description": "Valgmøte Hjelpekorps: Valgmøte Hjelpekorps",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+    },
+    {
+      "id": "36b4b021a07b94de",
+      "dateIso": "2027-03-16",
+      "dateLabel": "2027-03-16",
+      "time": "18:00",
+      "type": "Interne møter",
+      "description": "Årsmøte Laksevåg Røde Kors:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
     },
     {
