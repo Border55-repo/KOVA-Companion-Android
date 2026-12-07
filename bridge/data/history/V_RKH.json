@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d3e7463db2167e8842ea5cd2",
+      "observedAt": "2026-12-08T00:11:25+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "262edb31df0b31e5",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Aspirantkveld: Aspirantkveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "09775a9f33e05ac5c6b1ceac",
+      "observedAt": "2026-12-08T00:11:25+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "af911683ecf67f83",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Ski+Enebakk Korpskvelder: Førstehjelp - Blødninger",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "f53ba85cd272d46c2d16e809",
       "observedAt": "2026-12-07T00:01:22+01:00",
       "organization": "VÅRKH",
@@ -1040,5 +1070,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:01:22+01:00"
+  "updatedAt": "2026-12-08T00:11:25+01:00"
 }

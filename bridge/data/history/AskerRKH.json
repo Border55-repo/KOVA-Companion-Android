@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "674f61d69907f3c9efdeeb0c",
+      "observedAt": "2026-12-08T00:11:21+01:00",
+      "organization": "AskerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "dc31c13cf6fa5103",
+        "dateIso": "2026-09-09",
+        "dateLabel": "2026-09-09",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Eldrefest : 80-årsfeiring",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "6ffa570761fd2451e5118b86",
       "observedAt": "2026-11-29T12:15:35+01:00",
       "organization": "AskerRKH",
@@ -575,5 +590,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T12:15:35+01:00"
+  "updatedAt": "2026-12-08T00:11:21+01:00"
 }
