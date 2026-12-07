@@ -7,14 +7,14 @@
     "category": "annet"
   },
   "status": "ok",
-  "updatedAt": "2026-12-06T13:26:25+01:00",
-  "checkedAt": "2026-12-07T18:01:35+01:00",
+  "updatedAt": "2026-12-07T18:21:28+01:00",
+  "checkedAt": "2026-12-07T18:21:28+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK",
   "eventCount": 23,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -216,12 +216,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
     },
     {
-      "id": "e4c5aab47d4ec812",
+      "id": "605e51d2651b8c4f",
       "dateIso": "2026-12-10",
       "dateLabel": "2026-12-10",
       "time": "16:45",
       "type": "Sanitetsvakt",
-      "description": "Åkvik Arne:",
+      "description": "BRANN STADION: EUROPA CUP PÅ BRANN STADION",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
     }
   ]
