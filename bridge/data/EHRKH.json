@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T00:01:08+01:00",
-  "checkedAt": "2026-12-07T19:16:14+01:00",
+  "updatedAt": "2026-12-07T19:21:17+01:00",
+  "checkedAt": "2026-12-07T19:21:17+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH",
   "eventCount": 43,
   "changes": {
     "added": 0,
-    "removed": 1,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -360,12 +360,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
     },
     {
-      "id": "a8fa13bc57c7ed2e",
+      "id": "604b25fc75788d09",
       "dateIso": "2026-12-15",
       "dateLabel": "2026-12-15",
       "time": "18:30",
       "type": "Korpskveld",
-      "description": "Medlemsmøte: Juleavslutning",
+      "description": "Medlemsmøte: Juleavslutning- Nes og Ullensaker invitert",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
     },
     {
