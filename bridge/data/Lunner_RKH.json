@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T00:10:37+01:00",
-  "checkedAt": "2026-12-08T10:56:16+01:00",
+  "updatedAt": "2026-12-08T11:16:21+01:00",
+  "checkedAt": "2026-12-08T11:16:21+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 56,
+  "eventCount": 60,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 4,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -519,6 +519,42 @@
       "time": "08:00",
       "type": "Ambulansevakt",
       "description": "Verdenscup alpint Kvitfjell: NB! IKKE BEKREFTET ENDA!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+    },
+    {
+      "id": "61f398a8798e584f",
+      "dateIso": "2027-05-29",
+      "dateLabel": "2027-05-29",
+      "time": "08:00",
+      "type": "Ambulansevakt",
+      "description": "Bilcross: TID IKKE SATT",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+    },
+    {
+      "id": "6bfeeea6a8f7fad4",
+      "dateIso": "2027-08-28",
+      "dateLabel": "2027-08-28",
+      "time": "08:00",
+      "type": "Ambulansevakt",
+      "description": "Bilcross: TID IKKE SATT",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+    },
+    {
+      "id": "c3379f1f71b9624b",
+      "dateIso": "2027-08-29",
+      "dateLabel": "2027-08-29",
+      "time": "08:00",
+      "type": "Ambulansevakt",
+      "description": "Bilcross: TID IKKE SATT",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+    },
+    {
+      "id": "a7b32d25fe391bd4",
+      "dateIso": "2027-09-18",
+      "dateLabel": "2027-09-18",
+      "time": "08:00",
+      "type": "Ambulansevakt",
+      "description": "Bilcross: TID IKKE SATT",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
     }
   ]

@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0733e7078d6f314b62132d3d",
+      "observedAt": "2026-12-08T11:16:21+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "61f398a8798e584f",
+        "dateIso": "2027-05-29",
+        "dateLabel": "2027-05-29",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Bilcross: TID IKKE SATT",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
+      "changeId": "848fbdce302f283367ba0f61",
+      "observedAt": "2026-12-08T11:16:21+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "6bfeeea6a8f7fad4",
+        "dateIso": "2027-08-28",
+        "dateLabel": "2027-08-28",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Bilcross: TID IKKE SATT",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
+      "changeId": "067de6f283ff45a8c2481fe8",
+      "observedAt": "2026-12-08T11:16:21+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "c3379f1f71b9624b",
+        "dateIso": "2027-08-29",
+        "dateLabel": "2027-08-29",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Bilcross: TID IKKE SATT",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
+      "changeId": "ed24ebd5e40d7280fe5b5ce4",
+      "observedAt": "2026-12-08T11:16:21+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "a7b32d25fe391bd4",
+        "dateIso": "2027-09-18",
+        "dateLabel": "2027-09-18",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Bilcross: TID IKKE SATT",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "308dc2701701916a7d4c309f",
       "observedAt": "2026-12-05T00:10:37+01:00",
       "organization": "Lunner RKH",
@@ -1151,5 +1211,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T00:10:37+01:00"
+  "updatedAt": "2026-12-08T11:16:21+01:00"
 }
