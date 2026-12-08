@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "94a05afb1481061a9f3e9401",
+      "observedAt": "2026-12-09T00:06:21+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "10a3f88b71dce847",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "d3e7463db2167e8842ea5cd2",
       "observedAt": "2026-12-08T00:11:25+01:00",
       "organization": "VÅRKH",
@@ -1070,5 +1085,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:11:25+01:00"
+  "updatedAt": "2026-12-09T00:06:21+01:00"
 }

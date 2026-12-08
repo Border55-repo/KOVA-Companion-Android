@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9b2ad8a49e90b4aa472067e2",
+      "observedAt": "2026-12-09T00:06:14+01:00",
+      "organization": "AskerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c6de0e9e90db54b3",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 15 : HLR/DHLR",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "674f61d69907f3c9efdeeb0c",
       "observedAt": "2026-12-08T00:11:21+01:00",
       "organization": "AskerRKH",
@@ -590,5 +605,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:11:21+01:00"
+  "updatedAt": "2026-12-09T00:06:14+01:00"
 }
