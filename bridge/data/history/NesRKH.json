@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3deb1ccefa80c9627be9bb20",
+      "observedAt": "2026-12-08T08:36:15+01:00",
+      "organization": "NesRKH",
+      "kind": "added",
+      "event": {
+        "id": "ce56ce8c64fbb923",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "9c40c6af61077f2234c7ad32",
       "observedAt": "2026-12-07T00:11:24+01:00",
       "organization": "NesRKH",
@@ -434,5 +449,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:11:24+01:00"
+  "updatedAt": "2026-12-08T08:36:15+01:00"
 }
