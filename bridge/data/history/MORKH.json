@@ -2,6 +2,210 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a64a5822bc95c3386c273b7c",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "42b26d219e734532",
+        "dateIso": "2026-12-18",
+        "dateLabel": "2026-12-18",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "225212f7f8d07611551c356e",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "b46adf7d68a1c792",
+        "dateIso": "2026-12-19",
+        "dateLabel": "2026-12-19",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "712324690c90fc577e114dbe",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "401bddb3d96267bc",
+        "dateIso": "2026-12-20",
+        "dateLabel": "2026-12-20",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "50e31884c1172b5bfe1602ae",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "5bc3f37fa825757a",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET Julekjøring for SØK:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "a24717ecb7a61f08",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK: Avtal med sarp hvilken bil som skal rulle.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "16da909a7560a6cef32acb50",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "b7e1c39a63e1652b",
+        "dateIso": "2026-12-25",
+        "dateLabel": "2026-12-25",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET - Julekjøring for SØK :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "1207d01d83f9a7fc",
+        "dateIso": "2026-12-25",
+        "dateLabel": "2026-12-25",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK :  Avtal med Sarp hvilken bil som skal benyttes",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "4ae8eb68a33634aecf8bcf95",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "52d7760f88fa1954",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET - Julekjøring for SØK :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "afa17dc24aa925ad",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK :  Avtal med Sarp hvilken bil som skal benyttes",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "5a880a64f7e3157ce3056d3d",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "4d6970d867ef040c",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET - Julekjøring for SØK :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "fe08cac2152dbf20",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK : Avtal med Sarp hvilken bil som skal benyttes",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "c59ad5b2ef22f9359e0f7b83",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "73134a3d7e81341b",
+        "dateIso": "2027-01-01",
+        "dateLabel": "2027-01-01",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET - Julekjøring for SØK :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "2960ea0709ef62e5",
+        "dateIso": "2027-01-01",
+        "dateLabel": "2027-01-01",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "0c025d59eef9554bfeade104",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "f18cc823567bab49",
+        "dateIso": "2027-01-03",
+        "dateLabel": "2027-01-03",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "DEKKET - Julekjøring for SØK:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "f41d7730532fa82f",
+        "dateIso": "2027-01-03",
+        "dateLabel": "2027-01-03",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Julekjøring for SØK: Avtal med Sarp hvilken bil som skal benyttes",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "06ed6a57261d3ca5ff0991d8",
+      "observedAt": "2026-12-08T20:16:13+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "a44bc8a24bb30ca3",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "Ser ut til at det utgår - Julebord for alle korpsene: Tid og påmelding kommer. Fredrikstad.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "42f388a5eb96a013c8fe27ba",
       "observedAt": "2026-12-08T00:01:33+01:00",
       "organization": "MORKH",
@@ -2591,5 +2795,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:33+01:00"
+  "updatedAt": "2026-12-08T20:16:13+01:00"
 }
