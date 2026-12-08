@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5cb83310b405f772363dcdca",
+      "observedAt": "2026-12-08T18:36:15+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "1845f8770dd55fb4",
+        "dateIso": "2026-12-16",
+        "dateLabel": "2026-12-16",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Juleavslutning/ grøtfest",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "26cd75299cbbf2d167a4de20",
+      "observedAt": "2026-12-08T18:36:15+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "bcb41570db203891",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Juleavslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "5157dd91714b944495ca4d11",
       "observedAt": "2026-12-07T00:11:20+01:00",
       "organization": "MossRKH",
@@ -1190,5 +1220,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:11:20+01:00"
+  "updatedAt": "2026-12-08T18:36:15+01:00"
 }
