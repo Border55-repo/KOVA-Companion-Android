@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "629088d1561f397c4efd3847",
+      "observedAt": "2026-12-08T13:36:19+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "acc3fa98c24c8c80",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Korpskveld med Fredrikstad RKH. Ole ansvar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "53c5b6741a12d51f",
+        "dateIso": "2026-12-08",
+        "dateLabel": "2026-12-08",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Korpskveld med Fredrikstad RKH. Ole ansvar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "5b3781fc316ebdc72e1fb531",
       "observedAt": "2026-12-07T18:26:13+01:00",
       "organization": "HaldenRKH",
@@ -2744,5 +2768,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T18:26:13+01:00"
+  "updatedAt": "2026-12-08T13:36:19+01:00"
 }

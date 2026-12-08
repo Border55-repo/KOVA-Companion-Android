@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T18:26:13+01:00",
-  "checkedAt": "2026-12-08T13:16:12+01:00",
+  "updatedAt": "2026-12-08T13:36:19+01:00",
+  "checkedAt": "2026-12-08T13:36:19+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
   "eventCount": 118,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -531,15 +531,6 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
-      "id": "53c5b6741a12d51f",
-      "dateIso": "2026-12-08",
-      "dateLabel": "2026-12-08",
-      "time": "00:00",
-      "type": "Korpskveld",
-      "description": "Korpskvelder: Korpskveld med Fredrikstad RKH. Ole ansvar",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
       "id": "830f6f7cf7afe535",
       "dateIso": "2026-12-08",
       "dateLabel": "2026-12-08",
@@ -555,6 +546,15 @@
       "time": "17:00",
       "type": "Interne møter",
       "description": "Fagansvarlig møte: Fagansvarlig møte",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+    },
+    {
+      "id": "acc3fa98c24c8c80",
+      "dateIso": "2026-12-08",
+      "dateLabel": "2026-12-08",
+      "time": "17:30",
+      "type": "Korpskveld",
+      "description": "Korpskvelder: Korpskveld med Fredrikstad RKH. Ole ansvar",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
