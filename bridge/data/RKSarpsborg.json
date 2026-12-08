@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T00:16:27+01:00",
-  "checkedAt": "2026-12-08T23:41:23+01:00",
+  "updatedAt": "2026-12-09T00:01:33+01:00",
+  "checkedAt": "2026-12-09T00:01:33+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 64,
+  "eventCount": 63,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0381c292c737f106",
-      "dateIso": "2026-09-10",
-      "dateLabel": "2026-09-10",
-      "time": "18:30",
-      "type": "Rådsmøte",
-      "description": "Lokalrådsmøte: Rådsmøte September",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "f8e2ddd9b1fea679",
       "dateIso": "2026-09-13",

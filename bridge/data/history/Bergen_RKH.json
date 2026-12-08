@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "13d4af49e967a2e17b96e1d2",
+      "observedAt": "2026-12-09T00:01:29+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "48ea980f7df892c6",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "NHH bankett: NHH bankett, karrieredagene",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "d7a2775178e44d97866d0173",
       "observedAt": "2026-12-06T00:10:46+01:00",
       "organization": "Bergen RKH",
@@ -2195,5 +2210,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:10:46+01:00"
+  "updatedAt": "2026-12-09T00:01:29+01:00"
 }

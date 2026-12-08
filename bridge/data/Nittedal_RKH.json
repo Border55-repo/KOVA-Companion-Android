@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-08T00:01:19+01:00",
-  "checkedAt": "2026-12-08T23:56:17+01:00",
+  "updatedAt": "2026-12-09T00:01:22+01:00",
+  "checkedAt": "2026-12-09T00:01:22+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 96,
+  "eventCount": 95,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "3479e31264879f85",
-      "dateIso": "2026-09-10",
-      "dateLabel": "2026-09-10",
-      "time": "09:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt for Ullensaker: SIRK Årskonferanse - Bedriftsfotball",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "13c12f22a8235025",
       "dateIso": "2026-09-11",

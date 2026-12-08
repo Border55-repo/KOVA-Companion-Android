@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3566025da2b6f54168fe740b",
+      "observedAt": "2026-12-09T00:01:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "e24049181491b58d",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "KFØR øving: Øving til KFØR",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "faa5fa3ffc6aa541abf7c7e5",
       "observedAt": "2026-12-08T00:01:21+01:00",
       "organization": "Skedsmo RKH",
@@ -1580,5 +1595,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:21+01:00"
+  "updatedAt": "2026-12-09T00:01:24+01:00"
 }

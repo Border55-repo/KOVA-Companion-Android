@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6924508df015035b26f3071d",
+      "observedAt": "2026-12-09T00:01:32+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "0381c292c737f106",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:30",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte: Rådsmøte September",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "3b7477efce9bc5b27076ff7e",
       "observedAt": "2026-12-07T00:16:27+01:00",
       "organization": "RKSarpsborg",
@@ -1379,5 +1394,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T00:16:27+01:00"
+  "updatedAt": "2026-12-09T00:01:32+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b50caed7519bfda5a50321bb",
+      "observedAt": "2026-12-09T00:01:22+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "3479e31264879f85",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt for Ullensaker: SIRK Årskonferanse - Bedriftsfotball",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "c908c825ffecd5037656e07a",
       "observedAt": "2026-12-08T00:01:19+01:00",
       "organization": "Nittedal RKH",
@@ -1772,5 +1787,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:19+01:00"
+  "updatedAt": "2026-12-09T00:01:22+01:00"
 }

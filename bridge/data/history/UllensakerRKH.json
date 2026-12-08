@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cd73ab9b2eaa9983d49e90ae",
+      "observedAt": "2026-12-09T00:01:26+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2a012e511474a527",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Thon Hotel, SIRK Norge:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "e309ac814f6ea28ec1a591b1",
       "observedAt": "2026-12-08T12:46:10+01:00",
       "organization": "UllensakerRKH",
@@ -2675,5 +2690,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T12:46:10+01:00"
+  "updatedAt": "2026-12-09T00:01:26+01:00"
 }
