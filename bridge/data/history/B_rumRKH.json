@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ea1f0aee450c92d65a8c1ff4",
+      "observedAt": "2026-12-09T00:11:18+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "61030b5e0f89877c",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 2026: HLR og DHLR hos Asker",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "9e0a369e03144f15500e1599",
       "observedAt": "2026-12-06T19:46:11+01:00",
       "organization": "BærumRKH",
@@ -2195,5 +2210,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T19:46:11+01:00"
+  "updatedAt": "2026-12-09T00:11:18+01:00"
 }

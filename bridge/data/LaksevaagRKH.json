@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-07T19:01:47+01:00",
-  "checkedAt": "2026-12-08T23:51:27+01:00",
+  "updatedAt": "2026-12-09T00:11:24+01:00",
+  "checkedAt": "2026-12-09T00:11:24+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 71,
+  "eventCount": 70,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "91381559585fe738",
-      "dateIso": "2026-09-10",
-      "dateLabel": "2026-09-10",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Tur til Turøy: Ta med hjelm og godt humør. Og gjerne lett niste (vann og sjokkis)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "129c5640497c236a",
       "dateIso": "2026-09-12",

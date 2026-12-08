@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4b0d78438f4cdc9141642c42",
+      "observedAt": "2026-12-09T00:11:24+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "91381559585fe738",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Tur til Turøy: Ta med hjelm og godt humør. Og gjerne lett niste (vann og sjokkis)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "b0aaa99d6cd7121c93dd82bb",
       "observedAt": "2026-12-07T19:01:47+01:00",
       "organization": "LaksevaagRKH",
@@ -1625,5 +1640,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T19:01:47+01:00"
+  "updatedAt": "2026-12-09T00:11:24+01:00"
 }
