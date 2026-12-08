@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-08T00:01:36+01:00",
-  "checkedAt": "2026-12-08T17:56:16+01:00",
+  "updatedAt": "2026-12-08T18:16:25+01:00",
+  "checkedAt": "2026-12-08T18:16:25+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 125,
+  "eventCount": 127,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 2,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -792,6 +792,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {
+      "id": "6a0db75a304dbe34",
+      "dateIso": "2027-02-21",
+      "dateLabel": "2027-02-21",
+      "time": "18:00",
+      "type": "Interne møter",
+      "description": "Årsmøte 2027: Årsmøte - Nordhordland Røde Kors",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+    },
+    {
       "id": "194c02025fa627ec",
       "dateIso": "2027-02-24",
       "dateLabel": "2027-02-24",
@@ -843,6 +852,15 @@
       "time": "18:00",
       "type": "Korpskveld",
       "description": "Korpskvelder, vår 2027: Tema kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+    },
+    {
+      "id": "9c0112bfc15f48e6",
+      "dateIso": "2027-03-12",
+      "dateLabel": "2027-03-12",
+      "time": "16:00",
+      "type": "Eksterne møter",
+      "description": "Årsmøte Hordaland Røde Kors: Årsmøte",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {

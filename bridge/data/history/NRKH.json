@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0e4b33eca634722910674cb1",
+      "observedAt": "2026-12-08T18:16:25+01:00",
+      "organization": "NRKH",
+      "kind": "added",
+      "event": {
+        "id": "6a0db75a304dbe34",
+        "dateIso": "2027-02-21",
+        "dateLabel": "2027-02-21",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Årsmøte 2027: Årsmøte - Nordhordland Røde Kors",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "3441ca8932ef6ebed9d05e38",
+      "observedAt": "2026-12-08T18:16:25+01:00",
+      "organization": "NRKH",
+      "kind": "added",
+      "event": {
+        "id": "9c0112bfc15f48e6",
+        "dateIso": "2027-03-12",
+        "dateLabel": "2027-03-12",
+        "time": "16:00",
+        "type": "Eksterne møter",
+        "description": "Årsmøte Hordaland Røde Kors: Årsmøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "400a52c698e6122a49cecd9e",
       "observedAt": "2026-12-08T00:01:36+01:00",
       "organization": "NRKH",
@@ -1472,5 +1502,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:36+01:00"
+  "updatedAt": "2026-12-08T18:16:25+01:00"
 }
