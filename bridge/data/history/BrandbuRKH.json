@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e6e31f517ebac4dcb12d9748",
+      "observedAt": "2026-12-08T09:06:17+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "7e34aacae3e80484",
+        "dateIso": "2027-01-03",
+        "dateLabel": "2027-01-03",
+        "time": "11:00",
+        "type": "Sanitetsvakt",
+        "description": "Lygnasæterrennet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
+      "changeId": "49ce2e130407ceeb0b2034a9",
+      "observedAt": "2026-12-08T09:06:17+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "changed",
+      "event": {
+        "id": "c456d7ce51cbb4e4",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "07:00",
+        "type": "Sanitetsvakt",
+        "description": "Holmenkollmarsjen:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      },
+      "oldEvent": {
+        "id": "e68f37d0d82ff669",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "00:00",
+        "type": "Sanitetsvakt",
+        "description": "Holmenkollmarsjen:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "9eee9d373bb479d015b00160",
       "observedAt": "2026-12-03T00:16:16+01:00",
       "organization": "BrandbuRKH",
@@ -290,5 +329,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:16:16+01:00"
+  "updatedAt": "2026-12-08T09:06:17+01:00"
 }

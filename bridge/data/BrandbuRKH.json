@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-03T00:16:16+01:00",
-  "checkedAt": "2026-12-08T08:46:26+01:00",
+  "updatedAt": "2026-12-08T09:06:17+01:00",
+  "checkedAt": "2026-12-08T09:06:17+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH",
-  "eventCount": 19,
+  "eventCount": 20,
   "changes": {
-    "added": 0,
-    "removed": 1,
-    "changed": 0
+    "added": 1,
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -180,10 +180,19 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
     },
     {
-      "id": "e68f37d0d82ff669",
+      "id": "7e34aacae3e80484",
+      "dateIso": "2027-01-03",
+      "dateLabel": "2027-01-03",
+      "time": "11:00",
+      "type": "Sanitetsvakt",
+      "description": "Lygnasæterrennet:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+    },
+    {
+      "id": "c456d7ce51cbb4e4",
       "dateIso": "2027-02-20",
       "dateLabel": "2027-02-20",
-      "time": "00:00",
+      "time": "07:00",
       "type": "Sanitetsvakt",
       "description": "Holmenkollmarsjen:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
