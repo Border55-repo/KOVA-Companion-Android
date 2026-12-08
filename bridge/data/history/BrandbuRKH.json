@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "08ec32a0aad939ed1dd43632",
+      "observedAt": "2026-12-08T22:46:20+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "1c93d719f759bb96",
+        "dateIso": "2027-01-08",
+        "dateLabel": "2027-01-08",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Norgescup Langrenn:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
+      "changeId": "e979840d016249535f07c3cc",
+      "observedAt": "2026-12-08T22:46:20+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "23afbe53f661cf1c",
+        "dateIso": "2027-01-09",
+        "dateLabel": "2027-01-09",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Norgescup Langrenn:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
+      "changeId": "649b5af0b8f1dee501e94e92",
+      "observedAt": "2026-12-08T22:46:20+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "98cb875546403d53",
+        "dateIso": "2027-01-10",
+        "dateLabel": "2027-01-10",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Norgescup Langrenn:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "e6e31f517ebac4dcb12d9748",
       "observedAt": "2026-12-08T09:06:17+01:00",
       "organization": "BrandbuRKH",
@@ -329,5 +374,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T09:06:17+01:00"
+  "updatedAt": "2026-12-08T22:46:20+01:00"
 }

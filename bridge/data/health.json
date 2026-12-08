@@ -8,13 +8,13 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-12-08T22:26:16+01:00",
-  "lastSuccessfulRunAt": "2026-12-08T22:26:16+01:00",
-  "lastFullySuccessfulRunAt": "2026-12-08T22:26:16+01:00",
+  "checkedAt": "2026-12-08T22:46:29+01:00",
+  "lastSuccessfulRunAt": "2026-12-08T22:46:29+01:00",
+  "lastFullySuccessfulRunAt": "2026-12-08T22:46:29+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-12-08T20:16:26+01:00",
-  "lastPushCount": 10,
+  "lastPushAt": "2026-12-08T22:46:29+01:00",
+  "lastPushCount": 3,
   "organizationCount": 40,
   "helpCorpsCount": 36,
   "polledThisRun": 13,
@@ -27,7 +27,7 @@
       "status": "ok",
       "eventCount": 43,
       "updatedAt": "2026-12-07T19:21:17+01:00",
-      "checkedAt": "2026-12-08T22:26:06+01:00",
+      "checkedAt": "2026-12-08T22:46:17+01:00",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "status": "ok",
       "eventCount": 96,
       "updatedAt": "2026-12-08T00:01:19+01:00",
-      "checkedAt": "2026-12-08T22:26:07+01:00",
+      "checkedAt": "2026-12-08T22:46:18+01:00",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "status": "ok",
       "eventCount": 86,
       "updatedAt": "2026-12-08T00:01:21+01:00",
-      "checkedAt": "2026-12-08T22:26:08+01:00",
+      "checkedAt": "2026-12-08T22:46:19+01:00",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "status": "ok",
       "eventCount": 136,
       "updatedAt": "2026-12-08T12:46:10+01:00",
-      "checkedAt": "2026-12-08T22:26:09+01:00",
+      "checkedAt": "2026-12-08T22:46:19+01:00",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "status": "ok",
       "eventCount": 29,
       "updatedAt": "2026-12-08T00:11:21+01:00",
-      "checkedAt": "2026-12-08T22:26:10+01:00",
+      "checkedAt": "2026-12-08T22:46:20+01:00",
       "error": null
     },
     {
@@ -80,9 +80,9 @@
       "category": "hjelpekorps",
       "file": "BrandbuRKH.json",
       "status": "ok",
-      "eventCount": 20,
-      "updatedAt": "2026-12-08T09:06:17+01:00",
-      "checkedAt": "2026-12-08T22:26:10+01:00",
+      "eventCount": 23,
+      "updatedAt": "2026-12-08T22:46:20+01:00",
+      "checkedAt": "2026-12-08T22:46:23+01:00",
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "status": "ok",
       "eventCount": 71,
       "updatedAt": "2026-12-04T16:00:49+01:00",
-      "checkedAt": "2026-12-08T22:26:11+01:00",
+      "checkedAt": "2026-12-08T22:46:24+01:00",
       "error": null
     },
     {
@@ -104,7 +104,7 @@
       "status": "ok",
       "eventCount": 40,
       "updatedAt": "2026-12-06T00:00:38+01:00",
-      "checkedAt": "2026-12-08T22:26:11+01:00",
+      "checkedAt": "2026-12-08T22:46:24+01:00",
       "error": null
     },
     {
@@ -115,7 +115,7 @@
       "status": "ok",
       "eventCount": 16,
       "updatedAt": "2026-12-07T00:01:18+01:00",
-      "checkedAt": "2026-12-08T22:26:12+01:00",
+      "checkedAt": "2026-12-08T22:46:25+01:00",
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "status": "ok",
       "eventCount": 42,
       "updatedAt": "2026-12-08T16:46:16+01:00",
-      "checkedAt": "2026-12-08T22:26:12+01:00",
+      "checkedAt": "2026-12-08T22:46:25+01:00",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "status": "ok",
       "eventCount": 44,
       "updatedAt": "2026-12-08T10:06:20+01:00",
-      "checkedAt": "2026-12-08T22:26:13+01:00",
+      "checkedAt": "2026-12-08T22:46:26+01:00",
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "status": "ok",
       "eventCount": 2,
       "updatedAt": "2026-11-22T22:49:12+01:00",
-      "checkedAt": "2026-12-08T22:26:14+01:00",
+      "checkedAt": "2026-12-08T22:46:26+01:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "status": "ok",
       "eventCount": 50,
       "updatedAt": "2026-12-08T00:11:25+01:00",
-      "checkedAt": "2026-12-08T22:26:14+01:00",
+      "checkedAt": "2026-12-08T22:46:26+01:00",
       "error": null
     }
   ]
