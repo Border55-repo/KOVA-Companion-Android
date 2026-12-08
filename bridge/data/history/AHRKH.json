@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "aa4add3cfcecfead4d1e0b44",
+      "observedAt": "2026-12-09T00:16:13+01:00",
+      "organization": "AHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0c448e06cf8c9d19",
+        "dateIso": "2026-09-10",
+        "dateLabel": "2026-09-10",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "korpskveld: Korpskveld: Førstehjelp Tiltakskort",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "8eb368be1cae7b07353ad813",
       "observedAt": "2026-12-08T09:16:13+01:00",
       "organization": "AHRKH",
@@ -734,5 +749,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T09:16:13+01:00"
+  "updatedAt": "2026-12-09T00:16:13+01:00"
 }
