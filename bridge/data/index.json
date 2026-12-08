@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-08T14:36:19+01:00",
+  "updatedAt": "2026-12-08T14:41:18+01:00",
   "organizationCount": 40,
   "helpCorpsCount": 36,
   "organizations": [
@@ -50,7 +50,7 @@
       "category": "hjelpekorps",
       "file": "Bergen_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:16+01:00",
+      "checkedAt": "2026-12-08T14:41:13+01:00",
       "eventCount": 80,
       "updatedAt": "2026-12-06T00:10:46+01:00"
     },
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "B_SauheradRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:16+01:00",
+      "checkedAt": "2026-12-08T14:41:14+01:00",
       "eventCount": 30,
       "updatedAt": "2026-12-05T00:10:47+01:00"
     },
@@ -90,7 +90,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:36:10+01:00",
+      "checkedAt": "2026-12-08T14:41:11+01:00",
       "eventCount": 43,
       "updatedAt": "2026-12-07T19:21:17+01:00"
     },
@@ -210,7 +210,7 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:36:11+01:00",
+      "checkedAt": "2026-12-08T14:41:11+01:00",
       "eventCount": 96,
       "updatedAt": "2026-12-08T00:01:19+01:00"
     },
@@ -250,7 +250,7 @@
       "category": "hjelpekorps",
       "file": "PorsgrunnRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:17+01:00",
+      "checkedAt": "2026-12-08T14:41:14+01:00",
       "eventCount": 36,
       "updatedAt": "2026-12-05T13:55:37+01:00"
     },
@@ -260,7 +260,7 @@
       "category": "hjelpekorps",
       "file": "RingerikeHoleRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:19+01:00",
+      "checkedAt": "2026-12-08T14:41:17+01:00",
       "eventCount": 24,
       "updatedAt": "2026-12-06T00:15:44+01:00"
     },
@@ -270,7 +270,7 @@
       "category": "hjelpekorps",
       "file": "RKSarpsborg.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:19+01:00",
+      "checkedAt": "2026-12-08T14:41:16+01:00",
       "eventCount": 64,
       "updatedAt": "2026-12-07T00:16:27+01:00"
     },
@@ -280,7 +280,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:36:12+01:00",
+      "checkedAt": "2026-12-08T14:41:12+01:00",
       "eventCount": 86,
       "updatedAt": "2026-12-08T00:01:21+01:00"
     },
@@ -290,7 +290,7 @@
       "category": "hjelpekorps",
       "file": "SRKH_AMB.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:20+01:00",
+      "checkedAt": "2026-12-08T14:41:18+01:00",
       "eventCount": 14,
       "updatedAt": "2026-12-05T00:15:42+01:00"
     },
@@ -310,7 +310,7 @@
       "category": "hjelpekorps",
       "file": "SRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:20+01:00",
+      "checkedAt": "2026-12-08T14:41:17+01:00",
       "eventCount": 44,
       "updatedAt": "2026-12-07T22:06:26+01:00"
     },
@@ -340,7 +340,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:36:13+01:00",
+      "checkedAt": "2026-12-08T14:41:13+01:00",
       "eventCount": 136,
       "updatedAt": "2026-12-08T12:46:10+01:00"
     },
@@ -380,7 +380,7 @@
       "category": "ambulanse",
       "file": "RKAB.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:18+01:00",
+      "checkedAt": "2026-12-08T14:41:16+01:00",
       "eventCount": 214,
       "updatedAt": "2026-12-07T00:16:25+01:00"
     },
@@ -400,7 +400,7 @@
       "category": "bat",
       "file": "RCB.json",
       "status": "ok",
-      "checkedAt": "2026-12-08T14:21:17+01:00",
+      "checkedAt": "2026-12-08T14:41:15+01:00",
       "eventCount": 4,
       "updatedAt": "2026-11-24T00:10:31+01:00"
     },
