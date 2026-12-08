@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a9d4c0329aa732ac3a54bb50",
+      "observedAt": "2026-12-08T16:46:16+01:00",
+      "organization": "TRKH",
+      "kind": "added",
+      "event": {
+        "id": "6afb0c6acec969ef",
+        "dateIso": "2027-01-06",
+        "dateLabel": "2027-01-06",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Gjennomgang av garasjen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "88b6f5b02d0e111a23a84a68",
       "observedAt": "2026-12-03T20:01:20+01:00",
       "organization": "TRKH",
@@ -614,5 +629,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T20:01:20+01:00"
+  "updatedAt": "2026-12-08T16:46:16+01:00"
 }
