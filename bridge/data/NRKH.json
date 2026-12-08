@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-08T18:16:25+01:00",
-  "checkedAt": "2026-12-08T19:36:22+01:00",
+  "updatedAt": "2026-12-08T19:56:14+01:00",
+  "checkedAt": "2026-12-08T19:56:14+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
   "eventCount": 127,
   "changes": {
-    "added": 2,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -684,12 +684,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {
-      "id": "fb426967f07d63ea",
+      "id": "c2a4d96e21a918fd",
       "dateIso": "2026-12-19",
       "dateLabel": "2026-12-19",
       "time": "09:00",
       "type": "Aktivitet",
-      "description": "Julegåveaksjonen 2026!: Julegåveaksjonen utkjøring!",
+      "description": "Juleaksjonen 2026!: Juleaksjonen utkjøring!",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {

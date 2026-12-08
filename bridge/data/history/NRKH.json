@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9399c20f1bbdcfd985dde2ac",
+      "observedAt": "2026-12-08T19:56:14+01:00",
+      "organization": "NRKH",
+      "kind": "changed",
+      "event": {
+        "id": "c2a4d96e21a918fd",
+        "dateIso": "2026-12-19",
+        "dateLabel": "2026-12-19",
+        "time": "09:00",
+        "type": "Aktivitet",
+        "description": "Juleaksjonen 2026!: Juleaksjonen utkjøring!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      },
+      "oldEvent": {
+        "id": "fb426967f07d63ea",
+        "dateIso": "2026-12-19",
+        "dateLabel": "2026-12-19",
+        "time": "09:00",
+        "type": "Aktivitet",
+        "description": "Julegåveaksjonen 2026!: Julegåveaksjonen utkjøring!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "0e4b33eca634722910674cb1",
       "observedAt": "2026-12-08T18:16:25+01:00",
       "organization": "NRKH",
@@ -1502,5 +1526,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T18:16:25+01:00"
+  "updatedAt": "2026-12-08T19:56:14+01:00"
 }
