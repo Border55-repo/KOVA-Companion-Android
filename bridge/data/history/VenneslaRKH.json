@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bd9e39246d986e8285742c44",
+      "observedAt": "2026-12-08T10:06:20+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "added",
+      "event": {
+        "id": "5e0a0faeb7cd2a7c",
+        "dateIso": "2027-01-28",
+        "dateLabel": "2027-01-28",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "SAMSEM: SAMSEM 2027",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "475f0475c6753ba4a1bbc2ff",
       "observedAt": "2026-12-04T00:01:26+01:00",
       "organization": "VenneslaRKH",
@@ -818,5 +833,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:26+01:00"
+  "updatedAt": "2026-12-08T10:06:20+01:00"
 }
