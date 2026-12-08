@@ -2,6 +2,90 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e309ac814f6ea28ec1a591b1",
+      "observedAt": "2026-12-08T12:46:10+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "added",
+      "event": {
+        "id": "db891cfdcf2a468d",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 1630 URKH vaktstart 17:00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "8c9148d5e638fdb6949be2ba",
+      "observedAt": "2026-12-08T12:46:10+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "added",
+      "event": {
+        "id": "00afc2a3eb0c9488",
+        "dateIso": "2027-01-15",
+        "dateLabel": "2027-01-15",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 16.30 URKH vaktstart 17:00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "d88c34bbeac4655663a3e852",
+      "observedAt": "2026-12-08T12:46:10+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "6763096163abfdaa",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 16.30 URKH vaktstart 17.00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      },
+      "oldEvent": {
+        "id": "cdd37a2e17bcaadb",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 15:30 URKH vaktstart 16:00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "6a7ab104a0cad13cec8365bf",
+      "observedAt": "2026-12-08T12:46:10+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "5e13fc71965126d2",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 15:30 URKH vaktstart 16:00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "5a77b40a02abc9c9bb244f92",
+      "observedAt": "2026-12-08T12:46:10+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "328a0d425369f8cb",
+        "dateIso": "2027-01-15",
+        "dateLabel": "2027-01-15",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "DNB - The Qube - JCP: Oppmøte 15:30 URKH vaktstart 16:00 The Qube",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "83dd6b3f7332a0a4a6ac3cc2",
       "observedAt": "2026-12-08T00:01:24+01:00",
       "organization": "UllensakerRKH",
@@ -2591,5 +2675,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:24+01:00"
+  "updatedAt": "2026-12-08T12:46:10+01:00"
 }
