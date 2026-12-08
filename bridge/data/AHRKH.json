@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-02T00:05:57+01:00",
-  "checkedAt": "2026-12-08T08:56:08+01:00",
+  "updatedAt": "2026-12-08T09:16:13+01:00",
+  "checkedAt": "2026-12-08T09:16:13+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH",
-  "eventCount": 36,
+  "eventCount": 37,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -339,6 +339,15 @@
       "time": "19:45",
       "type": "Sanitetsvakt",
       "description": "Julekonsert i Aurskoghallen nr.2 2026: Oppmøte på lokalet kl.: 19:20      Avreise fra loaklet kl.: 19:20",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+    },
+    {
+      "id": "c26832d75b36eacd",
+      "dateIso": "2026-12-14",
+      "dateLabel": "2026-12-14",
+      "time": "11:30",
+      "type": "Forebygging",
+      "description": "Ønsketreet: Utkjøring av gaver",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
     }
   ]

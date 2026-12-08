@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8eb368be1cae7b07353ad813",
+      "observedAt": "2026-12-08T09:16:13+01:00",
+      "organization": "AHRKH",
+      "kind": "added",
+      "event": {
+        "id": "c26832d75b36eacd",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "11:30",
+        "type": "Forebygging",
+        "description": "Ønsketreet: Utkjøring av gaver",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "4d8227454176b28bb0da1a42",
       "observedAt": "2026-12-02T00:05:57+01:00",
       "organization": "AHRKH",
@@ -719,5 +734,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T00:05:57+01:00"
+  "updatedAt": "2026-12-08T09:16:13+01:00"
 }
