@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f0238d316de45691f3a49349",
+      "observedAt": "2026-12-09T12:41:14+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "d8cf8e14a16148f3",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld vinter: Korpskveld Vinter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "13d4af49e967a2e17b96e1d2",
       "observedAt": "2026-12-09T00:01:29+01:00",
       "organization": "Bergen RKH",
@@ -2210,5 +2225,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:01:29+01:00"
+  "updatedAt": "2026-12-09T12:41:14+01:00"
 }
