@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0740227f3835d846526b404c",
+      "observedAt": "2026-12-10T00:11:09+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "08f12f57bcbec036",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "ASOR Merket :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "8fd41bef51c4bb0978affd26",
       "observedAt": "2026-12-09T16:31:19+01:00",
       "organization": "Fana RKH",
@@ -1355,5 +1370,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:31:19+01:00"
+  "updatedAt": "2026-12-10T00:11:09+01:00"
 }

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4e39b69be7cb3e4794447118",
+      "observedAt": "2026-12-10T00:11:12+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8d868dc50e69a672",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "13:00",
+        "type": "Ambulansevakt",
+        "description": "Sykkel: Sykkelritt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "2813a69cccb1251fa24d25a2",
+      "observedAt": "2026-12-10T00:11:12+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "cc68316919a98037",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "NC hopp plast: Hopp liten bakke",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "afe0762c308b72edb354f546",
       "observedAt": "2026-12-09T12:11:22+01:00",
       "organization": "LillehammerRKH",
@@ -716,5 +746,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T12:11:22+01:00"
+  "updatedAt": "2026-12-10T00:11:12+01:00"
 }

@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T12:11:22+01:00",
-  "checkedAt": "2026-12-09T23:51:12+01:00",
+  "updatedAt": "2026-12-10T00:11:12+01:00",
+  "checkedAt": "2026-12-10T00:11:12+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 42,
+  "eventCount": 40,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8d868dc50e69a672",
-      "dateIso": "2026-09-11",
-      "dateLabel": "2026-09-11",
-      "time": "13:00",
-      "type": "Ambulansevakt",
-      "description": "Sykkel: Sykkelritt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
-    {
-      "id": "cc68316919a98037",
-      "dateIso": "2026-09-11",
-      "dateLabel": "2026-09-11",
-      "time": "16:30",
-      "type": "Sanitetsvakt",
-      "description": "NC hopp plast: Hopp liten bakke",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
     {
       "id": "ddd05bfacafb2f0e",
       "dateIso": "2026-09-12",
