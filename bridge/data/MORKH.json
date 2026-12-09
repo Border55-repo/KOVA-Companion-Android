@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T10:36:16+01:00",
-  "checkedAt": "2026-12-09T12:36:12+01:00",
+  "updatedAt": "2026-12-09T12:56:18+01:00",
+  "checkedAt": "2026-12-09T12:56:18+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 104,
+  "eventCount": 105,
   "changes": {
-    "added": 7,
+    "added": 1,
     "removed": 0,
     "changed": 0
   },
@@ -903,6 +903,15 @@
       "id": "059166a7290e7bd4",
       "dateIso": "2027-04-15",
       "dateLabel": "2027-04-15",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "241787eecf3da931",
+      "dateIso": "2027-04-19",
+      "dateLabel": "2027-04-19",
       "time": "00:00",
       "type": "Øvelse",
       "description": "PLIVO 2027: Mer info kommer",

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cfcec472bbec3a12e28ed7b0",
+      "observedAt": "2026-12-09T12:56:18+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "241787eecf3da931",
+        "dateIso": "2027-04-19",
+        "dateLabel": "2027-04-19",
+        "time": "00:00",
+        "type": "Øvelse",
+        "description": "PLIVO 2027: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "34bfa02de5674c68032d0647",
       "observedAt": "2026-12-09T10:36:16+01:00",
       "organization": "MORKH",
@@ -2960,5 +2975,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T10:36:16+01:00"
+  "updatedAt": "2026-12-09T12:56:18+01:00"
 }
