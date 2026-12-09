@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b9553b0279fc0f0a910e5502",
+      "observedAt": "2026-12-10T00:06:13+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "099573d660269c56",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "16:00",
+        "type": "Eksterne møter",
+        "description": "Planmøte høst: Planmøtehøst",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "bd9e39246d986e8285742c44",
       "observedAt": "2026-12-08T10:06:20+01:00",
       "organization": "VenneslaRKH",
@@ -833,5 +848,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T10:06:20+01:00"
+  "updatedAt": "2026-12-10T00:06:13+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "69c597dd98ad5a2cdcccbca9",
+      "observedAt": "2026-12-10T00:06:09+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1ebfdaa1fc9ea32e",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "09:00",
+        "type": "Interne kurs",
+        "description": "Opplæringssamling 2026: Opplæringssamling 2026",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "c4be887bd87335e5af849bc4",
       "observedAt": "2026-12-06T00:00:38+01:00",
       "organization": "SteinkjerRKH",
@@ -743,5 +758,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:00:38+01:00"
+  "updatedAt": "2026-12-10T00:06:09+01:00"
 }
