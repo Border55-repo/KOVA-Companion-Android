@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T16:11:15+01:00",
-  "checkedAt": "2026-12-09T16:11:15+01:00",
+  "updatedAt": "2026-12-09T16:31:19+01:00",
+  "checkedAt": "2026-12-09T16:31:19+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 65,
+  "eventCount": 66,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -546,6 +546,15 @@
       "time": "18:00",
       "type": "Rådsmøte",
       "description": "RÅDSMØTE - FANA RKH - MANDAG 7. DESEMBER: RÅDSMØTE - FANA RKH - MANDAG 7. DESEMBER.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+    },
+    {
+      "id": "b89a810c20077b4f",
+      "dateIso": "2026-12-09",
+      "dateLabel": "2026-12-09",
+      "time": "16:00",
+      "type": "Interne møter",
+      "description": "Styremøte MH: Styremøte MH2 AS og MH4 AS",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
     },
     {

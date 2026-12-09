@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8fd41bef51c4bb0978affd26",
+      "observedAt": "2026-12-09T16:31:19+01:00",
+      "organization": "Fana RKH",
+      "kind": "added",
+      "event": {
+        "id": "b89a810c20077b4f",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "16:00",
+        "type": "Interne møter",
+        "description": "Styremøte MH: Styremøte MH2 AS og MH4 AS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "f766d6ed7bc531644b90c70b",
       "observedAt": "2026-12-09T16:11:15+01:00",
       "organization": "Fana RKH",
@@ -1340,5 +1355,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T16:11:15+01:00"
+  "updatedAt": "2026-12-09T16:31:19+01:00"
 }
