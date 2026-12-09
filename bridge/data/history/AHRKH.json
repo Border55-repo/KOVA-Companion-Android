@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2350a8f65effea48543fabfb",
+      "observedAt": "2026-12-09T09:56:11+01:00",
+      "organization": "AHRKH",
+      "kind": "added",
+      "event": {
+        "id": "5f3af33d4e9e47d2",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "09:15",
+        "type": "Forebygging",
+        "description": "Ønsketreet: Ønsketreet- Alti Bjørkelangen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "aa4add3cfcecfead4d1e0b44",
       "observedAt": "2026-12-09T00:16:13+01:00",
       "organization": "AHRKH",
@@ -749,5 +764,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:16:13+01:00"
+  "updatedAt": "2026-12-09T09:56:11+01:00"
 }
