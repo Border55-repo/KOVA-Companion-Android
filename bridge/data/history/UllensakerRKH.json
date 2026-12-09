@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "086ede86c3136d74ecd7fbdc",
+      "observedAt": "2026-12-10T00:01:07+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "90b2f2a84bcb9ccc",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Bedrifts fotball Kriminalomsorgen: Oppmøte URKH Lokalet 09:00 Oppmøte Bjerke Stadion 09:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "dd640ced8d448bb715cac7ca",
+      "observedAt": "2026-12-10T00:01:07+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ecae7fd7f585d475",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulanse OUS - Forespørsel:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "cd73ab9b2eaa9983d49e90ae",
       "observedAt": "2026-12-09T00:01:26+01:00",
       "organization": "UllensakerRKH",
@@ -2690,5 +2720,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:01:26+01:00"
+  "updatedAt": "2026-12-10T00:01:07+01:00"
 }

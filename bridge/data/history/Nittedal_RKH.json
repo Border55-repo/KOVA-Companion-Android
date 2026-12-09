@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dd3b875595bdb219e2a100c5",
+      "observedAt": "2026-12-10T00:01:03+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "13c12f22a8235025",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "08:30",
+        "type": "Eksterne møter",
+        "description": "Møte: Workshop / ROS-analyse: Beredskapsrådene for Nedre Romerike",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "5ecd5556764b0503cbffc795",
+      "observedAt": "2026-12-10T00:01:03+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1a932270167d6c3e",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "09:00",
+        "type": "Aktivitet",
+        "description": "Sanitetsvakt for Ullensaker RKH: Bedriftsfotball Kriminalomsorgen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "b50caed7519bfda5a50321bb",
       "observedAt": "2026-12-09T00:01:22+01:00",
       "organization": "Nittedal RKH",
@@ -1787,5 +1817,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:01:22+01:00"
+  "updatedAt": "2026-12-10T00:01:03+01:00"
 }

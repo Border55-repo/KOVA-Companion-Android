@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5e04d6da4d54000679241046",
+      "observedAt": "2026-12-10T00:01:15+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "bc83e277e2d119b2",
+        "dateIso": "2026-09-11",
+        "dateLabel": "2026-09-11",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt - taekwondo mesterskap: Sotra arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "52edc540cf46d8559fb43a54",
       "observedAt": "2026-12-07T22:06:26+01:00",
       "organization": "SRKH",
@@ -1151,5 +1166,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T22:06:26+01:00"
+  "updatedAt": "2026-12-10T00:01:15+01:00"
 }
