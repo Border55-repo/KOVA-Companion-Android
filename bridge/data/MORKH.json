@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T12:56:18+01:00",
-  "checkedAt": "2026-12-09T23:36:05+01:00",
+  "updatedAt": "2026-12-09T23:56:09+01:00",
+  "checkedAt": "2026-12-09T23:56:09+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 105,
+  "eventCount": 104,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
@@ -645,15 +645,6 @@
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "Julekjøring for SØK: Avtal med Sarp hvilken bil som skal benyttes",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "238e668dfdb42f6a",
-      "dateIso": "2026-12-22",
-      "dateLabel": "2026-12-22",
-      "time": "18:30",
-      "type": "Aktivitet",
-      "description": "Grøtfest MORKH: Trenger stab, ellers blir det ingen grøtfest ;) Husmora jobber.",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {

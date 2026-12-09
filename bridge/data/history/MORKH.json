@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "20a9b42b8e0acc6ba102bda5",
+      "observedAt": "2026-12-09T23:56:09+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "238e668dfdb42f6a",
+        "dateIso": "2026-12-22",
+        "dateLabel": "2026-12-22",
+        "time": "18:30",
+        "type": "Aktivitet",
+        "description": "Grøtfest MORKH: Trenger stab, ellers blir det ingen grøtfest ;) Husmora jobber.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "cfcec472bbec3a12e28ed7b0",
       "observedAt": "2026-12-09T12:56:18+01:00",
       "organization": "MORKH",
@@ -2975,5 +2990,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T12:56:18+01:00"
+  "updatedAt": "2026-12-09T23:56:09+01:00"
 }
