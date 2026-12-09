@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T10:16:15+01:00",
-  "checkedAt": "2026-12-09T10:16:15+01:00",
+  "updatedAt": "2026-12-09T10:36:16+01:00",
+  "checkedAt": "2026-12-09T10:36:16+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 97,
+  "eventCount": 104,
   "changes": {
-    "added": 4,
+    "added": 7,
     "removed": 0,
     "changed": 0
   },
@@ -885,6 +885,69 @@
       "id": "7034e4b513baaf3e",
       "dateIso": "2027-04-12",
       "dateLabel": "2027-04-12",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "44f62c08f4dfaecb",
+      "dateIso": "2027-04-13",
+      "dateLabel": "2027-04-13",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "059166a7290e7bd4",
+      "dateIso": "2027-04-15",
+      "dateLabel": "2027-04-15",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "83826dedfddcd756",
+      "dateIso": "2027-04-20",
+      "dateLabel": "2027-04-20",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "c7d79ae67e019ec8",
+      "dateIso": "2027-04-22",
+      "dateLabel": "2027-04-22",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "22926b8a5a597613",
+      "dateIso": "2027-04-26",
+      "dateLabel": "2027-04-26",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "f331c0c514592d64",
+      "dateIso": "2027-04-27",
+      "dateLabel": "2027-04-27",
+      "time": "00:00",
+      "type": "Øvelse",
+      "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "e8eb284c869810dd",
+      "dateIso": "2027-04-28",
+      "dateLabel": "2027-04-28",
       "time": "00:00",
       "type": "Øvelse",
       "description": "PLIVO 2027: Mer info kommer",
