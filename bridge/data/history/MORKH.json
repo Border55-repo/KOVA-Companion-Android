@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ba5569b7571c949a8a9474d9",
+      "observedAt": "2026-12-09T10:16:15+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "0af33e05d00e4fee",
+        "dateIso": "2027-04-05",
+        "dateLabel": "2027-04-05",
+        "time": "00:00",
+        "type": "Øvelse",
+        "description": "PLIVO 2027: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "bbee22caafdb478a19de3c3f",
+      "observedAt": "2026-12-09T10:16:15+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "af3ca995f47c7583",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "00:00",
+        "type": "Øvelse",
+        "description": "PLIVO 2027: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "671ce926ceb9d2c272f7b23a",
+      "observedAt": "2026-12-09T10:16:15+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "e9ca390231ec3dd1",
+        "dateIso": "2027-04-07",
+        "dateLabel": "2027-04-07",
+        "time": "00:00",
+        "type": "Øvelse",
+        "description": "PLIVO 2027: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "ef357f6d8c6b41d8932f43aa",
+      "observedAt": "2026-12-09T10:16:15+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "7034e4b513baaf3e",
+        "dateIso": "2027-04-12",
+        "dateLabel": "2027-04-12",
+        "time": "00:00",
+        "type": "Øvelse",
+        "description": "PLIVO 2027: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "a64a5822bc95c3386c273b7c",
       "observedAt": "2026-12-08T20:16:13+01:00",
       "organization": "MORKH",
@@ -2795,5 +2855,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T20:16:13+01:00"
+  "updatedAt": "2026-12-09T10:16:15+01:00"
 }
