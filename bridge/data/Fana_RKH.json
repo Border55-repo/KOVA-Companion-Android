@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T00:11:20+01:00",
-  "checkedAt": "2026-12-09T15:51:11+01:00",
+  "updatedAt": "2026-12-09T16:11:15+01:00",
+  "checkedAt": "2026-12-09T16:11:15+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 64,
+  "eventCount": 65,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -546,6 +546,15 @@
       "time": "18:00",
       "type": "Rådsmøte",
       "description": "RÅDSMØTE - FANA RKH - MANDAG 7. DESEMBER: RÅDSMØTE - FANA RKH - MANDAG 7. DESEMBER.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+    },
+    {
+      "id": "d2e7d2da1782cf84",
+      "dateIso": "2026-12-09",
+      "dateLabel": "2026-12-09",
+      "time": "17:00",
+      "type": "Interne møter",
+      "description": "Valgkomite: Valgkomite",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
     },
     {
