@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5bb7bc530c8f218021d25ff8",
+      "observedAt": "2026-12-09T13:36:17+01:00",
+      "organization": "NRKH",
+      "kind": "changed",
+      "event": {
+        "id": "fb0a77af9afd16c7",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder, høst 2026: Julekos på huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      },
+      "oldEvent": {
+        "id": "6dfa852573736a8e",
+        "dateIso": "2026-12-09",
+        "dateLabel": "2026-12-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder, høst 2026: Juleavslutning!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "463e7f9f85682aba0e2ea18d",
       "observedAt": "2026-12-09T00:16:18+01:00",
       "organization": "NRKH",
@@ -1556,5 +1580,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:16:18+01:00"
+  "updatedAt": "2026-12-09T13:36:17+01:00"
 }
