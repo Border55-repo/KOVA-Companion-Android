@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5b211757e1849ac922f85d05",
+      "observedAt": "2026-12-10T12:31:09+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "added",
+      "event": {
+        "id": "05ee2ab54d91da92",
+        "dateIso": "2026-11-10",
+        "dateLabel": "2026-11-10",
+        "time": "17:00",
+        "type": "Rådsmøte",
+        "description": "Rådsmøte 9:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
+      "changeId": "593b3a71a34c13246949264a",
+      "observedAt": "2026-12-10T12:31:09+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "added",
+      "event": {
+        "id": "948370de478201c1",
+        "dateIso": "2026-11-25",
+        "dateLabel": "2026-11-25",
+        "time": "15:00",
+        "type": "Øvelse",
+        "description": "Øvelse ATV:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "69c597dd98ad5a2cdcccbca9",
       "observedAt": "2026-12-10T00:06:09+01:00",
       "organization": "SteinkjerRKH",
@@ -758,5 +788,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T00:06:09+01:00"
+  "updatedAt": "2026-12-10T12:31:09+01:00"
 }
