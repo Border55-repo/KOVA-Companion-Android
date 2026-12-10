@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c068c2805cdbf53488dbd38b",
+      "observedAt": "2026-12-11T00:01:15+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "d1d65e30d2ae3e31",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "NM Rallycross - Ambulanse:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "1b7e523dd7c4243965bb3c57",
+      "observedAt": "2026-12-11T00:01:15+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7e9683b0c32b7b3b",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Santander - The Qube:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "349c9b044a76e7982efa0d65",
+      "observedAt": "2026-12-11T00:01:15+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "756b8bd1d1db7c83",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Bedrifts fotball Kriminalomsorgen: Oppmøte URKH Lokalet 09:00 Oppmøte Bjerke Stadion 09:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "17b6110546d11ee173fe2ada",
+      "observedAt": "2026-12-11T00:01:15+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "54a2eda4ab4e3325",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Santander - The Qube:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "086ede86c3136d74ecd7fbdc",
       "observedAt": "2026-12-10T00:01:07+01:00",
       "organization": "UllensakerRKH",
@@ -2720,5 +2780,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T00:01:07+01:00"
+  "updatedAt": "2026-12-11T00:01:15+01:00"
 }

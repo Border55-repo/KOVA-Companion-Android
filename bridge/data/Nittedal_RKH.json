@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-10T00:01:03+01:00",
-  "checkedAt": "2026-12-10T23:55:57+01:00",
+  "updatedAt": "2026-12-11T00:01:07+01:00",
+  "checkedAt": "2026-12-11T00:01:07+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 93,
+  "eventCount": 90,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4dffce1ae0669ccb",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "12:30",
-      "type": "Sanitetsvakt",
-      "description": "Fotballkamp VIF 2 - Gamle Oslo( obs nytt oppmøtetidspunkt): Sanitetsvakt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "724125579a03e3fb",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "14:00",
-      "type": "Ambulansevakt",
-      "description": "Ambulansevakt: Suppleringsvakt for AMK",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "4d89b8c9dd780041",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "16:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt for Ullensaker RKH: Santestvakt Santander",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "8d44e99501347209",
       "dateIso": "2026-09-14",

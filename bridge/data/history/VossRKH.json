@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "89a0bf3a0745fce761dbe8a6",
+      "observedAt": "2026-12-11T00:01:27+01:00",
+      "organization": "VossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0ddb2e19a7c05cdd",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Motordag på Tide Buss Skulestadmo: MOTORDAG PÅ TIDE, SKULESTADMO",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VossRKH"
+      }
+    },
+    {
       "changeId": "37934b2b82bfc5bfc2ce65de",
       "observedAt": "2026-10-28T14:35:52+01:00",
       "organization": "VossRKH",
@@ -26,5 +41,5 @@
       }
     }
   ],
-  "updatedAt": "2026-10-28T14:35:52+01:00"
+  "updatedAt": "2026-12-11T00:01:27+01:00"
 }

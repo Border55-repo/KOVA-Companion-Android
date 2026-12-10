@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "874e59cbe6db8224e8933fb5",
+      "observedAt": "2026-12-11T00:01:25+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3e96cef6c55a72a9",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "09:00",
+        "type": "Interne kurs",
+        "description": "Grunnkursrekken 2026: Kvalifisert førstehjelp (KFØR) - lørdag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "a19ef4ab96263a3932c6202e",
       "observedAt": "2026-12-10T00:06:11+01:00",
       "organization": "TRKH",
@@ -644,5 +659,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T00:06:11+01:00"
+  "updatedAt": "2026-12-11T00:01:25+01:00"
 }

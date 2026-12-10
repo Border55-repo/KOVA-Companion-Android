@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c4689da5a55369151e153820",
+      "observedAt": "2026-12-11T00:01:28+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3a464581de767f68",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "15:00",
+        "type": "Aktivitet",
+        "description": "Kickoff Follo HJK: Kickoff",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "94a05afb1481061a9f3e9401",
       "observedAt": "2026-12-09T00:06:21+01:00",
       "organization": "VÅRKH",
@@ -1085,5 +1100,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:06:21+01:00"
+  "updatedAt": "2026-12-11T00:01:28+01:00"
 }

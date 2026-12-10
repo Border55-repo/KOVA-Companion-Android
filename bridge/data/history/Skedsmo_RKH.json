@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "fedc0da2252e9b57f3161ebe",
+      "observedAt": "2026-12-11T00:01:12+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "2874912607abc35b",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "13:45",
+        "type": "Ambulansevakt",
+        "description": "Ambulanse LSK kamper høst 26: LSK-VIF HØYRISIKO",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "ba1355c8ec6dbe33479a7ba9",
+      "observedAt": "2026-12-11T00:01:12+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "bcaf4e57e6c4fd58",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "LSK-kamper Høst 2026: Lillestrøm – Vålerenga (høyrisiko)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "3566025da2b6f54168fe740b",
       "observedAt": "2026-12-09T00:01:24+01:00",
       "organization": "Skedsmo RKH",
@@ -1595,5 +1625,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:01:24+01:00"
+  "updatedAt": "2026-12-11T00:01:12+01:00"
 }

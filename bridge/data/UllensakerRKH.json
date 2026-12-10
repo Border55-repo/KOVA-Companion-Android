@@ -7,52 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-10T00:01:07+01:00",
-  "checkedAt": "2026-12-10T23:55:58+01:00",
+  "updatedAt": "2026-12-11T00:01:15+01:00",
+  "checkedAt": "2026-12-11T00:01:15+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 133,
+  "eventCount": 129,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "d1d65e30d2ae3e31",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "08:00",
-      "type": "Ambulansevakt",
-      "description": "NM Rallycross - Ambulanse:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "7e9683b0c32b7b3b",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "08:00",
-      "type": "Sanitetsvakt",
-      "description": "Santander - The Qube:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "756b8bd1d1db7c83",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "09:30",
-      "type": "Sanitetsvakt",
-      "description": "Bedrifts fotball Kriminalomsorgen: Oppmøte URKH Lokalet 09:00 Oppmøte Bjerke Stadion 09:30",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "54a2eda4ab4e3325",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Santander - The Qube:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "8707612a7acb677f",
       "dateIso": "2026-09-13",
