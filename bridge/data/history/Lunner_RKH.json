@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6de90f01869a4ec7b6b371e4",
+      "observedAt": "2026-12-11T00:11:05+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "b86b1626a3f58b78",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "Bilcross Eriksplassen: Klubbløp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
+      "changeId": "b93601bde7699b4934b9dd16",
+      "observedAt": "2026-12-11T00:11:05+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1a99ad8d13734088",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "Nasjonal opplæringssamling: Scandic Oslo Airport",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "3b9fd9a230b167e4518e9bb3",
       "observedAt": "2026-12-09T00:16:15+01:00",
       "organization": "Lunner RKH",
@@ -1226,5 +1256,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:16:15+01:00"
+  "updatedAt": "2026-12-11T00:11:05+01:00"
 }

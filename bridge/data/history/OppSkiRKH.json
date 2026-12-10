@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "35bd4e16ecfb0609150e808e",
+      "observedAt": "2026-12-11T00:11:12+01:00",
+      "organization": "OppSkiRKH",
+      "kind": "removed",
+      "event": {
+        "id": "42d3fc74550b13da",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "15:00",
+        "type": "Aktivitet",
+        "description": "Kickoff/Sensommerfest: Mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OppSkiRKH"
+      }
+    },
+    {
       "changeId": "5ec1cc90d2642c97b1cf5584",
       "observedAt": "2026-12-08T00:01:39+01:00",
       "organization": "OppSkiRKH",
@@ -341,5 +356,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T00:01:39+01:00"
+  "updatedAt": "2026-12-11T00:11:12+01:00"
 }

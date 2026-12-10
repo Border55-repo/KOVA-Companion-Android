@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "fd61d9118c141d996ad533da",
+      "observedAt": "2026-12-11T00:11:08+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "11c79114d9b8458c",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Jentene på Ingaleden : ATV. 5.2. Trykk \"Pil\" -> \"Flere detaljer\" for mere info",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "09a93f0fbb0cc23e8c5e3f86",
+      "observedAt": "2026-12-11T00:11:08+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "137f336e04164998",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Jentene på Ingaleden : Sanitetslag. Ta med sanitetsvakttelefonen. Trykk \"Pil\" -> \"Flere detaljer\" for mere info",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "20a9b42b8e0acc6ba102bda5",
       "observedAt": "2026-12-09T23:56:09+01:00",
       "organization": "MORKH",
@@ -2990,5 +3020,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T23:56:09+01:00"
+  "updatedAt": "2026-12-11T00:11:08+01:00"
 }
