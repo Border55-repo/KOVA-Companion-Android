@@ -7,8 +7,8 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-08T18:36:15+01:00",
-  "checkedAt": "2026-12-10T13:01:08+01:00",
+  "updatedAt": "2026-12-10T13:21:07+01:00",
+  "checkedAt": "2026-12-10T13:21:07+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
   "eventCount": 45,
   "changes": {
@@ -414,12 +414,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "6b8b523f7e2a7336",
+      "id": "906ec405088bad29",
       "dateIso": "2027-01-16",
       "dateLabel": "2027-01-16",
-      "time": "00:00",
+      "time": "12:00",
       "type": "Aktivitet",
-      "description": "Vinterfest: Klokkeslett kommer",
+      "description": "Vinterfest: Rudskogen",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     }
   ]

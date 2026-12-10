@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "109add8edadf39232872e748",
+      "observedAt": "2026-12-10T13:21:07+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "906ec405088bad29",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "12:00",
+        "type": "Aktivitet",
+        "description": "Vinterfest: Rudskogen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "03973c1b69e538fe4e64bdb0",
+      "observedAt": "2026-12-10T13:21:07+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6b8b523f7e2a7336",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "Vinterfest: Klokkeslett kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "5cb83310b405f772363dcdca",
       "observedAt": "2026-12-08T18:36:15+01:00",
       "organization": "MossRKH",
@@ -1220,5 +1250,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T18:36:15+01:00"
+  "updatedAt": "2026-12-10T13:21:07+01:00"
 }
