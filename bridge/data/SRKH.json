@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-10T00:01:15+01:00",
-  "checkedAt": "2026-12-10T23:56:02+01:00",
+  "updatedAt": "2026-12-11T00:16:30+01:00",
+  "checkedAt": "2026-12-11T00:16:30+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH",
-  "eventCount": 43,
+  "eventCount": 41,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "f38b38d1a4e053a0",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "09:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt - taekwondo mesterskap: Sotra arena",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
-    },
-    {
-      "id": "6b821fe05fa11eab",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "14:00",
-      "type": "Sanitetsvakt",
-      "description": "Fotballvakt: Sotra - Sandviken",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
-    },
     {
       "id": "8d45ef5fb1c3f6f2",
       "dateIso": "2026-09-16",

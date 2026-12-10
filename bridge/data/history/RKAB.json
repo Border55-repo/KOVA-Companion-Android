@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4a402e098091250a74013bf4",
+      "observedAt": "2026-12-11T00:16:21+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "3120482d00e2a171",
+        "dateIso": "2027-12-10",
+        "dateLabel": "2027-12-10",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "4fecc4f9a046fe293f91f31d",
+      "observedAt": "2026-12-11T00:16:21+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "f02499aabbf22eef",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "07:00",
+        "type": "Sanitetsvakt",
+        "description": "EIKÅS : Vestlandsmesterskapet i Gokart",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "2808d74ee9862d72b8fcfab7",
+      "observedAt": "2026-12-11T00:16:21+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "d4d14c42dce889c0",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "13:00",
+        "type": "Sanitetsvakt",
+        "description": "EIKÅS : Vestlandsmesterskapet i Gokart",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "98dc8ff9fb6608724d4d8745",
       "observedAt": "2026-12-10T00:01:13+01:00",
       "organization": "RKAB",
@@ -3158,5 +3203,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T00:01:13+01:00"
+  "updatedAt": "2026-12-11T00:16:21+01:00"
 }

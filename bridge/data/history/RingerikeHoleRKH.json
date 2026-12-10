@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e593b91935c92d178b8c46ed",
+      "observedAt": "2026-12-11T00:16:28+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "removed",
+      "event": {
+        "id": "75853c9a7108d1ed",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Veteranløp Orientering Dag 1: Sanitet under orienteringsløp på Løvlia",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "1c0d454ef1754ea1c84c6f35",
       "observedAt": "2026-12-06T00:15:44+01:00",
       "organization": "RingerikeHoleRKH",
@@ -329,5 +344,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:15:44+01:00"
+  "updatedAt": "2026-12-11T00:16:28+01:00"
 }

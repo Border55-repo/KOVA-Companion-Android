@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "93dfee1c088b7db0f7f804e4",
+      "observedAt": "2026-12-11T00:16:13+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "cdb57f99fb8a1a81",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Bergen city Milen : Bergen City Milen 2026",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "4ec2dc3851f74746ddfb6403",
       "observedAt": "2026-12-10T23:55:58+01:00",
       "organization": "Bergen RKH",
@@ -2240,5 +2255,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T23:55:58+01:00"
+  "updatedAt": "2026-12-11T00:16:13+01:00"
 }
