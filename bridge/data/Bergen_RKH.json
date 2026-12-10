@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T12:41:14+01:00",
-  "checkedAt": "2026-12-10T23:36:04+01:00",
+  "updatedAt": "2026-12-10T23:55:58+01:00",
+  "checkedAt": "2026-12-10T23:55:58+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 80,
+  "eventCount": 81,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -528,6 +528,15 @@
       "time": "17:00",
       "type": "Interne kurs",
       "description": "DHLR-instruktørkurs: Kursdeltakere og stab",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+    },
+    {
+      "id": "77670f2bccdba777",
+      "dateIso": "2026-12-11",
+      "dateLabel": "2026-12-11",
+      "time": "17:00",
+      "type": "Sanitetsvakt",
+      "description": "USF Verftet - Bjørn Hellfuck: Konsert med Bjørn Hellfuck",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {

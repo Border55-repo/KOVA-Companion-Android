@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4ec2dc3851f74746ddfb6403",
+      "observedAt": "2026-12-10T23:55:58+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "77670f2bccdba777",
+        "dateIso": "2026-12-11",
+        "dateLabel": "2026-12-11",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "USF Verftet - Bjørn Hellfuck: Konsert med Bjørn Hellfuck",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "f0238d316de45691f3a49349",
       "observedAt": "2026-12-09T12:41:14+01:00",
       "organization": "Bergen RKH",
@@ -2225,5 +2240,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T12:41:14+01:00"
+  "updatedAt": "2026-12-10T23:55:58+01:00"
 }
