@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-10T00:11:12+01:00",
-  "checkedAt": "2026-12-10T23:46:05+01:00",
+  "updatedAt": "2026-12-11T00:06:13+01:00",
+  "checkedAt": "2026-12-11T00:06:13+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH",
-  "eventCount": 40,
+  "eventCount": 37,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "ddd05bfacafb2f0e",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "07:15",
-      "type": "Ambulansevakt",
-      "description": "Sykkel: Sykkelritt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
-    {
-      "id": "d89c701ed3d31d17",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "08:30",
-      "type": "Sanitetsvakt",
-      "description": "NC hopp plast: Hopp liten og stor bakke",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
-    {
-      "id": "1f452d1dc4b2e874",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "09:00",
-      "type": "Profilering",
-      "description": "Stand Lillehammer Sentrum: Stand Sentrum",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
-    },
     {
       "id": "978be8a3ea60a4aa",
       "dateIso": "2026-09-13",

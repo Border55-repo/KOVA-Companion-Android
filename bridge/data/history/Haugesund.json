@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c415fb8914d3d51d9a2773b8",
+      "observedAt": "2026-12-11T00:06:09+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "6aa1174141ff7b4d",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "11:45",
+        "type": "Sanitetsvakt",
+        "description": "Vard Haugesund - Førde: Oppmøte på huset 11:45, vaktstart 12:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "baac08a2e3d55456376949fc",
       "observedAt": "2026-12-04T00:06:30+01:00",
       "organization": "Haugesund",
@@ -395,5 +410,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:06:30+01:00"
+  "updatedAt": "2026-12-11T00:06:09+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "fa1080aa56b317fc0ef27374",
+      "observedAt": "2026-12-11T00:06:11+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "129c5640497c236a",
+        "dateIso": "2026-09-12",
+        "dateLabel": "2026-09-12",
+        "time": "11:00",
+        "type": "Interne kurs",
+        "description": "GRUNNKURS: Kvalifisert Samband (KSAM): Fana. Del 1/2. Påmeldingsfrist 10. OKT.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "ce5fdca8506248e411ba2cc1",
       "observedAt": "2026-12-09T10:51:15+01:00",
       "organization": "LaksevaagRKH",
@@ -1670,5 +1685,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T10:51:15+01:00"
+  "updatedAt": "2026-12-11T00:06:11+01:00"
 }

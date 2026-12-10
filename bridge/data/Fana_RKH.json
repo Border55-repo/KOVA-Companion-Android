@@ -7,52 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-10T00:11:09+01:00",
-  "checkedAt": "2026-12-10T23:46:04+01:00",
+  "updatedAt": "2026-12-11T00:06:04+01:00",
+  "checkedAt": "2026-12-11T00:06:04+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 65,
+  "eventCount": 61,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2c65bdc91bcd55d5",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "08:00",
-      "type": "Eksterne kurs",
-      "description": "ASOR Merket :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "97b868527df9099d",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "10:00",
-      "type": "Interne kurs",
-      "description": "KSAM Dag 1 (11-16):",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "64ac7f0c1a3565bb",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "10:00",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT - HJELLESTAD JETSKI - LØRDAG 12.09.: SANITETSVAKT HJELLESTAD JETSKI - LØRDAG 12.09.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "e8a974565c782516",
-      "dateIso": "2026-09-12",
-      "dateLabel": "2026-09-12",
-      "time": "12:30",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT - EIKÅS MOTORSPORT -LØRDAG 12.09. - BISTAND TIL RKAB.: SANITETSVAKT - EIKÅS MOTORSPORT - LØRDAG 12.09. - BISTAND TIL RKAB-",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "622ffa53a8526469",
       "dateIso": "2026-09-13",
