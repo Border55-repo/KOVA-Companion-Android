@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:06:04+01:00",
-  "checkedAt": "2026-12-11T23:50:41+01:00",
+  "updatedAt": "2026-12-12T00:10:51+01:00",
+  "checkedAt": "2026-12-12T00:10:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 61,
+  "eventCount": 58,
   "changes": {
     "added": 0,
-    "removed": 4,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "622ffa53a8526469",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "08:00",
-      "type": "Eksterne kurs",
-      "description": "ASOR Merket :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "ee9a262dda115b2e",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "10:00",
-      "type": "Interne kurs",
-      "description": "KSAM Dag 2 (11-16):",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "d39f53b9a809f0b5",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "16:30",
-      "type": "Interne kurs",
-      "description": "Regodkjenning:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "2a05e4e16dd09809",
       "dateIso": "2026-09-14",

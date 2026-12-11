@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2ad543d88a00607af986ce32",
+      "observedAt": "2026-12-12T00:11:01+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "240d8c69ad3655ed",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "Evalueringsmøte: Evalueringsmøte, Bjørndal-aksjonen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "5bb7bc530c8f218021d25ff8",
       "observedAt": "2026-12-09T13:36:17+01:00",
       "organization": "NRKH",
@@ -1580,5 +1595,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T13:36:17+01:00"
+  "updatedAt": "2026-12-12T00:11:01+01:00"
 }

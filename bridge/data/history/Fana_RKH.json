@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "21f22ed1a35f344d6f2a4531",
+      "observedAt": "2026-12-12T00:10:51+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "622ffa53a8526469",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "ASOR Merket :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "739a1da676cb155cb3197e87",
+      "observedAt": "2026-12-12T00:10:51+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "ee9a262dda115b2e",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "10:00",
+        "type": "Interne kurs",
+        "description": "KSAM Dag 2 (11-16):",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "2aa918c1b239e5857c2ee083",
+      "observedAt": "2026-12-12T00:10:51+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "d39f53b9a809f0b5",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "16:30",
+        "type": "Interne kurs",
+        "description": "Regodkjenning:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "0082e399cde5d6f591acad55",
       "observedAt": "2026-12-11T00:06:04+01:00",
       "organization": "Fana RKH",
@@ -1430,5 +1475,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:06:04+01:00"
+  "updatedAt": "2026-12-12T00:10:51+01:00"
 }

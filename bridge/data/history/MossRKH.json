@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e108e6cc4a7563d70c0bbc09",
+      "observedAt": "2026-12-12T00:10:59+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "99d58f153b4ee1a6",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "MFK - Obos ligaen: Moss - Haugesund",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "109add8edadf39232872e748",
       "observedAt": "2026-12-10T13:21:07+01:00",
       "organization": "MossRKH",
@@ -1250,5 +1265,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T13:21:07+01:00"
+  "updatedAt": "2026-12-12T00:10:59+01:00"
 }
