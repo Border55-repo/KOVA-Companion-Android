@@ -2,6 +2,201 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ba91a2cf1663a10c88f6c139",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "a1492193ef19ca0c",
+        "dateIso": "2027-01-05",
+        "dateLabel": "2027-01-05",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Politiets arbeid ved leteaksjoner v/ Arve Hermansen (Ida ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "11b58f5713c1c30c1fc8e5fe",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "ed2eb6d004e0d29a",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Bruk av aggregat (Robin ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "442cfc2ac2c1085f49a2bbd9",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "df86f2714de072be",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Valgmøte (Ida ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "59559596cf8b00e88663ee11",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "6e4ad934ce02ac93",
+        "dateIso": "2027-01-26",
+        "dateLabel": "2027-01-26",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Øvelse med sanitetskvinnene (Jörg ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "f6b5545c8818be337d6b9daa",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "a42d0533d1c5b947",
+        "dateIso": "2027-02-02",
+        "dateLabel": "2027-02-02",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Tema mangler (Jonas ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "2bd2308da9c210e08c60f091",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "4cc45989997d667e",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Ringløype (Thea ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "9d900ae60630f38d4ab30b0c",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "4c246fd10bf82170",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Vinterferie",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "463437b01f84179663184979",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "4e595714f082de40",
+        "dateIso": "2027-02-23",
+        "dateLabel": "2027-02-23",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Hypotermi (Mathilde ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "6b9f430aac82b0a287da47f8",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "d39d62640f31f5b7",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Stor øvelse (Ole ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "a17e611b317c9fd6fbd978b0",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "b4068b48e593d443",
+        "dateIso": "2027-03-09",
+        "dateLabel": "2027-03-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Tema mangler (Ny ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "eb5bdb0e1c2498d7558a44c7",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "749b9e4973ba005a",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Beredskap, hva er det? (litt teori og litt praksis) (Ida ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "4b90a286366231e7a31aebbd",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "ffd6bbaa0f79b728",
+        "dateIso": "2027-03-23",
+        "dateLabel": "2027-03-23",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Tema mangler",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "51b773830d8a8ee6cedf1627",
+      "observedAt": "2026-12-11T16:15:51+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "d525dc2d1615f877",
+        "dateIso": "2027-03-30",
+        "dateLabel": "2027-03-30",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Påskeferie",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "629088d1561f397c4efd3847",
       "observedAt": "2026-12-08T13:36:19+01:00",
       "organization": "HaldenRKH",
@@ -2768,5 +2963,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T13:36:19+01:00"
+  "updatedAt": "2026-12-11T16:15:51+01:00"
 }
