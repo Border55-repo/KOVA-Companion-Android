@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T20:15:52+01:00",
-  "checkedAt": "2026-12-11T23:55:48+01:00",
+  "updatedAt": "2026-12-12T00:15:47+01:00",
+  "checkedAt": "2026-12-12T00:15:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH",
-  "eventCount": 24,
+  "eventCount": 23,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a80bc327f47256fa",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "10:00",
-      "type": "Sanitetsvakt",
-      "description": "Veteranløp Orientering Dag 2: Sanitet under orienteringsløp på Løvlia",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
-    },
     {
       "id": "76544a1a08d448e4",
       "dateIso": "2026-09-14",
