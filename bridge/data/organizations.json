@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-10T01:01:03+01:00",
+  "updatedAt": "2026-12-11T01:01:04+01:00",
   "count": 40,
   "helpCorpsCount": 36,
   "organizations": [
@@ -161,7 +161,7 @@
       "category": "hjelpekorps"
     },
     {
-      "name": "Tysnes Røde Kors Hjelpekorps",
+      "name": "Tromsø Røde Kors Hjelpekorps",
       "code": "TRKH",
       "category": "hjelpekorps"
     },
