@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "285fe653748847a66d77f030",
+      "observedAt": "2026-12-11T22:05:46+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "8ba138cf8a1ed75f",
+        "dateIso": "2027-03-03",
+        "dateLabel": "2027-03-03",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert Teddy Swims: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "ea1f0aee450c92d65a8c1ff4",
       "observedAt": "2026-12-09T00:11:18+01:00",
       "organization": "BærumRKH",
@@ -2210,5 +2225,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:11:18+01:00"
+  "updatedAt": "2026-12-11T22:05:46+01:00"
 }
