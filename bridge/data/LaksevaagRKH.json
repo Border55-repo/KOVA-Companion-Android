@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:06:11+01:00",
-  "checkedAt": "2026-12-11T23:45:42+01:00",
+  "updatedAt": "2026-12-12T00:05:56+01:00",
+  "checkedAt": "2026-12-12T00:05:56+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 71,
+  "eventCount": 69,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4633291d70be1871",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "11:00",
-      "type": "Interne kurs",
-      "description": "GRUNNKURS: Kvalifisert Samband (KSAM): Fana. Del 2/2. Påmeldingsfrist 10. OKT.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "c71856c83f42bff8",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "11:00",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT: Løp for Andreas: Siglingavatnet friluftspark, Askøy",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "0b0728b05e222993",
       "dateIso": "2026-09-15",

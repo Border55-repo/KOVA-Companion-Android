@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-09T09:56:11+01:00",
-  "checkedAt": "2026-12-11T23:45:40+01:00",
+  "updatedAt": "2026-12-12T00:05:48+01:00",
+  "checkedAt": "2026-12-12T00:05:48+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH",
-  "eventCount": 37,
+  "eventCount": 36,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "fc56d7e7d91622d3",
-      "dateIso": "2026-09-13",
-      "dateLabel": "2026-09-13",
-      "time": "18:00",
-      "type": "Aktivitet",
-      "description": "Øvningskveld: Øver til KFØR/Regodkjenning",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
-    },
     {
       "id": "4afa0c1389d4b9c3",
       "dateIso": "2026-09-15",

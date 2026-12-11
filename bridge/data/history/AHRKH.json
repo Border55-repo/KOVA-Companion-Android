@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "16209b18138c6f3b424db6d1",
+      "observedAt": "2026-12-12T00:05:48+01:00",
+      "organization": "AHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "fc56d7e7d91622d3",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Øvningskveld: Øver til KFØR/Regodkjenning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "2350a8f65effea48543fabfb",
       "observedAt": "2026-12-09T09:56:11+01:00",
       "organization": "AHRKH",
@@ -764,5 +779,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T09:56:11+01:00"
+  "updatedAt": "2026-12-12T00:05:48+01:00"
 }
