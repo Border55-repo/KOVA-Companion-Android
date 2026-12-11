@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3c887fe06432905a1cbd29c5",
+      "observedAt": "2026-12-12T00:00:48+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8707612a7acb677f",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "08:00",
+        "type": "Ambulansevakt",
+        "description": "NM Rallycross - Ambulanse:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "19cd885fb971317e242c7465",
+      "observedAt": "2026-12-12T00:00:48+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b2d3a35b28216653",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "09:00",
+        "type": "Interne kurs",
+        "description": "KFØR: Solvang",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "f8daaa1704e15af1ddbbd061",
+      "observedAt": "2026-12-12T00:00:48+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "5cf6da1b7cc3a485",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Ullensaker Rundt: Oppmøte 10:00 Nordkisa skole Bruk Land Cruiser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "c068c2805cdbf53488dbd38b",
       "observedAt": "2026-12-11T00:01:15+01:00",
       "organization": "UllensakerRKH",
@@ -2780,5 +2825,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:01:15+01:00"
+  "updatedAt": "2026-12-12T00:00:48+01:00"
 }

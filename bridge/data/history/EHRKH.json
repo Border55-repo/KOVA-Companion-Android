@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "68c1a70dbc65506d18d2ff1a",
+      "observedAt": "2026-12-12T00:00:44+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "586edc006f1ae274",
+        "dateIso": "2026-09-13",
+        "dateLabel": "2026-09-13",
+        "time": "19:00",
+        "type": "Rådsmøte",
+        "description": "Rådsmøte - UTGIKK / IKKE NOK FREMMØTE: Fysisk møte - Bruktbutikken - IKKE BESLUTNINGSDYKTIGE",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "e54751b96e725ffc90996fe7",
       "observedAt": "2026-12-11T00:01:04+01:00",
       "organization": "EHRKH",
@@ -1181,5 +1196,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:01:04+01:00"
+  "updatedAt": "2026-12-12T00:00:44+01:00"
 }
