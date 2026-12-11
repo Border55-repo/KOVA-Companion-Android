@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-11T11:36:06+01:00",
+  "updatedAt": "2026-12-11T11:41:04+01:00",
   "organizationCount": 41,
   "helpCorpsCount": 37,
   "organizations": [
@@ -50,7 +50,7 @@
       "category": "hjelpekorps",
       "file": "Bergen_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:26:11+01:00",
+      "checkedAt": "2026-12-11T11:41:03+01:00",
       "eventCount": 80,
       "updatedAt": "2026-12-11T00:16:13+01:00"
     },
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "B_SauheradRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:26:11+01:00",
+      "checkedAt": "2026-12-11T11:41:04+01:00",
       "eventCount": 30,
       "updatedAt": "2026-12-05T00:10:47+01:00"
     },
@@ -90,7 +90,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:35:59+01:00",
+      "checkedAt": "2026-12-11T11:40:59+01:00",
       "eventCount": 42,
       "updatedAt": "2026-12-11T00:01:04+01:00"
     },
@@ -110,7 +110,7 @@
       "category": "hjelpekorps",
       "file": "HaldenRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:26:06+01:00",
+      "checkedAt": "2026-12-11T11:41:04+01:00",
       "eventCount": 118,
       "updatedAt": "2026-12-08T13:36:19+01:00"
     },
@@ -220,7 +220,7 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:35:59+01:00",
+      "checkedAt": "2026-12-11T11:40:59+01:00",
       "eventCount": 90,
       "updatedAt": "2026-12-11T00:01:07+01:00"
     },
@@ -290,7 +290,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:36:00+01:00",
+      "checkedAt": "2026-12-11T11:41:00+01:00",
       "eventCount": 83,
       "updatedAt": "2026-12-11T00:01:12+01:00"
     },
@@ -310,7 +310,7 @@
       "category": "hjelpekorps",
       "file": "SkienRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:10+01:00",
+      "checkedAt": "2026-12-11T11:41:01+01:00",
       "eventCount": 70,
       "updatedAt": "2026-12-09T00:06:16+01:00"
     },
@@ -330,7 +330,7 @@
       "category": "hjelpekorps",
       "file": "SteinkjerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:11+01:00",
+      "checkedAt": "2026-12-11T11:41:01+01:00",
       "eventCount": 43,
       "updatedAt": "2026-12-10T12:51:11+01:00"
     },
@@ -340,7 +340,7 @@
       "category": "hjelpekorps",
       "file": "TRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:12+01:00",
+      "checkedAt": "2026-12-11T11:41:02+01:00",
       "eventCount": 40,
       "updatedAt": "2026-12-11T00:01:25+01:00"
     },
@@ -350,7 +350,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:36:00+01:00",
+      "checkedAt": "2026-12-11T11:41:00+01:00",
       "eventCount": 129,
       "updatedAt": "2026-12-11T00:01:15+01:00"
     },
@@ -360,7 +360,7 @@
       "category": "hjelpekorps",
       "file": "VenneslaRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:13+01:00",
+      "checkedAt": "2026-12-11T11:41:02+01:00",
       "eventCount": 43,
       "updatedAt": "2026-12-10T00:06:13+01:00"
     },
@@ -370,7 +370,7 @@
       "category": "hjelpekorps",
       "file": "V_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:14+01:00",
+      "checkedAt": "2026-12-11T11:41:03+01:00",
       "eventCount": 48,
       "updatedAt": "2026-12-11T00:01:28+01:00"
     },
@@ -380,7 +380,7 @@
       "category": "hjelpekorps",
       "file": "VossRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:13+01:00",
+      "checkedAt": "2026-12-11T11:41:02+01:00",
       "eventCount": 1,
       "updatedAt": "2026-12-11T00:01:27+01:00"
     },
@@ -420,7 +420,7 @@
       "category": "omsorg",
       "file": "StvRKO.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:21:11+01:00",
+      "checkedAt": "2026-12-11T11:41:01+01:00",
       "eventCount": 16,
       "updatedAt": "2026-12-07T00:01:18+01:00"
     }
