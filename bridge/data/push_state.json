@@ -1,7 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:16:00+01:00",
+  "updatedAt": "2026-12-11T16:35:43+01:00",
   "sent": {
+    "eb5bdb0e1c2498d7558a44c7": "2026-12-11T16:35:43+01:00",
+    "4b90a286366231e7a31aebbd": "2026-12-11T16:35:43+01:00",
+    "51b773830d8a8ee6cedf1627": "2026-12-11T16:35:43+01:00",
     "ba91a2cf1663a10c88f6c139": "2026-12-11T16:16:00+01:00",
     "11b58f5713c1c30c1fc8e5fe": "2026-12-11T16:16:00+01:00",
     "442cfc2ac2c1085f49a2bbd9": "2026-12-11T16:16:00+01:00",
@@ -1998,56 +2001,7 @@
     "bcd9593d4fbfe5cc38181d4b": "2026-10-10T00:06:13+02:00",
     "b227cbc3132f405cbd037edf": "2026-10-10T00:06:13+02:00",
     "ab24d10d701d23bf51479f94": "2026-10-10T00:01:47+02:00",
-    "dafffcd23c79ace47d5dc8d7": "2026-10-10T00:01:45+02:00",
-    "b832d1ce9d1c38e54d34f430": "2026-10-10T00:01:45+02:00",
-    "939a8e9ab2eb4cede03ed937": "2026-10-10T00:01:41+02:00",
-    "6008acea31bbce8245a9c3ae": "2026-10-10T00:01:38+02:00"
+    "dafffcd23c79ace47d5dc8d7": "2026-10-10T00:01:45+02:00"
   },
-  "pending": {
-    "eb5bdb0e1c2498d7558a44c7": {
-      "changeId": "eb5bdb0e1c2498d7558a44c7",
-      "observedAt": "2026-12-11T16:15:51+01:00",
-      "organization": "HaldenRKH",
-      "kind": "added",
-      "event": {
-        "id": "749b9e4973ba005a",
-        "dateIso": "2027-03-16",
-        "dateLabel": "2027-03-16",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder: Beredskap, hva er det? (litt teori og litt praksis) (Ida ansvar)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-      }
-    },
-    "4b90a286366231e7a31aebbd": {
-      "changeId": "4b90a286366231e7a31aebbd",
-      "observedAt": "2026-12-11T16:15:51+01:00",
-      "organization": "HaldenRKH",
-      "kind": "added",
-      "event": {
-        "id": "ffd6bbaa0f79b728",
-        "dateIso": "2027-03-23",
-        "dateLabel": "2027-03-23",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder: Tema mangler",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-      }
-    },
-    "51b773830d8a8ee6cedf1627": {
-      "changeId": "51b773830d8a8ee6cedf1627",
-      "observedAt": "2026-12-11T16:15:51+01:00",
-      "organization": "HaldenRKH",
-      "kind": "added",
-      "event": {
-        "id": "d525dc2d1615f877",
-        "dateIso": "2027-03-30",
-        "dateLabel": "2027-03-30",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder: Påskeferie",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-      }
-    }
-  }
+  "pending": {}
 }
