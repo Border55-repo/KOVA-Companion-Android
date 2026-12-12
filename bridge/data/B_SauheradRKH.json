@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T00:10:47+01:00",
-  "checkedAt": "2026-12-12T23:55:36+01:00",
+  "updatedAt": "2026-12-13T00:15:42+01:00",
+  "checkedAt": "2026-12-13T00:15:42+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH",
-  "eventCount": 30,
+  "eventCount": 29,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "f40a09b49535969b",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskveld : Korpskveld Oppstartsmøte",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH"
-    },
     {
       "id": "e757a632e9217985",
       "dateIso": "2026-09-26",

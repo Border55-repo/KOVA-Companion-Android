@@ -7,25 +7,16 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:16:21+01:00",
-  "checkedAt": "2026-12-12T23:55:38+01:00",
+  "updatedAt": "2026-12-13T00:15:47+01:00",
+  "checkedAt": "2026-12-13T00:15:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 212,
+  "eventCount": 211,
   "changes": {
-    "added": 1,
-    "removed": 2,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "90a1cf8b59e8d342",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "16:00",
-      "type": "Ambulansevakt",
-      "description": "AMK 2026 (august/september): AMK",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
     {
       "id": "f354b2c12d401164",
       "dateIso": "2026-09-16",

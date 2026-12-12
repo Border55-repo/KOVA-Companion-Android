@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c6b83112fee209ee2c663694",
+      "observedAt": "2026-12-13T00:15:44+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4db61e28d38d3672",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "17:30",
+        "type": "Eksterne møter",
+        "description": "Samarbeidsmøter i Østfold: Møte om KFØR (for alle fagansvarlig førstehjelp)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "62ed79bbe89b93eb6f1e7990",
+      "observedAt": "2026-12-13T00:15:44+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2099d031fa66a2e0",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Lokalrådsmøte :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "41c300b5054c79e8ad061f68",
       "observedAt": "2026-12-12T14:55:46+01:00",
       "organization": "HaldenRKH",
@@ -2978,5 +3008,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T14:55:46+01:00"
+  "updatedAt": "2026-12-13T00:15:44+01:00"
 }

@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T14:55:46+01:00",
-  "checkedAt": "2026-12-12T23:55:37+01:00",
+  "updatedAt": "2026-12-13T00:15:44+01:00",
+  "checkedAt": "2026-12-13T00:15:44+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 132,
+  "eventCount": 130,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4db61e28d38d3672",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "17:30",
-      "type": "Eksterne møter",
-      "description": "Samarbeidsmøter i Østfold: Møte om KFØR (for alle fagansvarlig førstehjelp)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "2099d031fa66a2e0",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Lokalrådsmøte :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
     {
       "id": "8fe858c9be975f7b",
       "dateIso": "2026-09-15",
