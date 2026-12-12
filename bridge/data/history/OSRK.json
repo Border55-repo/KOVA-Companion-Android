@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d9a1fc9764983126386325aa",
+      "observedAt": "2026-12-13T00:05:53+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "47ab2faef3d958dc",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": ": Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "f8aae78053c79661be86dd8b",
       "observedAt": "2026-12-11T13:45:51+01:00",
       "organization": "OSRK",
@@ -356,5 +371,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T13:45:51+01:00"
+  "updatedAt": "2026-12-13T00:05:53+01:00"
 }
