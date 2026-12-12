@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bb8a9af2977c17630b66ee16",
+      "observedAt": "2026-12-13T00:00:50+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "00a823564bab156d",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "Temakveld: sosialt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "e4704f62026c1cc394b0a4c3",
       "observedAt": "2026-12-09T00:06:16+01:00",
       "organization": "SkienRKH",
@@ -1331,5 +1346,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:06:16+01:00"
+  "updatedAt": "2026-12-13T00:00:50+01:00"
 }

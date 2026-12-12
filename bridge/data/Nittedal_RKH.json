@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T12:10:40+01:00",
-  "checkedAt": "2026-12-12T23:55:35+01:00",
+  "updatedAt": "2026-12-13T00:00:43+01:00",
+  "checkedAt": "2026-12-13T00:00:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 91,
+  "eventCount": 89,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8d44e99501347209",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "18:00",
-      "type": "Ambulansevakt",
-      "description": "Ambulansevakt: Suppleringsvakt for AMK",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "7f3e4b63ef15ddd3",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "19:30",
-      "type": "Øvelse",
-      "description": "Øving KFØR:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "45ffe2436701eadf",
       "dateIso": "2026-09-16",

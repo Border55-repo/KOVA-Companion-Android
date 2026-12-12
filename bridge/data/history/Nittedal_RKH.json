@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dd1d31a90c7abca0c28f3550",
+      "observedAt": "2026-12-13T00:00:43+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "8d44e99501347209",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt: Suppleringsvakt for AMK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "f185e183b0e8ca70e1fa3217",
+      "observedAt": "2026-12-13T00:00:43+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "7f3e4b63ef15ddd3",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "19:30",
+        "type": "Øvelse",
+        "description": "Øving KFØR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "7a5c87017b0aa10a6651f742",
       "observedAt": "2026-12-12T12:10:40+01:00",
       "organization": "Nittedal RKH",
@@ -1877,5 +1907,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T12:10:40+01:00"
+  "updatedAt": "2026-12-13T00:00:43+01:00"
 }
