@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6bbeedb6f00f3d08628f55e4",
+      "observedAt": "2026-12-13T00:10:42+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "2a05e4e16dd09809",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "STYREMØTE LOKALFORENING - 14.09.26: STYREMØTE LOKALFORENING - 14.09.26.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "21f22ed1a35f344d6f2a4531",
       "observedAt": "2026-12-12T00:10:51+01:00",
       "organization": "Fana RKH",
@@ -1475,5 +1490,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:10:51+01:00"
+  "updatedAt": "2026-12-13T00:10:42+01:00"
 }

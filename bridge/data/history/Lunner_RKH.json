@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f112b5a090d59601d359a328",
+      "observedAt": "2026-12-13T00:10:44+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "8045e1efd6de17c0",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "17:00",
+        "type": "Eksterne møter",
+        "description": "Stabsmøte NM 2027: Gjøvik",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "6de90f01869a4ec7b6b371e4",
       "observedAt": "2026-12-11T00:11:05+01:00",
       "organization": "Lunner RKH",
@@ -1256,5 +1271,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:11:05+01:00"
+  "updatedAt": "2026-12-13T00:10:44+01:00"
 }

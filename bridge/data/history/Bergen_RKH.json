@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7f69dbec2c6ae6bbf4578bc8",
+      "observedAt": "2026-12-13T00:10:41+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "dd519c4b2421df50",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "07:00",
+        "type": "Aktivitet",
+        "description": "Brannøvelse Bergen Fengsel: Markør",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "93dfee1c088b7db0f7f804e4",
       "observedAt": "2026-12-11T00:16:13+01:00",
       "organization": "Bergen RKH",
@@ -2255,5 +2270,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:16:13+01:00"
+  "updatedAt": "2026-12-13T00:10:41+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "13163147bba50046a8648aa0",
+      "observedAt": "2026-12-13T00:10:46+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "42578e07399db392",
+        "dateIso": "2026-09-14",
+        "dateLabel": "2026-09-14",
+        "time": "16:45",
+        "type": "Profilering",
+        "description": "Einarbu Mysen Ungdomsskole: Promotering og lett kursing",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "fd61d9118c141d996ad533da",
       "observedAt": "2026-12-11T00:11:08+01:00",
       "organization": "MORKH",
@@ -3020,5 +3035,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:11:08+01:00"
+  "updatedAt": "2026-12-13T00:10:46+01:00"
 }

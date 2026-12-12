@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:11:08+01:00",
-  "checkedAt": "2026-12-12T23:50:43+01:00",
+  "updatedAt": "2026-12-13T00:10:46+01:00",
+  "checkedAt": "2026-12-13T00:10:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 102,
+  "eventCount": 101,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "42578e07399db392",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "16:45",
-      "type": "Profilering",
-      "description": "Einarbu Mysen Ungdomsskole: Promotering og lett kursing",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "e42a9ece2888e994",
       "dateIso": "2026-09-15",

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:11:05+01:00",
-  "checkedAt": "2026-12-12T23:50:42+01:00",
+  "updatedAt": "2026-12-13T00:10:44+01:00",
+  "checkedAt": "2026-12-13T00:10:44+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 57,
+  "eventCount": 56,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8045e1efd6de17c0",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "17:00",
-      "type": "Eksterne møter",
-      "description": "Stabsmøte NM 2027: Gjøvik",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
     {
       "id": "92023b1a3a4c7a64",
       "dateIso": "2026-09-16",

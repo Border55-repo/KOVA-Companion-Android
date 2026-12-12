@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:10:51+01:00",
-  "checkedAt": "2026-12-12T23:50:42+01:00",
+  "updatedAt": "2026-12-13T00:10:42+01:00",
+  "checkedAt": "2026-12-13T00:10:42+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 58,
+  "eventCount": 57,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2a05e4e16dd09809",
-      "dateIso": "2026-09-14",
-      "dateLabel": "2026-09-14",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "STYREMØTE LOKALFORENING - 14.09.26: STYREMØTE LOKALFORENING - 14.09.26.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "66d16521e8746e28",
       "dateIso": "2026-09-16",
