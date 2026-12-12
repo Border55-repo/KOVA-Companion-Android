@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T00:01:07+01:00",
-  "checkedAt": "2026-12-12T12:05:38+01:00",
+  "updatedAt": "2026-12-12T12:10:40+01:00",
+  "checkedAt": "2026-12-12T12:10:40+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 90,
+  "eventCount": 91,
   "changes": {
-    "added": 0,
-    "removed": 3,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -744,6 +744,15 @@
       "time": "17:30",
       "type": "Interne kurs",
       "description": "Kurs: Grunnleggende pedagogikk: Fysisk samling",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+    },
+    {
+      "id": "71f6acc54d40286d",
+      "dateIso": "2026-12-12",
+      "dateLabel": "2026-12-12",
+      "time": "14:00",
+      "type": "Ambulansevakt",
+      "description": "Suppleringsvakt OUS Eget initiativ, dekning for RK33: Ambulansevakt",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {

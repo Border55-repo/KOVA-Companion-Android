@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7a5c87017b0aa10a6651f742",
+      "observedAt": "2026-12-12T12:10:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "added",
+      "event": {
+        "id": "71f6acc54d40286d",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "14:00",
+        "type": "Ambulansevakt",
+        "description": "Suppleringsvakt OUS Eget initiativ, dekning for RK33: Ambulansevakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "f8ea7446db3f039f083c28f1",
       "observedAt": "2026-12-11T00:01:07+01:00",
       "organization": "Nittedal RKH",
@@ -1862,5 +1877,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:01:07+01:00"
+  "updatedAt": "2026-12-12T12:10:40+01:00"
 }
