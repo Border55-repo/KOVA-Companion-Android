@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "41c300b5054c79e8ad061f68",
+      "observedAt": "2026-12-12T14:55:46+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "98806c3b7a49acba",
+        "dateIso": "2026-12-12",
+        "dateLabel": "2026-12-12",
+        "time": "08:00",
+        "type": "Øvelse",
+        "description": "Øvelse med SRKH:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "ba91a2cf1663a10c88f6c139",
       "observedAt": "2026-12-11T16:15:51+01:00",
       "organization": "HaldenRKH",
@@ -2963,5 +2978,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T16:15:51+01:00"
+  "updatedAt": "2026-12-12T14:55:46+01:00"
 }

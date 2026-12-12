@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-11T16:15:51+01:00",
-  "checkedAt": "2026-12-12T14:35:57+01:00",
+  "updatedAt": "2026-12-12T14:55:46+01:00",
+  "checkedAt": "2026-12-12T14:55:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 131,
+  "eventCount": 132,
   "changes": {
-    "added": 13,
+    "added": 1,
     "removed": 0,
     "changed": 0
   },
@@ -564,6 +564,15 @@
       "time": "17:00",
       "type": "Eksterne kurs",
       "description": "Kurs: Grunnleggende pedagogikk: Fysisk samling på Olavsgaard",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+    },
+    {
+      "id": "98806c3b7a49acba",
+      "dateIso": "2026-12-12",
+      "dateLabel": "2026-12-12",
+      "time": "08:00",
+      "type": "Øvelse",
+      "description": "Øvelse med SRKH:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
     },
     {
