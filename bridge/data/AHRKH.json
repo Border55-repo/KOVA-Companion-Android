@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:05:48+01:00",
-  "checkedAt": "2026-12-13T23:50:46+01:00",
+  "updatedAt": "2026-12-14T00:05:51+01:00",
+  "checkedAt": "2026-12-14T00:05:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH",
-  "eventCount": 36,
+  "eventCount": 35,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4afa0c1389d4b9c3",
-      "dateIso": "2026-09-15",
-      "dateLabel": "2026-09-15",
-      "time": "18:00",
-      "type": "Aktivitet",
-      "description": "Øvelseskveld: Trening til KFØR/Regodkjenning",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
-    },
     {
       "id": "2993cba4f7226d3b",
       "dateIso": "2026-09-17",

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:10:59+01:00",
-  "checkedAt": "2026-12-13T23:45:51+01:00",
+  "updatedAt": "2026-12-14T00:05:46+01:00",
+  "checkedAt": "2026-12-14T00:05:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
-  "eventCount": 44,
+  "eventCount": 43,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1a57735565618de3",
-      "dateIso": "2026-09-15",
-      "dateLabel": "2026-09-15",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskvelder: Spillkveld",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
-    },
     {
       "id": "3969a9ed87d643aa",
       "dateIso": "2026-09-16",

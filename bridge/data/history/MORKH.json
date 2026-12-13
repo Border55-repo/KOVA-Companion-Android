@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3f26a4952cb371672aef7892",
+      "observedAt": "2026-12-14T00:05:44+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "e42a9ece2888e994",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "16:45",
+        "type": "Profilering",
+        "description": "Einarbu Mysen Ungdomsskole: Promotering og lett kursing",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "7e52c250866207dd56fe666a",
+      "observedAt": "2026-12-14T00:05:44+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "83caa3c5d1d91032",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Korpskveld - Øvelse: Mer info ligger på Bliksund. Merk at øvelseskvelden kan bli noe senere ferdig enn vanlig.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "13163147bba50046a8648aa0",
       "observedAt": "2026-12-13T00:10:46+01:00",
       "organization": "MORKH",
@@ -3035,5 +3065,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:10:46+01:00"
+  "updatedAt": "2026-12-14T00:05:44+01:00"
 }

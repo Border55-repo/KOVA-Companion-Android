@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e7d6ddd463ed1e78c2fea501",
+      "observedAt": "2026-12-14T00:05:51+01:00",
+      "organization": "AHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4afa0c1389d4b9c3",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Øvelseskveld: Trening til KFØR/Regodkjenning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AHRKH"
+      }
+    },
+    {
       "changeId": "16209b18138c6f3b424db6d1",
       "observedAt": "2026-12-12T00:05:48+01:00",
       "organization": "AHRKH",
@@ -779,5 +794,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:05:48+01:00"
+  "updatedAt": "2026-12-14T00:05:51+01:00"
 }

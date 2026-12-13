@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e39bb6fdb503cc7cb058c39c",
+      "observedAt": "2026-12-14T00:05:46+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1a57735565618de3",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Spillkveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "e108e6cc4a7563d70c0bbc09",
       "observedAt": "2026-12-12T00:10:59+01:00",
       "organization": "MossRKH",
@@ -1265,5 +1280,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:10:59+01:00"
+  "updatedAt": "2026-12-14T00:05:46+01:00"
 }
