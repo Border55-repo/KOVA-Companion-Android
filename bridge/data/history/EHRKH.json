@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dc61613911e5586d2ef2ec73",
+      "observedAt": "2026-12-13T21:55:42+01:00",
+      "organization": "EHRKH",
+      "kind": "changed",
+      "event": {
+        "id": "af301db805560120",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Medlemsmøte: Juleavslutning- Grøt, pepperkaker og aktivitetspriser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      },
+      "oldEvent": {
+        "id": "604b25fc75788d09",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Medlemsmøte: Juleavslutning- Nes og Ullensaker invitert",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "68c1a70dbc65506d18d2ff1a",
       "observedAt": "2026-12-12T00:00:44+01:00",
       "organization": "EHRKH",
@@ -1196,5 +1220,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:00:44+01:00"
+  "updatedAt": "2026-12-13T21:55:42+01:00"
 }
