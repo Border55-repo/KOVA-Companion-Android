@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7f1923467a1d0dc93054deb9",
+      "observedAt": "2026-12-14T00:15:44+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "654196e500e599e4",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Øvelser førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "b9553b0279fc0f0a910e5502",
       "observedAt": "2026-12-10T00:06:13+01:00",
       "organization": "VenneslaRKH",
@@ -848,5 +863,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T00:06:13+01:00"
+  "updatedAt": "2026-12-14T00:15:44+01:00"
 }

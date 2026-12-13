@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "66a4847ef4f04b573b37df62",
+      "observedAt": "2026-12-14T00:15:42+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "96b7aa1975e81fd0",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Grunnkursrekken 2026: Kvalifisert samband (KSAM) - tirsdag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "2a65d4271b447f5caa6289a9",
       "observedAt": "2026-12-12T00:00:55+01:00",
       "organization": "TRKH",
@@ -674,5 +689,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:00:55+01:00"
+  "updatedAt": "2026-12-14T00:15:42+01:00"
 }

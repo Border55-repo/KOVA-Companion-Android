@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "640ccf07d3ba4cf2e6def89f",
+      "observedAt": "2026-12-14T00:15:45+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "cba64e688531171d",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Korpskveld - pasientundersøkelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "c4689da5a55369151e153820",
       "observedAt": "2026-12-11T00:01:28+01:00",
       "organization": "VÅRKH",
@@ -1100,5 +1115,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:01:28+01:00"
+  "updatedAt": "2026-12-14T00:15:45+01:00"
 }
