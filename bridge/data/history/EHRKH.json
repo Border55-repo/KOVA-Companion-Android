@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7ccd9729409877ed294d8b14",
+      "observedAt": "2026-12-14T00:00:43+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "f7e08b229797364a",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Medlemskveld, forberedelse førstehjelpskurs: Gjennomgang av XABCDE",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "dc61613911e5586d2ef2ec73",
       "observedAt": "2026-12-13T21:55:42+01:00",
       "organization": "EHRKH",
@@ -1220,5 +1235,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T21:55:42+01:00"
+  "updatedAt": "2026-12-14T00:00:43+01:00"
 }

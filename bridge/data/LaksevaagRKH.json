@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:05:56+01:00",
-  "checkedAt": "2026-12-13T23:40:45+01:00",
+  "updatedAt": "2026-12-14T00:00:52+01:00",
+  "checkedAt": "2026-12-14T00:00:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 69,
+  "eventCount": 67,
   "changes": {
     "added": 0,
     "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0b0728b05e222993",
-      "dateIso": "2026-09-15",
-      "dateLabel": "2026-09-15",
-      "time": "10:00",
-      "type": "Dugnad",
-      "description": "Arbeid depot: Arbeid depot",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "ca55364f23aea510",
-      "dateIso": "2026-09-15",
-      "dateLabel": "2026-09-15",
-      "time": "17:30",
-      "type": "Rådsmøte",
-      "description": "Rådsmøte: Fergehallen",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "0cd788a918dacda8",
       "dateIso": "2026-09-16",
