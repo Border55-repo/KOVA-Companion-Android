@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:00:48+01:00",
-  "checkedAt": "2026-12-13T12:55:50+01:00",
+  "updatedAt": "2026-12-13T13:00:47+01:00",
+  "checkedAt": "2026-12-13T13:00:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 126,
+  "eventCount": 127,
   "changes": {
-    "added": 0,
-    "removed": 3,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -708,6 +708,15 @@
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "Ambulansevakt OUS - turnus:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+    },
+    {
+      "id": "8fe335989d1201f5",
+      "dateIso": "2026-12-13",
+      "dateLabel": "2026-12-13",
+      "time": "15:00",
+      "type": "Sanitetsvakt",
+      "description": "Åråsen LSK-Tromsø: Bistå Skedsmo",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
     },
     {
