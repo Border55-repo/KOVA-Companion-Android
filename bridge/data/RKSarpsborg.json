@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:15:45+01:00",
-  "checkedAt": "2026-12-13T23:50:44+01:00",
+  "updatedAt": "2026-12-14T00:10:47+01:00",
+  "checkedAt": "2026-12-14T00:10:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 62,
+  "eventCount": 61,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "bf4aca0e403b9891",
-      "dateIso": "2026-09-15",
-      "dateLabel": "2026-09-15",
-      "time": "17:30",
-      "type": "Korpskveld",
-      "description": "Korpsmøte: Reddningsskøyten i skjeberg",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "4f5991ffbc319faf",
       "dateIso": "2026-09-16",

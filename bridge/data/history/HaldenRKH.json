@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4447b06ef97ff4591ff18527",
+      "observedAt": "2026-12-14T00:10:42+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8fe858c9be975f7b",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Idrettskade og nakkekrage (Thea ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "c6b83112fee209ee2c663694",
       "observedAt": "2026-12-13T00:15:44+01:00",
       "organization": "HaldenRKH",
@@ -3008,5 +3023,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:15:44+01:00"
+  "updatedAt": "2026-12-14T00:10:42+01:00"
 }

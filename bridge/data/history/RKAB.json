@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7bef9290f368b2c2a0f2cfc9",
+      "observedAt": "2026-12-14T00:10:45+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "27dad076bfee9009",
+        "dateIso": "2027-12-13",
+        "dateLabel": "2027-12-13",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "6dc6f232e478b99a1511b494",
       "observedAt": "2026-12-13T00:15:47+01:00",
       "organization": "RKAB",
@@ -3218,5 +3233,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:15:47+01:00"
+  "updatedAt": "2026-12-14T00:10:45+01:00"
 }

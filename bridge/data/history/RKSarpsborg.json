@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c19a3dadabbe77976108d500",
+      "observedAt": "2026-12-14T00:10:47+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "bf4aca0e403b9891",
+        "dateIso": "2026-09-15",
+        "dateLabel": "2026-09-15",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Korpsmøte: Reddningsskøyten i skjeberg",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "9fabfd8bb06898134856e50d",
       "observedAt": "2026-12-12T00:15:45+01:00",
       "organization": "RKSarpsborg",
@@ -1409,5 +1424,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:15:45+01:00"
+  "updatedAt": "2026-12-14T00:10:47+01:00"
 }
