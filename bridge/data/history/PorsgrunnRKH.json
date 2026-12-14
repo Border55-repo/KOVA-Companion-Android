@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0aa205bed779203e06d9773b",
+      "observedAt": "2026-12-14T23:00:49+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "changed",
+      "event": {
+        "id": "56283ba010ab5b4b",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Adventsmila : Oppmøte på huset kl 17:00, oppmøte på Kjølnes kl 17:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      },
+      "oldEvent": {
+        "id": "855eac2efd66ac7f",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Adventsmila : Oppmøte på huset kl 17:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "dc4313307af87d19b203ffe3",
       "observedAt": "2026-12-05T13:55:37+01:00",
       "organization": "PorsgrunnRKH",
@@ -698,5 +722,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T13:55:37+01:00"
+  "updatedAt": "2026-12-14T23:00:49+01:00"
 }

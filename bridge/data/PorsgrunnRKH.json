@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-05T13:55:37+01:00",
-  "checkedAt": "2026-12-14T22:40:52+01:00",
+  "updatedAt": "2026-12-14T23:00:49+01:00",
+  "checkedAt": "2026-12-14T23:00:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH",
   "eventCount": 36,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -225,12 +225,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
     },
     {
-      "id": "855eac2efd66ac7f",
+      "id": "56283ba010ab5b4b",
       "dateIso": "2026-12-15",
       "dateLabel": "2026-12-15",
       "time": "18:00",
       "type": "Sanitetsvakt",
-      "description": "Adventsmila : Oppmøte på huset kl 17:00",
+      "description": "Adventsmila : Oppmøte på huset kl 17:00, oppmøte på Kjølnes kl 17:30",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
     },
     {
