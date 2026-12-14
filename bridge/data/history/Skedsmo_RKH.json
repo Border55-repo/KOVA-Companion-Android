@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5c873b48cb3f96c770e4dae6",
+      "observedAt": "2026-12-14T22:25:42+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "f6373fcb0d638876",
+        "dateIso": "2026-12-16",
+        "dateLabel": "2026-12-16",
+        "time": "17:30",
+        "type": "Aktivitet",
+        "description": "Levere ATV: 51 og 52 i bruk",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "e978e49a20cad85b4b095f73",
       "observedAt": "2026-12-14T00:00:46+01:00",
       "organization": "Skedsmo RKH",
@@ -1640,5 +1655,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:00:46+01:00"
+  "updatedAt": "2026-12-14T22:25:42+01:00"
 }

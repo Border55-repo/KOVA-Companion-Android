@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T00:00:46+01:00",
-  "checkedAt": "2026-12-14T22:20:43+01:00",
+  "updatedAt": "2026-12-14T22:25:42+01:00",
+  "checkedAt": "2026-12-14T22:25:42+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 82,
+  "eventCount": 83,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -717,6 +717,15 @@
       "time": "17:00",
       "type": "Aktivitet",
       "description": "Ungdom låner hjelpekorpsrommet :",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+    },
+    {
+      "id": "f6373fcb0d638876",
+      "dateIso": "2026-12-16",
+      "dateLabel": "2026-12-16",
+      "time": "17:30",
+      "type": "Aktivitet",
+      "description": "Levere ATV: 51 og 52 i bruk",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
     },
     {
