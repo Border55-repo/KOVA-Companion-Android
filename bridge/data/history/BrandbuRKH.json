@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "95c5622fe688b59159db1eec",
+      "observedAt": "2026-12-14T22:50:57+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "1bd9453288125109",
+        "dateIso": "2027-01-11",
+        "dateLabel": "2027-01-11",
+        "time": "19:00",
+        "type": "Korpskveld",
+        "description": "Medlemsmøtet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
+      "changeId": "5d24ba30bef17bbb4d14deaa",
+      "observedAt": "2026-12-14T22:50:57+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "7381efd2a6dbac76",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "17:00",
+        "type": "Interne møter",
+        "description": "Årsmøtet :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "4dde27bf5eeb831d58574380",
       "observedAt": "2026-12-13T00:05:47+01:00",
       "organization": "BrandbuRKH",
@@ -389,5 +419,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:05:47+01:00"
+  "updatedAt": "2026-12-14T22:50:57+01:00"
 }
