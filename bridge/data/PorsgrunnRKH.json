@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T23:00:49+01:00",
-  "checkedAt": "2026-12-14T23:40:47+01:00",
+  "updatedAt": "2026-12-15T00:00:49+01:00",
+  "checkedAt": "2026-12-15T00:00:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH",
-  "eventCount": 36,
+  "eventCount": 34,
   "changes": {
     "added": 0,
-    "removed": 0,
-    "changed": 1
+    "removed": 2,
+    "changed": 0
   },
   "events": [
-    {
-      "id": "92849dec544ae65d",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Pors - vakt : NM cup 2 runde",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
-    },
-    {
-      "id": "6e74fd03731e56e8",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "18:00",
-      "type": "Aktivitet",
-      "description": "Korpskveld: Temakveld: Vakter",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
-    },
     {
       "id": "9f6d6059c099133c",
       "dateIso": "2026-09-19",

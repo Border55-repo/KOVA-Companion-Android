@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c38f2684b03b29622bb3d4cc",
+      "observedAt": "2026-12-15T00:00:58+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8d45ef5fb1c3f6f2",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Cup kamp: Sotra-Sogndal",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "3d23e5f3dc31bd6912289051",
       "observedAt": "2026-12-11T00:16:30+01:00",
       "organization": "SRKH",
@@ -1196,5 +1211,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T00:16:30+01:00"
+  "updatedAt": "2026-12-15T00:00:58+01:00"
 }

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "825dbe064ecf3738c17b5cfe",
+      "observedAt": "2026-12-15T00:00:52+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "413ed484537e5e1c",
+        "dateIso": "2027-12-14",
+        "dateLabel": "2027-12-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Bergen Travpark 2027: V75M",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "c1f3d46f62f772ee34ea4a39",
+      "observedAt": "2026-12-15T00:00:52+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "f354b2c12d401164",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "13:00",
+        "type": "Øvelse",
+        "description": "PLIVO øvelse: Plivo øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "7bef9290f368b2c2a0f2cfc9",
       "observedAt": "2026-12-14T00:10:45+01:00",
       "organization": "RKAB",
@@ -3233,5 +3263,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:10:45+01:00"
+  "updatedAt": "2026-12-15T00:00:52+01:00"
 }

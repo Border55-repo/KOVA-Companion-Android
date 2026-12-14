@@ -7,25 +7,16 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T00:10:45+01:00",
-  "checkedAt": "2026-12-14T23:40:48+01:00",
+  "updatedAt": "2026-12-15T00:00:52+01:00",
+  "checkedAt": "2026-12-15T00:00:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
   "eventCount": 212,
   "changes": {
     "added": 1,
-    "removed": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "f354b2c12d401164",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "13:00",
-      "type": "Øvelse",
-      "description": "PLIVO øvelse: Plivo øvelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
     {
       "id": "c9feefbeaab7ef8e",
       "dateIso": "2026-09-17",
@@ -1923,6 +1914,15 @@
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "AMK Desember 2027: #fordeles senere i turnus",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "413ed484537e5e1c",
+      "dateIso": "2027-12-14",
+      "dateLabel": "2027-12-14",
+      "time": "16:00",
+      "type": "Ambulansevakt",
+      "description": "Bergen Travpark 2027: V75M",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     }
   ]

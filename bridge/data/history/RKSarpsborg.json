@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a2017c6efb2f68cd521d6b97",
+      "observedAt": "2026-12-15T00:00:55+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "4f5991ffbc319faf",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs Røde kors-butikken: Sted: Røde kors-huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "e97d313e78a43664f22c3c5a",
+      "observedAt": "2026-12-15T00:00:55+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "42544d0b08204a82",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Workshop - Ivaretakelse av hjelperen: For aksjon- og lagledergruppa samt lokalråd. Starter kl. 18:30 hos FRKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "c19a3dadabbe77976108d500",
       "observedAt": "2026-12-14T00:10:47+01:00",
       "organization": "RKSarpsborg",
@@ -1424,5 +1454,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:10:47+01:00"
+  "updatedAt": "2026-12-15T00:00:55+01:00"
 }

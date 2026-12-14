@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T09:40:44+01:00",
-  "checkedAt": "2026-12-14T23:55:46+01:00",
+  "updatedAt": "2026-12-15T00:00:40+01:00",
+  "checkedAt": "2026-12-15T00:00:40+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 89,
+  "eventCount": 86,
   "changes": {
     "added": 0,
-    "removed": 0,
-    "changed": 1
+    "removed": 3,
+    "changed": 0
   },
   "events": [
-    {
-      "id": "45ffe2436701eadf",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "09:30",
-      "type": "Eksterne møter",
-      "description": "Webinar: Gjennomgang av nytt KSAM: Se egen link for påmelding, i beskrivelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "c8867b754c06306d",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Drop-in:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "2243f0b3e52c5927",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "19:30",
-      "type": "Eksterne møter",
-      "description": "Webinar: Gjennomgang av nytt KSAM: Se egen link for påmelding i beskrivelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "28eb6472727b77ca",
       "dateIso": "2026-09-18",

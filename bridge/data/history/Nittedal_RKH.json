@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2352f808899411eb5f848d36",
+      "observedAt": "2026-12-15T00:00:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "45ffe2436701eadf",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "09:30",
+        "type": "Eksterne møter",
+        "description": "Webinar: Gjennomgang av nytt KSAM: Se egen link for påmelding, i beskrivelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "361068e78cd0431e9835764f",
+      "observedAt": "2026-12-15T00:00:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c8867b754c06306d",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Drop-in:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "c74936988905f3b646e179a0",
+      "observedAt": "2026-12-15T00:00:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "2243f0b3e52c5927",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "19:30",
+        "type": "Eksterne møter",
+        "description": "Webinar: Gjennomgang av nytt KSAM: Se egen link for påmelding i beskrivelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "79cde66cf86d6a303203a3db",
       "observedAt": "2026-12-14T09:40:44+01:00",
       "organization": "Nittedal RKH",
@@ -1931,5 +1976,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T09:40:44+01:00"
+  "updatedAt": "2026-12-15T00:00:40+01:00"
 }

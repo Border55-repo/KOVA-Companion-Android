@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1f9b9896986304c28ef647c4",
+      "observedAt": "2026-12-15T00:00:49+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "92849dec544ae65d",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Pors - vakt : NM cup 2 runde",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "0e4f03c97403d002811c737d",
+      "observedAt": "2026-12-15T00:00:49+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6e74fd03731e56e8",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld: Temakveld: Vakter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "0aa205bed779203e06d9773b",
       "observedAt": "2026-12-14T23:00:49+01:00",
       "organization": "PorsgrunnRKH",
@@ -722,5 +752,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T23:00:49+01:00"
+  "updatedAt": "2026-12-15T00:00:49+01:00"
 }
