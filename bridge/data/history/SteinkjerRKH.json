@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "29dad068942235dc370a371f",
+      "observedAt": "2026-12-14T23:26:02+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "79ce61f74b1e7460",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "17:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 41: Korpskveld 41",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      },
+      "oldEvent": {
+        "id": "7763f3afe3de23b3",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 41: Korpskveld 41",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "d438658c54a461daa7a25e4b",
       "observedAt": "2026-12-13T00:00:53+01:00",
       "organization": "SteinkjerRKH",
@@ -833,5 +857,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:00:53+01:00"
+  "updatedAt": "2026-12-14T23:26:02+01:00"
 }
