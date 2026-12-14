@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "064bbb23d3257fc86b33530d",
+      "observedAt": "2026-12-15T00:05:42+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "215fb13b9057e92e",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "17:45",
+        "type": "Ambulansevakt",
+        "description": "Vindbjart cup-kamp :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "7f1923467a1d0dc93054deb9",
       "observedAt": "2026-12-14T00:15:44+01:00",
       "organization": "VenneslaRKH",
@@ -863,5 +878,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:15:44+01:00"
+  "updatedAt": "2026-12-15T00:05:42+01:00"
 }

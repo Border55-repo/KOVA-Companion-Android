@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6e605623ecc9cf4e4953dcbe",
+      "observedAt": "2026-12-15T00:05:39+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8f0ef0f25614ef3d",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "17:30",
+        "type": "Aktivitet",
+        "description": "Befalsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "bb8a9af2977c17630b66ee16",
       "observedAt": "2026-12-13T00:00:50+01:00",
       "organization": "SkienRKH",
@@ -1346,5 +1361,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:00:50+01:00"
+  "updatedAt": "2026-12-15T00:05:39+01:00"
 }
