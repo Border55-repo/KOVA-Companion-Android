@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-13T16:10:32+01:00",
-  "count": 39,
-  "helpCorpsCount": 35,
+  "updatedAt": "2026-12-14T01:00:41+01:00",
+  "count": 38,
+  "helpCorpsCount": 34,
   "organizations": [
     {
       "name": "Arna og Åsane Røde Kors Hjelpekorps",
@@ -13,11 +13,6 @@
     {
       "name": "Asker Røde Kors Hjelpekorps",
       "code": "AskerRKH",
-      "category": "hjelpekorps"
-    },
-    {
-      "name": "Aurskog-Høland Røde Kors Hjelpekorps",
-      "code": "AHRKH",
       "category": "hjelpekorps"
     },
     {
