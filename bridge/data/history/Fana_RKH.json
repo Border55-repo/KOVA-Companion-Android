@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cd71f94d929741f522ec9025",
+      "observedAt": "2026-12-15T00:10:39+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "66d16521e8746e28",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "14:00",
+        "type": "Dugnad",
+        "description": "Befaring tak: Befaring Tak",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "32e97fdc65bfac7ac0c13f7f",
+      "observedAt": "2026-12-15T00:10:39+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "684641313c4ae340",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Tur til Rambjøravannet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "6bbeedb6f00f3d08628f55e4",
       "observedAt": "2026-12-13T00:10:42+01:00",
       "organization": "Fana RKH",
@@ -1490,5 +1520,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:10:42+01:00"
+  "updatedAt": "2026-12-15T00:10:39+01:00"
 }

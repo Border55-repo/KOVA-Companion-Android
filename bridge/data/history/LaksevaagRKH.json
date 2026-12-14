@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cb5314cad618c6b078e1914c",
+      "observedAt": "2026-12-15T00:10:43+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0cd788a918dacda8",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "10:00",
+        "type": "Dugnad",
+        "description": "Arbeid depot: Arbeid depot",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "091620f9be5beff6bd88a22d",
+      "observedAt": "2026-12-15T00:10:43+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b2f2b455ddff51fe",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "15:00",
+        "type": "Eksterne møter",
+        "description": "Møte med FORF: Møte med FORF",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "cd2cc6f1f133675b8ff321d4",
       "observedAt": "2026-12-14T00:00:52+01:00",
       "organization": "LaksevaagRKH",
@@ -1745,5 +1775,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:00:52+01:00"
+  "updatedAt": "2026-12-15T00:10:43+01:00"
 }

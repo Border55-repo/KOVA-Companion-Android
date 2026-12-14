@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-13T00:10:42+01:00",
-  "checkedAt": "2026-12-14T23:50:47+01:00",
+  "updatedAt": "2026-12-15T00:10:39+01:00",
+  "checkedAt": "2026-12-15T00:10:39+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 57,
+  "eventCount": 55,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "66d16521e8746e28",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "14:00",
-      "type": "Dugnad",
-      "description": "Befaring tak: Befaring Tak",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "684641313c4ae340",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "17:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Tur til Rambjøravannet:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "4081b7f5d1da4602",
       "dateIso": "2026-09-19",
