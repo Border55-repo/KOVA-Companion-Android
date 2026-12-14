@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T00:05:44+01:00",
-  "checkedAt": "2026-12-14T23:55:48+01:00",
+  "updatedAt": "2026-12-15T00:15:51+01:00",
+  "checkedAt": "2026-12-15T00:15:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 99,
+  "eventCount": 98,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "76f9aa48ab1e6612",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "15:00",
-      "type": "Transport",
-      "description": "Delegasjons møte : 5.2 opptatt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "1513546698ca0941",
       "dateIso": "2026-09-17",

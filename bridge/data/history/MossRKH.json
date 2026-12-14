@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ff5f06775dc2237a8734e8e4",
+      "observedAt": "2026-12-15T00:15:54+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3969a9ed87d643aa",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte : Fysisk med aksjonsledergruppa",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "e39bb6fdb503cc7cb058c39c",
       "observedAt": "2026-12-14T00:05:46+01:00",
       "organization": "MossRKH",
@@ -1280,5 +1295,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:05:46+01:00"
+  "updatedAt": "2026-12-15T00:15:54+01:00"
 }

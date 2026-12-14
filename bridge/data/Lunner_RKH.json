@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-13T00:10:44+01:00",
-  "checkedAt": "2026-12-14T23:55:48+01:00",
+  "updatedAt": "2026-12-15T00:15:49+01:00",
+  "checkedAt": "2026-12-15T00:15:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 56,
+  "eventCount": 55,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "92023b1a3a4c7a64",
-      "dateIso": "2026-09-16",
-      "dateLabel": "2026-09-16",
-      "time": "10:30",
-      "type": "Ambulansevakt",
-      "description": "Øvrevoll:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
     {
       "id": "dbeb3fe4d252c5a5",
       "dateIso": "2026-09-22",

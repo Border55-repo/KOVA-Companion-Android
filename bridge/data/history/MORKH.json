@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4d11a6dd1b17c18ab9ec9059",
+      "observedAt": "2026-12-15T00:15:51+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "76f9aa48ab1e6612",
+        "dateIso": "2026-09-16",
+        "dateLabel": "2026-09-16",
+        "time": "15:00",
+        "type": "Transport",
+        "description": "Delegasjons møte : 5.2 opptatt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "3f26a4952cb371672aef7892",
       "observedAt": "2026-12-14T00:05:44+01:00",
       "organization": "MORKH",
@@ -3065,5 +3080,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:05:44+01:00"
+  "updatedAt": "2026-12-15T00:15:51+01:00"
 }
