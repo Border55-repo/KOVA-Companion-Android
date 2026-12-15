@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c33eab26a62df974093a0eba",
+      "observedAt": "2026-12-16T00:16:21+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "f1f2685372b54426",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Seim Helselag: Temakveld - Førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "9c24e83364708d0c60aa15de",
       "observedAt": "2026-12-15T00:15:56+01:00",
       "organization": "NRKH",
@@ -1610,5 +1625,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:15:56+01:00"
+  "updatedAt": "2026-12-16T00:16:21+01:00"
 }

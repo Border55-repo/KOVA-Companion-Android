@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-15T00:15:51+01:00",
-  "checkedAt": "2026-12-15T23:56:17+01:00",
+  "updatedAt": "2026-12-16T00:16:16+01:00",
+  "checkedAt": "2026-12-16T00:16:16+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 98,
+  "eventCount": 95,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1513546698ca0941",
-      "dateIso": "2026-09-17",
-      "dateLabel": "2026-09-17",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "385 med Mikki: 385 med Mikki",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "8934a6b004e8fe1e",
-      "dateIso": "2026-09-17",
-      "dateLabel": "2026-09-17",
-      "time": "18:30",
-      "type": "Øvelse",
-      "description": "Fagdag Ambulanse (AFØR) - TA 5.6: AVLYST!!",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "4e4a422ed2d4448e",
-      "dateIso": "2026-09-17",
-      "dateLabel": "2026-09-17",
-      "time": "19:00",
-      "type": "Aktivitet",
-      "description": "Tauredningsgruppe: Kun for tauredningsgruppa RK-huset",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "87cd053c5490c279",
       "dateIso": "2026-09-18",

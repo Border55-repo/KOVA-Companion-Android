@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2bebb5cae873f3e31d71698b",
+      "observedAt": "2026-12-16T00:16:16+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "1513546698ca0941",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "385 med Mikki: 385 med Mikki",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "4e04cf8d562ec9c553d99d47",
+      "observedAt": "2026-12-16T00:16:16+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "8934a6b004e8fe1e",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Fagdag Ambulanse (AFØR) - TA 5.6: AVLYST!!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "d11762ae6e882b2464fc48ec",
+      "observedAt": "2026-12-16T00:16:16+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "4e4a422ed2d4448e",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Tauredningsgruppe: Kun for tauredningsgruppa RK-huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "4d11a6dd1b17c18ab9ec9059",
       "observedAt": "2026-12-15T00:15:51+01:00",
       "organization": "MORKH",
@@ -3080,5 +3125,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:15:51+01:00"
+  "updatedAt": "2026-12-16T00:16:16+01:00"
 }
