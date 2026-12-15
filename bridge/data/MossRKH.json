@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-15T20:36:28+01:00",
-  "checkedAt": "2026-12-15T20:36:28+01:00",
+  "updatedAt": "2026-12-15T20:56:14+01:00",
+  "checkedAt": "2026-12-15T20:56:14+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
-  "eventCount": 43,
+  "eventCount": 46,
   "changes": {
-    "added": 1,
+    "added": 3,
     "removed": 0,
     "changed": 0
   },
@@ -399,6 +399,33 @@
       "id": "c0e2bc119c243938",
       "dateIso": "2027-02-25",
       "dateLabel": "2027-02-25",
+      "time": "18:30",
+      "type": "Eksterne møter",
+      "description": "Fagkveld Afør: Ambulanse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+    },
+    {
+      "id": "99825e8f55d8f55c",
+      "dateIso": "2027-05-20",
+      "dateLabel": "2027-05-20",
+      "time": "18:30",
+      "type": "Eksterne møter",
+      "description": "Fagkveld Afør : Ambulanse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+    },
+    {
+      "id": "579f877349db5ae1",
+      "dateIso": "2027-09-16",
+      "dateLabel": "2027-09-16",
+      "time": "18:30",
+      "type": "Eksterne møter",
+      "description": "Fagkveld Afør: Ambulanse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+    },
+    {
+      "id": "ef6cc3bfa3ce4bcd",
+      "dateIso": "2027-11-18",
+      "dateLabel": "2027-11-18",
       "time": "18:30",
       "type": "Eksterne møter",
       "description": "Fagkveld Afør: Ambulanse",

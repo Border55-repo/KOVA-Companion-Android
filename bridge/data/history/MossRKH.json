@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ee102d72db5381b19ba15a36",
+      "observedAt": "2026-12-15T20:56:14+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "99825e8f55d8f55c",
+        "dateIso": "2027-05-20",
+        "dateLabel": "2027-05-20",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Fagkveld Afør : Ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "896fc74003cf561ecd64ac94",
+      "observedAt": "2026-12-15T20:56:14+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "579f877349db5ae1",
+        "dateIso": "2027-09-16",
+        "dateLabel": "2027-09-16",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Fagkveld Afør: Ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "2b7b72fb21a473006ea77ad7",
+      "observedAt": "2026-12-15T20:56:14+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "ef6cc3bfa3ce4bcd",
+        "dateIso": "2027-11-18",
+        "dateLabel": "2027-11-18",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Fagkveld Afør: Ambulanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "46ce845ef0e86bf1f5c3767c",
       "observedAt": "2026-12-15T20:36:28+01:00",
       "organization": "MossRKH",
@@ -1310,5 +1355,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T20:36:28+01:00"
+  "updatedAt": "2026-12-15T20:56:14+01:00"
 }
