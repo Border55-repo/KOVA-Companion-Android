@@ -2,6 +2,102 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c9b05e04547a8aca7af5d44c",
+      "observedAt": "2026-12-15T13:01:25+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "beec21f6b1128ee6",
+        "dateIso": "2027-03-03",
+        "dateLabel": "2027-03-03",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte: kun for de med LSOR kurs eller tilsvarende kompetanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "2b9eb681fa9f0069",
+        "dateIso": "2027-03-03",
+        "dateLabel": "2027-03-03",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "09e17bc338a09b65600277f6",
+      "observedAt": "2026-12-15T13:01:25+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "7ec727065f29030d",
+        "dateIso": "2027-04-21",
+        "dateLabel": "2027-04-21",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte: kun for de med LSOR kurs eller tilsvarende kompetanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "2ce8ec6f15ab1ebf",
+        "dateIso": "2027-04-21",
+        "dateLabel": "2027-04-21",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "4aa8772bda7ab71e067eab28",
+      "observedAt": "2026-12-15T13:01:25+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "0d8c791ba55c57a5",
+        "dateIso": "2027-09-22",
+        "dateLabel": "2027-09-22",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte: kun for de med LSOR kurs eller tilsvarende kompetanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "66a8667d572b79dd",
+        "dateIso": "2027-09-22",
+        "dateLabel": "2027-09-22",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "cc5bc4bcf2566574a21cd3ca",
+      "observedAt": "2026-12-15T13:01:25+01:00",
+      "organization": "HaldenRKH",
+      "kind": "changed",
+      "event": {
+        "id": "74bcdc346e7e10e5",
+        "dateIso": "2027-11-10",
+        "dateLabel": "2027-11-10",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte: kun for de med LSOR kurs eller tilsvarende kompetanse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      },
+      "oldEvent": {
+        "id": "b51f4af562f3d71b",
+        "dateIso": "2027-11-10",
+        "dateLabel": "2027-11-10",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Lagledermøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "10cbfda15a0beab89cd68b5a",
       "observedAt": "2026-12-15T00:15:45+01:00",
       "organization": "HaldenRKH",
@@ -3101,5 +3197,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:15:45+01:00"
+  "updatedAt": "2026-12-15T13:01:25+01:00"
 }
