@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cfee159dfab65cfc9529292d",
+      "observedAt": "2026-12-16T00:11:28+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2c6b297623f0a660",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: FAKS: FAKS: Teoretiske og praktiske øvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "cb5314cad618c6b078e1914c",
       "observedAt": "2026-12-15T00:10:43+01:00",
       "organization": "LaksevaagRKH",
@@ -1775,5 +1790,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:10:43+01:00"
+  "updatedAt": "2026-12-16T00:11:28+01:00"
 }
