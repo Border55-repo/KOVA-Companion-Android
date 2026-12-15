@@ -2,6 +2,381 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9e9b9f34a4936e9796a084aa",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "aba1ecb75d46e3cb",
+        "dateIso": "2027-01-05",
+        "dateLabel": "2027-01-05",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "0653dee5b91add616d4701c0",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "b3d59501160e8e20",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "db309f7b32b17820169da4f0",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "777fee7a4111e3f1",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "0a5c45e42ed59a1504a01d91",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "5f1daed00b070af6",
+        "dateIso": "2027-01-26",
+        "dateLabel": "2027-01-26",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "3c130898584011307245c9b0",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "afb3ae3b6b698ff6",
+        "dateIso": "2027-02-02",
+        "dateLabel": "2027-02-02",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "4ce51009773982ac0564333a",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "b90999a28f4eefd9",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "534fd877918092151ee3c5e0",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "cfd83f7349a4dd54",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "54fc8ec853be657eeb060178",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "5c4a747b36ffcf97",
+        "dateIso": "2027-02-23",
+        "dateLabel": "2027-02-23",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "0b065260b0f8fbaf4ddea17f",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "b62186f1cad15a40",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "27d14b38161320f1e68126a6",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "2db5a754b1b86c58",
+        "dateIso": "2027-03-09",
+        "dateLabel": "2027-03-09",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "10490c92e5c91fa7371a742a",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "e6d2f81431bed6f9",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "4a2001f1d16d5297ef113a56",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "fee9c3d66ceed45e",
+        "dateIso": "2027-03-30",
+        "dateLabel": "2027-03-30",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "155726e86aa6f11ba7306fb3",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "db3c1250647d4c7d",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "13069485080577d084ea259e",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "c8dcdecc4dcb247f",
+        "dateIso": "2027-04-13",
+        "dateLabel": "2027-04-13",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "a598aa49ab7a95e9814a4e3d",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "b65f1307fda6f023",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "6e9c3b3de2ebf1e2e2577d85",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "935e10697564cf6e",
+        "dateIso": "2027-04-27",
+        "dateLabel": "2027-04-27",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "284f0dc4592697649856c647",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "d84f55b429aac614",
+        "dateIso": "2027-05-04",
+        "dateLabel": "2027-05-04",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "d3780454b67976a0710ce194",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "efc548afe35df38d",
+        "dateIso": "2027-05-11",
+        "dateLabel": "2027-05-11",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "c7da331cfd370c84f4b2a55f",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "d82535d89213420d",
+        "dateIso": "2027-05-18",
+        "dateLabel": "2027-05-18",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "f9e1a4c6a1228d1fefceffce",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "e530c6b939b98338",
+        "dateIso": "2027-05-25",
+        "dateLabel": "2027-05-25",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "4fd84f781bcdf0ba1544824f",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "5de36473188f99b2",
+        "dateIso": "2027-06-01",
+        "dateLabel": "2027-06-01",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "238e67f00445a2b40cef956c",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "cc8b0bb69da54e0d",
+        "dateIso": "2027-06-08",
+        "dateLabel": "2027-06-08",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "45e88498ec14ddfc34b50723",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "b3cc1600c47e15e1",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "42f31faaadc53b9868b70527",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "513e966fb8253b6f",
+        "dateIso": "2027-06-22",
+        "dateLabel": "2027-06-22",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
+      "changeId": "f5e765e4d7a940348f52ee5c",
+      "observedAt": "2026-12-15T10:21:12+01:00",
+      "organization": "StvRKO",
+      "kind": "added",
+      "event": {
+        "id": "1ec4e466baa14003",
+        "dateIso": "2027-06-29",
+        "dateLabel": "2027-06-29",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
       "changeId": "b889ce2425aeb8fc9b3ca325",
       "observedAt": "2026-12-14T00:15:40+01:00",
       "organization": "StvRKO",
@@ -197,5 +572,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:15:40+01:00"
+  "updatedAt": "2026-12-15T10:21:12+01:00"
 }
