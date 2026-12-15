@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e8fff41b9cebff826362b17a",
+      "observedAt": "2026-12-15T22:26:17+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "added",
+      "event": {
+        "id": "c73aa23939b1cc48",
+        "dateIso": "2026-12-15",
+        "dateLabel": "2026-12-15",
+        "time": "16:00",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte 10:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "ea755526394661d62398a4c8",
       "observedAt": "2026-12-15T22:06:16+01:00",
       "organization": "SteinkjerRKH",
@@ -929,5 +944,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T22:06:16+01:00"
+  "updatedAt": "2026-12-15T22:26:17+01:00"
 }

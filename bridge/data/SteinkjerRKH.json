@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-15T22:06:17+01:00",
-  "checkedAt": "2026-12-15T22:06:17+01:00",
+  "updatedAt": "2026-12-15T22:26:17+01:00",
+  "checkedAt": "2026-12-15T22:26:17+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH",
-  "eventCount": 42,
+  "eventCount": 43,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "changed": 3
+    "changed": 0
   },
   "events": [
     {
@@ -321,6 +321,15 @@
       "time": "17:00",
       "type": "Korpskveld",
       "description": "Korpskveld 41: Korpskveld 41",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+    },
+    {
+      "id": "c73aa23939b1cc48",
+      "dateIso": "2026-12-15",
+      "dateLabel": "2026-12-15",
+      "time": "16:00",
+      "type": "Rådsmøte",
+      "description": "Lokalrådsmøte 10:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {
