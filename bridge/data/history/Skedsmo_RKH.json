@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ee79e6cec1657b44fd554915",
+      "observedAt": "2026-12-16T00:01:17+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c4b591c579c13264",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:45",
+        "type": "Sanitetsvakt",
+        "description": "Ambulanse LSK kamper i Europa Leauge: Ambulanse LSK- SCU Torreense",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "10c77694022f6e349d97045c",
+      "observedAt": "2026-12-16T00:01:17+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "87ae175d8baa0dad",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "19:00",
+        "type": "Sanitetsvakt",
+        "description": "LSK kamper i Europa Leauge: LSK- SCU Torreense",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "d7da1b27ef52672f4f9d849e",
       "observedAt": "2026-12-15T00:00:46+01:00",
       "organization": "Skedsmo RKH",
@@ -1670,5 +1700,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:00:46+01:00"
+  "updatedAt": "2026-12-16T00:01:17+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7f3c7baa7311fce732a4a7b1",
+      "observedAt": "2026-12-16T00:01:24+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "93a5f95756258234",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Fagdag ambulanse:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "a2017c6efb2f68cd521d6b97",
       "observedAt": "2026-12-15T00:00:55+01:00",
       "organization": "RKSarpsborg",
@@ -1454,5 +1469,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:00:55+01:00"
+  "updatedAt": "2026-12-16T00:01:24+01:00"
 }

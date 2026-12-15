@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "60e284a3ce397c87e600d25d",
+      "observedAt": "2026-12-16T00:01:31+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8e32254820ee9b05",
+        "dateIso": "2026-09-17",
+        "dateLabel": "2026-09-17",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "Fagdag for ambulansepersonell: Avlyst",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "c9b05e04547a8aca7af5d44c",
       "observedAt": "2026-12-15T13:01:25+01:00",
       "organization": "HaldenRKH",
@@ -3197,5 +3212,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T13:01:25+01:00"
+  "updatedAt": "2026-12-16T00:01:31+01:00"
 }
