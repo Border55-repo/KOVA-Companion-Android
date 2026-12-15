@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T23:26:02+01:00",
-  "checkedAt": "2026-12-15T21:46:29+01:00",
+  "updatedAt": "2026-12-15T22:06:17+01:00",
+  "checkedAt": "2026-12-15T22:06:17+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH",
   "eventCount": 42,
   "changes": {
     "added": 0,
     "removed": 0,
-    "changed": 1
+    "changed": 3
   },
   "events": [
     {
@@ -234,12 +234,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {
-      "id": "05ee2ab54d91da92",
+      "id": "61553fac0a8056ab",
       "dateIso": "2026-11-10",
       "dateLabel": "2026-11-10",
       "time": "17:00",
       "type": "Rådsmøte",
-      "description": "Rådsmøte 9:",
+      "description": "Lokalrådsmøte 9:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {
@@ -342,21 +342,21 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {
-      "id": "df4a011b36f941d8",
+      "id": "51b3807bea34577c",
       "dateIso": "2026-12-21",
       "dateLabel": "2026-12-21",
       "time": "18:00",
       "type": "Korpskveld",
-      "description": "Korpskveld: Korpskveld",
+      "description": "Korpskveld?: Korpskveld",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {
-      "id": "d400e3acdb0ec802",
+      "id": "2a172f9b66125bc6",
       "dateIso": "2026-12-28",
       "dateLabel": "2026-12-28",
       "time": "18:00",
       "type": "Korpskveld",
-      "description": "Korpskveld: Korpskveld",
+      "description": "Korpskveld?: Korpskveld",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
     },
     {

@@ -2,6 +2,78 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ea755526394661d62398a4c8",
+      "observedAt": "2026-12-15T22:06:16+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "61553fac0a8056ab",
+        "dateIso": "2026-11-10",
+        "dateLabel": "2026-11-10",
+        "time": "17:00",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte 9:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      },
+      "oldEvent": {
+        "id": "05ee2ab54d91da92",
+        "dateIso": "2026-11-10",
+        "dateLabel": "2026-11-10",
+        "time": "17:00",
+        "type": "Rådsmøte",
+        "description": "Rådsmøte 9:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
+      "changeId": "c525aa3e7ca20f01a1f44743",
+      "observedAt": "2026-12-15T22:06:16+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "51b3807bea34577c",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld?: Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      },
+      "oldEvent": {
+        "id": "df4a011b36f941d8",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
+      "changeId": "72988bff44d29ad5c2c9c4db",
+      "observedAt": "2026-12-15T22:06:16+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "2a172f9b66125bc6",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld?: Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      },
+      "oldEvent": {
+        "id": "d400e3acdb0ec802",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "29dad068942235dc370a371f",
       "observedAt": "2026-12-14T23:26:02+01:00",
       "organization": "SteinkjerRKH",
@@ -857,5 +929,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T23:26:02+01:00"
+  "updatedAt": "2026-12-15T22:06:16+01:00"
 }
