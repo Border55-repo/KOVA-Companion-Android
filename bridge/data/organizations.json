@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-14T08:05:42+01:00",
-  "count": 38,
-  "helpCorpsCount": 34,
+  "updatedAt": "2026-12-15T01:00:43+01:00",
+  "count": 37,
+  "helpCorpsCount": 33,
   "organizations": [
     {
       "name": "Arna og Åsane Røde Kors Hjelpekorps",
@@ -88,11 +88,6 @@
     {
       "name": "Mysen og Omegn Røde Kors Hjelpekorps",
       "code": "MORKH",
-      "category": "hjelpekorps"
-    },
-    {
-      "name": "Nes Røde Kors Hjelpekorps",
-      "code": "NesRKH",
       "category": "hjelpekorps"
     },
     {
