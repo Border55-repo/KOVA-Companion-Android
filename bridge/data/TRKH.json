@@ -2,30 +2,21 @@
   "schemaVersion": 3,
   "apiVersion": "2.0",
   "organization": {
-    "name": "Tromsø Røde Kors Hjelpekorps",
+    "name": "Tysnes Røde Kors Hjelpekorps",
     "code": "TRKH",
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-14T00:15:42+01:00",
-  "checkedAt": "2026-12-15T23:46:17+01:00",
+  "updatedAt": "2026-12-16T00:06:27+01:00",
+  "checkedAt": "2026-12-16T00:06:27+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH",
-  "eventCount": 38,
+  "eventCount": 37,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4a5cceb9229b942f",
-      "dateIso": "2026-09-17",
-      "dateLabel": "2026-09-17",
-      "time": "18:00",
-      "type": "Interne kurs",
-      "description": "Grunnkursrekken 2026: Kvalifisert samband (KSAM) - torsdag",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
-    },
     {
       "id": "0effbd82789e9ed7",
       "dateIso": "2026-09-18",
