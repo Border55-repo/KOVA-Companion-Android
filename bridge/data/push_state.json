@@ -1,7 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T10:41:23+01:00",
+  "updatedAt": "2026-12-15T11:01:35+01:00",
   "sent": {
+    "4fd84f781bcdf0ba1544824f": "2026-12-15T11:01:35+01:00",
+    "238e67f00445a2b40cef956c": "2026-12-15T11:01:35+01:00",
+    "45e88498ec14ddfc34b50723": "2026-12-15T11:01:35+01:00",
+    "42f31faaadc53b9868b70527": "2026-12-15T11:01:35+01:00",
+    "f5e765e4d7a940348f52ee5c": "2026-12-15T11:01:35+01:00",
     "10490c92e5c91fa7371a742a": "2026-12-15T10:41:23+01:00",
     "4a2001f1d16d5297ef113a56": "2026-12-15T10:41:23+01:00",
     "155726e86aa6f11ba7306fb3": "2026-12-15T10:41:23+01:00",
@@ -1996,88 +2001,7 @@
     "51aa7f43af069f273317135a": "2026-10-14T00:01:26+02:00",
     "c51a82179c9608edeca3e8de": "2026-10-14T00:01:24+02:00",
     "0403fd1ea251c36eb2f460ed": "2026-10-13T23:51:25+02:00",
-    "f2bceeef357108448363a9bc": "2026-10-13T22:26:18+02:00",
-    "132f0c3aa843b896ae8324b9": "2026-10-13T22:26:18+02:00",
-    "c3afeece04c711332bcea2d1": "2026-10-13T22:26:18+02:00",
-    "e2af3d81892c323a21bf7c9e": "2026-10-13T22:21:28+02:00",
-    "eaa27d624666286e16a6aad7": "2026-10-13T22:21:28+02:00",
-    "fa8957e6798ac9320bf6d71c": "2026-10-13T22:01:45+02:00"
+    "f2bceeef357108448363a9bc": "2026-10-13T22:26:18+02:00"
   },
-  "pending": {
-    "4fd84f781bcdf0ba1544824f": {
-      "changeId": "4fd84f781bcdf0ba1544824f",
-      "observedAt": "2026-12-15T10:21:12+01:00",
-      "organization": "StvRKO",
-      "kind": "added",
-      "event": {
-        "id": "5de36473188f99b2",
-        "dateIso": "2027-06-01",
-        "dateLabel": "2027-06-01",
-        "time": "17:00",
-        "type": "Aktivitet",
-        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
-      }
-    },
-    "238e67f00445a2b40cef956c": {
-      "changeId": "238e67f00445a2b40cef956c",
-      "observedAt": "2026-12-15T10:21:12+01:00",
-      "organization": "StvRKO",
-      "kind": "added",
-      "event": {
-        "id": "cc8b0bb69da54e0d",
-        "dateIso": "2027-06-08",
-        "dateLabel": "2027-06-08",
-        "time": "17:00",
-        "type": "Aktivitet",
-        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
-      }
-    },
-    "45e88498ec14ddfc34b50723": {
-      "changeId": "45e88498ec14ddfc34b50723",
-      "observedAt": "2026-12-15T10:21:12+01:00",
-      "organization": "StvRKO",
-      "kind": "added",
-      "event": {
-        "id": "b3cc1600c47e15e1",
-        "dateIso": "2027-06-15",
-        "dateLabel": "2027-06-15",
-        "time": "17:00",
-        "type": "Aktivitet",
-        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
-      }
-    },
-    "42f31faaadc53b9868b70527": {
-      "changeId": "42f31faaadc53b9868b70527",
-      "observedAt": "2026-12-15T10:21:12+01:00",
-      "organization": "StvRKO",
-      "kind": "added",
-      "event": {
-        "id": "513e966fb8253b6f",
-        "dateIso": "2027-06-22",
-        "dateLabel": "2027-06-22",
-        "time": "17:00",
-        "type": "Aktivitet",
-        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
-      }
-    },
-    "f5e765e4d7a940348f52ee5c": {
-      "changeId": "f5e765e4d7a940348f52ee5c",
-      "observedAt": "2026-12-15T10:21:12+01:00",
-      "organization": "StvRKO",
-      "kind": "added",
-      "event": {
-        "id": "1ec4e466baa14003",
-        "dateIso": "2027-06-29",
-        "dateLabel": "2027-06-29",
-        "time": "17:00",
-        "type": "Aktivitet",
-        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
-      }
-    }
-  }
+  "pending": {}
 }
