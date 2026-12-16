@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6778d07c84e059d4ad27e557",
+      "observedAt": "2026-12-16T13:30:48+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "3f481bfcf83a73ec",
+        "dateIso": "2027-02-07",
+        "dateLabel": "2027-02-07",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Hele Hadeland Aker :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "95c5622fe688b59159db1eec",
       "observedAt": "2026-12-14T22:50:57+01:00",
       "organization": "BrandbuRKH",
@@ -419,5 +434,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T22:50:57+01:00"
+  "updatedAt": "2026-12-16T13:30:48+01:00"
 }
