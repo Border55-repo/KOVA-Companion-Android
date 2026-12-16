@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c3208f561c690e1964150b7e",
+      "observedAt": "2026-12-16T16:40:48+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "343f07e31cbb1b1e",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "11:00",
+        "type": "Aktivitet",
+        "description": "Vintersamling/fest for alle Hjelpekorps i Østfold: På Rudskogen - mer info er delt i Teams. Vi kjører fra huset kl.11.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "122b4a1652d3be4ae9b67c1f",
+      "observedAt": "2026-12-16T16:40:48+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a58de71be979b4ca",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "Vintersamling/fest for alle Hjelpekorps i Østfold: På Rudskogen - nærmere informasjon kommer.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "60e284a3ce397c87e600d25d",
       "observedAt": "2026-12-16T00:01:31+01:00",
       "organization": "HaldenRKH",
@@ -3212,5 +3242,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:01:31+01:00"
+  "updatedAt": "2026-12-16T16:40:48+01:00"
 }
