@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "25e5a7317c5aedbac6d150b6",
+      "observedAt": "2026-12-17T00:05:47+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9536aa23155cdc51",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "00:00",
+        "type": "Eksterne kurs",
+        "description": "Avansert førstehjelp (AFØR) Vestfold: Helg 2/4",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "ee102d72db5381b19ba15a36",
       "observedAt": "2026-12-15T20:56:14+01:00",
       "organization": "MossRKH",
@@ -1355,5 +1370,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T20:56:14+01:00"
+  "updatedAt": "2026-12-17T00:05:47+01:00"
 }

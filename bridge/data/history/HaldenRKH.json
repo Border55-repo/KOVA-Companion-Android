@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7988b91a29c9c7c5f26f30e9",
+      "observedAt": "2026-12-17T00:05:53+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6551770c686e704f",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "17:00",
+        "type": "Eksterne kurs",
+        "description": "AFØR kurs:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "c3208f561c690e1964150b7e",
       "observedAt": "2026-12-16T16:40:48+01:00",
       "organization": "HaldenRKH",
@@ -3242,5 +3257,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T16:40:48+01:00"
+  "updatedAt": "2026-12-17T00:05:53+01:00"
 }

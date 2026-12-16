@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cc662f572b920e10da244241",
+      "observedAt": "2026-12-17T00:05:44+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "87cd053c5490c279",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "00:00",
+        "type": "Eksterne kurs",
+        "description": "KFØR: AVLYST!!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "e60abea96dd04b354993a205",
+      "observedAt": "2026-12-17T00:05:44+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "a3557ce6d1c845ee",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Mikki og 385 til Sarpsborg: Mikki og 385 til Sarp 08",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "2bebb5cae873f3e31d71698b",
       "observedAt": "2026-12-16T00:16:16+01:00",
       "organization": "MORKH",
@@ -3125,5 +3155,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:16:16+01:00"
+  "updatedAt": "2026-12-17T00:05:44+01:00"
 }

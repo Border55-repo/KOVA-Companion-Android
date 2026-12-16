@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "73a5937f9287138f5faa9a86",
+      "observedAt": "2026-12-17T00:05:51+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "37acfb71287a8877",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "13:30",
+        "type": "Sanitetsvakt",
+        "description": "Stoltzen opp, PWC: Stoltzen opp, bedriftsarrangement PWC",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "5c1dc7d365ba0aa46600a5b4",
       "observedAt": "2026-12-16T19:25:57+01:00",
       "organization": "Bergen RKH",
@@ -2756,5 +2771,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T19:25:57+01:00"
+  "updatedAt": "2026-12-17T00:05:51+01:00"
 }
