@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "33ac783494da1f23a6f56a59",
+      "observedAt": "2026-12-17T00:10:45+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "17a70dffb1539215",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK 2026 (august/september): AMK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "78327ff57c7bb73318a38caf",
       "observedAt": "2026-12-16T00:01:22+01:00",
       "organization": "RKAB",
@@ -3278,5 +3293,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:01:22+01:00"
+  "updatedAt": "2026-12-17T00:10:45+01:00"
 }

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f33906a9fc94133d4f52b180",
+      "observedAt": "2026-12-17T00:10:46+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "8f32a264ba0cd1a2",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "00:00",
+        "type": "Interne kurs",
+        "description": "AVLYST: Kvalifisert førstehjelp (KFØR) Fredrikstad: Påmeldingsfrist 01.09.26 for deltakere",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "dfe42322e7758765b6d24361",
+      "observedAt": "2026-12-17T00:10:46+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "df8ee93961ccb1b3",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "00:00",
+        "type": "Sanitetsvakt",
+        "description": "S08-vakt: KFUM: Kampstart kl. 19:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "7f3c7baa7311fce732a4a7b1",
       "observedAt": "2026-12-16T00:01:24+01:00",
       "organization": "RKSarpsborg",
@@ -1469,5 +1499,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:01:24+01:00"
+  "updatedAt": "2026-12-17T00:10:46+01:00"
 }
