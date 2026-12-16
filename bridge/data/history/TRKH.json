@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "449ff3cbde73f080330af39b",
+      "observedAt": "2026-12-17T00:15:50+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0effbd82789e9ed7",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "11:00",
+        "type": "Interne kurs",
+        "description": "AFØR H2026: AFØR - stab helg 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "8ce7e03475efef7b5441211c",
       "observedAt": "2026-12-16T00:06:27+01:00",
       "organization": "TRKH",
@@ -704,5 +719,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:06:27+01:00"
+  "updatedAt": "2026-12-17T00:15:50+01:00"
 }
