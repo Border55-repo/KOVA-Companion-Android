@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "725e8612b370791596337742",
+      "observedAt": "2026-12-16T21:20:43+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "d47dacd357621d00",
+        "dateIso": "2027-01-29",
+        "dateLabel": "2027-01-29",
+        "time": "17:00",
+        "type": "Interne kurs",
+        "description": "KFØR DELTAGERE: KFØR Deltagere",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "e635a04c31c0c95c3ef8d114",
+      "observedAt": "2026-12-16T21:20:43+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "ce259f0d77cebdd5",
+        "dateIso": "2027-01-29",
+        "dateLabel": "2027-01-29",
+        "time": "17:00",
+        "type": "Interne kurs",
+        "description": "KFØR HELG 1 STAB: KFØR STABSPÅMELDING",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "747559fdc0a62f7f696fc5be",
+      "observedAt": "2026-12-16T21:20:43+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "added",
+      "event": {
+        "id": "9511cd25214a94e4",
+        "dateIso": "2027-02-05",
+        "dateLabel": "2027-02-05",
+        "time": "17:00",
+        "type": "Interne kurs",
+        "description": "KFØR HELG 2 STAB: KFØR HELG 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "cfee159dfab65cfc9529292d",
       "observedAt": "2026-12-16T00:11:28+01:00",
       "organization": "LaksevaagRKH",
@@ -1790,5 +1835,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:11:28+01:00"
+  "updatedAt": "2026-12-16T21:20:43+01:00"
 }
