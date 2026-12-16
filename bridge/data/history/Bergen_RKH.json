@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "423a6835c883feaf5d0fc2d9",
+      "observedAt": "2026-12-16T19:10:58+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f2db944eea3f009f",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "16:30",
+        "type": "Interne møter",
+        "description": "Oppstartsmøte vinter: Møte for vaktledere og scootersjåfører",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "cbb6c95b2bdd204f2b542a68",
+      "observedAt": "2026-12-16T19:10:58+01:00",
+      "organization": "Bergen RKH",
+      "kind": "changed",
+      "event": {
+        "id": "8c8dcbc1dee05c0d",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld vinter: Korpskveld med middag - Åpen for alle!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      },
+      "oldEvent": {
+        "id": "d8cf8e14a16148f3",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld vinter: Korpskveld Vinter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "efe923e8003adc5280fc5102",
       "observedAt": "2026-12-16T18:40:44+01:00",
       "organization": "Bergen RKH",
@@ -2702,5 +2741,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T18:40:44+01:00"
+  "updatedAt": "2026-12-16T19:10:58+01:00"
 }

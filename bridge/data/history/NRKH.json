@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7420ff367f3873f3e3de4c9b",
+      "observedAt": "2026-12-16T19:10:54+01:00",
+      "organization": "NRKH",
+      "kind": "added",
+      "event": {
+        "id": "b50295f2faca0f37",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "09:00",
+        "type": "Aktivitet",
+        "description": "Skred og vinterkurs 2027: Skredkurs i Stordalen for Masfjorden og Gulen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "c33eab26a62df974093a0eba",
       "observedAt": "2026-12-16T00:16:21+01:00",
       "organization": "NRKH",
@@ -1625,5 +1640,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:16:21+01:00"
+  "updatedAt": "2026-12-16T19:10:54+01:00"
 }

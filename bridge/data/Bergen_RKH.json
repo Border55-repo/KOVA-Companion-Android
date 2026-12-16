@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T18:40:44+01:00",
-  "checkedAt": "2026-12-16T18:55:47+01:00",
+  "updatedAt": "2026-12-16T19:10:58+01:00",
+  "checkedAt": "2026-12-16T19:10:58+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 79,
+  "eventCount": 80,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "changed": 18
+    "changed": 1
   },
   "events": [
     {
@@ -558,12 +558,21 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {
-      "id": "d8cf8e14a16148f3",
+      "id": "f2db944eea3f009f",
+      "dateIso": "2027-01-13",
+      "dateLabel": "2027-01-13",
+      "time": "16:30",
+      "type": "Interne møter",
+      "description": "Oppstartsmøte vinter: Møte for vaktledere og scootersjåfører",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+    },
+    {
+      "id": "8c8dcbc1dee05c0d",
       "dateIso": "2027-01-13",
       "dateLabel": "2027-01-13",
       "time": "18:00",
       "type": "Korpskveld",
-      "description": "Korpskveld vinter: Korpskveld Vinter",
+      "description": "Korpskveld vinter: Korpskveld med middag - Åpen for alle!",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {
