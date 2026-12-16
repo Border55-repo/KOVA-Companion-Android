@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "428d42e695009b5d20e2447b",
+      "observedAt": "2026-12-17T00:00:48+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4723f50868eed98e",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt OUS - turnus:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "db2478561e1bf20aa73ff325",
       "observedAt": "2026-12-14T00:00:48+01:00",
       "organization": "UllensakerRKH",
@@ -2855,5 +2870,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:00:48+01:00"
+  "updatedAt": "2026-12-17T00:00:48+01:00"
 }

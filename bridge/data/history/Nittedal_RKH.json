@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "54d4fd68cb6e226459a81ac9",
+      "observedAt": "2026-12-17T00:00:46+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "28eb6472727b77ca",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "Kurs: AFØR - Avansert Førstehjelp: RK32 er opptatt hele helgen ifbm kurs",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "2352f808899411eb5f848d36",
       "observedAt": "2026-12-15T00:00:40+01:00",
       "organization": "Nittedal RKH",
@@ -1976,5 +1991,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:00:40+01:00"
+  "updatedAt": "2026-12-17T00:00:46+01:00"
 }

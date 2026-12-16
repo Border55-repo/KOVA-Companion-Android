@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "08a45c03c3879203c8db5b06",
+      "observedAt": "2026-12-17T00:00:41+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "107da46fbf97014c",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "Førstehjelpskurs: Førstehjelpsdag Eidsvoll VGS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
+      "changeId": "92c060dc5556881ceba1d673",
+      "observedAt": "2026-12-17T00:00:41+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c6f685285fb7b79f",
+        "dateIso": "2026-09-18",
+        "dateLabel": "2026-09-18",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Kickoff: Åpent hus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "7ccd9729409877ed294d8b14",
       "observedAt": "2026-12-14T00:00:43+01:00",
       "organization": "EHRKH",
@@ -1235,5 +1265,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:00:43+01:00"
+  "updatedAt": "2026-12-17T00:00:41+01:00"
 }
