@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5c1dc7d365ba0aa46600a5b4",
+      "observedAt": "2026-12-16T19:25:57+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f4c7d12764d9378a",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "10:00",
+        "type": "Aktivitet",
+        "description": "Dagstur til Føykely: Opplev litt av vintertjenesten - uten overnatting",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "423a6835c883feaf5d0fc2d9",
       "observedAt": "2026-12-16T19:10:58+01:00",
       "organization": "Bergen RKH",
@@ -2741,5 +2756,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T19:10:58+01:00"
+  "updatedAt": "2026-12-16T19:25:57+01:00"
 }

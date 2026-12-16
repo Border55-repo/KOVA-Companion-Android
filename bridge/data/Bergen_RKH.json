@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T19:10:58+01:00",
-  "checkedAt": "2026-12-16T19:10:58+01:00",
+  "updatedAt": "2026-12-16T19:25:57+01:00",
+  "checkedAt": "2026-12-16T19:25:57+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 80,
+  "eventCount": 81,
   "changes": {
     "added": 1,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -582,6 +582,15 @@
       "time": "18:00",
       "type": "Vintervakt",
       "description": "Vintervakt Kvamskogen: Vintervakt Føykely 2",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+    },
+    {
+      "id": "f4c7d12764d9378a",
+      "dateIso": "2027-01-16",
+      "dateLabel": "2027-01-16",
+      "time": "10:00",
+      "type": "Aktivitet",
+      "description": "Dagstur til Føykely: Opplev litt av vintertjenesten - uten overnatting",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {
