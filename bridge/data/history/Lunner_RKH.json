@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4d8863635ed517cc3687d0ec",
+      "observedAt": "2026-12-16T19:06:00+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c351227e947cb701",
+        "dateIso": "2026-12-17",
+        "dateLabel": "2026-12-17",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Medlemsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "661525c794681ce357736b8c",
       "observedAt": "2026-12-15T00:15:49+01:00",
       "organization": "Lunner RKH",
@@ -1286,5 +1301,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:15:49+01:00"
+  "updatedAt": "2026-12-16T19:06:00+01:00"
 }

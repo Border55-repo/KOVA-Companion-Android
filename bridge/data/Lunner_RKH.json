@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-15T00:15:49+01:00",
-  "checkedAt": "2026-12-16T18:45:49+01:00",
+  "updatedAt": "2026-12-16T19:06:00+01:00",
+  "checkedAt": "2026-12-16T19:06:00+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 55,
+  "eventCount": 54,
   "changes": {
     "added": 0,
     "removed": 1,
@@ -330,15 +330,6 @@
       "time": "17:00",
       "type": "Eksterne møter",
       "description": "Møte NM: Gjøvik",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
-    {
-      "id": "c351227e947cb701",
-      "dateIso": "2026-12-17",
-      "dateLabel": "2026-12-17",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Medlemsmøte:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
     },
     {
