@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2edd85bc8061c13dd5b3276d",
+      "observedAt": "2026-12-18T00:10:45+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "96c4aeec15e7ac85",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "14:45",
+        "type": "Sanitetsvakt",
+        "description": "Vindbjart - Mandalskameratene: Kamp 15.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "064bbb23d3257fc86b33530d",
       "observedAt": "2026-12-15T00:05:42+01:00",
       "organization": "VenneslaRKH",
@@ -878,5 +893,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:05:42+01:00"
+  "updatedAt": "2026-12-18T00:10:45+01:00"
 }

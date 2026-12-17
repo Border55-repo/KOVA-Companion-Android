@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5bc6b239665481747cad88a2",
+      "observedAt": "2026-12-18T00:10:49+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "4081b7f5d1da4602",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - NHH - BANKETT+SOSIALT - LØRDAG 19. SEPTEMBER.: SANITETSVAKT - NHH - BANKETT+SOSIALT - LØRDAG 19. SEPTEMBER.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "cd71f94d929741f522ec9025",
       "observedAt": "2026-12-15T00:10:39+01:00",
       "organization": "Fana RKH",
@@ -1520,5 +1535,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:10:39+01:00"
+  "updatedAt": "2026-12-18T00:10:49+01:00"
 }
