@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "06345ed5fa3b034119417bcb",
+      "observedAt": "2026-12-17T13:40:46+01:00",
+      "organization": "AskerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "02f49f836a3ff6ac",
+        "dateIso": "2027-01-21",
+        "dateLabel": "2027-01-21",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 1: Søksøvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      },
+      "oldEvent": {
+        "id": "c8f87c47b996f615",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 1: Søksøvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "9b2ad8a49e90b4aa472067e2",
       "observedAt": "2026-12-09T00:06:14+01:00",
       "organization": "AskerRKH",
@@ -605,5 +629,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T00:06:14+01:00"
+  "updatedAt": "2026-12-17T13:40:46+01:00"
 }
