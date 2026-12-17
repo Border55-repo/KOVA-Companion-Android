@@ -7,52 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T00:01:17+01:00",
-  "checkedAt": "2026-12-17T23:55:44+01:00",
+  "updatedAt": "2026-12-18T00:00:55+01:00",
+  "checkedAt": "2026-12-18T00:00:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 80,
+  "eventCount": 76,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "c43d06eda7657c50",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "08:00",
-      "type": "Aktivitet",
-      "description": "Norges RK Ressursgruppe vann låner 51:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
-    {
-      "id": "10043cee959db80d",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "KFØR Ullensaker: KFØR - Ullensaker",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
-    {
-      "id": "a8bba95c15c55f8d",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "10:00",
-      "type": "Ambulansevakt",
-      "description": "Ambulansevakter: Ambulansevakt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
-    {
-      "id": "1e3b805fb2b73160",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "10:00",
-      "type": "Profilering",
-      "description": "Stand åpen brannstasjon:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
     {
       "id": "b422fe872bedb945",
       "dateIso": "2026-09-20",

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f1d5e611083992cc3e408265",
+      "observedAt": "2026-12-18T00:01:11+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2d905b6101a98223",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Åsane Fotball: Åsane - Bryne",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "01c5e20cc0e54bb48391592b",
+      "observedAt": "2026-12-18T00:01:11+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8f0353f762f5ed5c",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "AVLYST - NHH AID: NHH AID",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "ddffdd7c83fae8feb38e215f",
       "observedAt": "2026-12-04T00:01:28+01:00",
       "organization": "AÅRKH",
@@ -242,5 +272,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T00:01:28+01:00"
+  "updatedAt": "2026-12-18T00:01:11+01:00"
 }

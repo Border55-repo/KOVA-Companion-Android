@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6e2dad3fbaf40857228fa99e",
+      "observedAt": "2026-12-18T00:01:04+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "6dd021e73c639ff9",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Trøgstad Trial: Oppmøte på stedet 09: Bruk 5.2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "459e8ad437f8fee644ea4dbe",
+      "observedAt": "2026-12-18T00:01:04+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "9b03d25a1b1033d6",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "10:00",
+        "type": "Profilering",
+        "description": "Sikkerhetsfestival Askim: Profilering - Ta med utstyr Bruk 5.6",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "cc662f572b920e10da244241",
       "observedAt": "2026-12-17T00:05:44+01:00",
       "organization": "MORKH",
@@ -3155,5 +3185,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:05:44+01:00"
+  "updatedAt": "2026-12-18T00:01:04+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "394bbd2b610d3dc1ad0dc55a",
+      "observedAt": "2026-12-18T00:00:50+01:00",
+      "organization": "EHRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1a41b88ebcbd0c28",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt: Åpen brannstasjon",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "08a45c03c3879203c8db5b06",
       "observedAt": "2026-12-17T00:00:41+01:00",
       "organization": "EHRKH",
@@ -1265,5 +1280,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:00:41+01:00"
+  "updatedAt": "2026-12-18T00:00:50+01:00"
 }

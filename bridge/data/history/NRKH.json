@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9c3e499b0d36786195aabbbc",
+      "observedAt": "2026-12-18T00:01:08+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1d413d5ddf0297d6",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "10:00",
+        "type": "Profilering",
+        "description": "Profilering 2026: Åpen brannstasjon!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "7420ff367f3873f3e3de4c9b",
       "observedAt": "2026-12-16T19:10:54+01:00",
       "organization": "NRKH",
@@ -1640,5 +1655,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T19:10:54+01:00"
+  "updatedAt": "2026-12-18T00:01:08+01:00"
 }

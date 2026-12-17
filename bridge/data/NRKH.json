@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T19:10:54+01:00",
-  "checkedAt": "2026-12-17T23:40:55+01:00",
+  "updatedAt": "2026-12-18T00:01:08+01:00",
+  "checkedAt": "2026-12-18T00:01:08+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 125,
+  "eventCount": 124,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1d413d5ddf0297d6",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "10:00",
-      "type": "Profilering",
-      "description": "Profilering 2026: Åpen brannstasjon!",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "9ed1c36188af9db0",
       "dateIso": "2026-09-20",

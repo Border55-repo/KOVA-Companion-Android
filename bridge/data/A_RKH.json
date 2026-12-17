@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-04T00:01:28+01:00",
-  "checkedAt": "2026-12-17T23:44:39+01:00",
+  "updatedAt": "2026-12-18T00:01:11+01:00",
+  "checkedAt": "2026-12-18T00:01:11+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH",
-  "eventCount": 12,
+  "eventCount": 10,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2d905b6101a98223",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "15:00",
-      "type": "Sanitetsvakt",
-      "description": "Åsane Fotball: Åsane - Bryne",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
-    {
-      "id": "8f0353f762f5ed5c",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "AVLYST - NHH AID: NHH AID",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
     {
       "id": "be756802cf402692",
       "dateIso": "2026-09-26",

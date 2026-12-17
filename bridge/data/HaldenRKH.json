@@ -7,52 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:05:53+01:00",
-  "checkedAt": "2026-12-17T23:44:40+01:00",
+  "updatedAt": "2026-12-18T00:01:15+01:00",
+  "checkedAt": "2026-12-18T00:01:15+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 125,
+  "eventCount": 121,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "363b28adb433b0f1",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "07:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Lørdag første vakt (tilstede Halden Arena 08-12)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "9884449ed3f446b1",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:45",
-      "type": "Aktivitet",
-      "description": "Åpen dag på brannstasjonen: Vise frem ambulansen til barnefamilier, tilstede på brannstasjonen kl.10-14",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "42f606f525cf119b",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "12:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Lørdag andre vakt (tilstede Halden Arena 12-17)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "c7fcf4e151f19764",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Lørdag tredje vakt (tilstede Halden Arena 17-21)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
     {
       "id": "2b20b713f2276a6d",
       "dateIso": "2026-09-20",

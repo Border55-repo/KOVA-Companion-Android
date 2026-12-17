@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:00:46+01:00",
-  "checkedAt": "2026-12-17T23:55:43+01:00",
+  "updatedAt": "2026-12-18T00:00:52+01:00",
+  "checkedAt": "2026-12-18T00:00:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 85,
+  "eventCount": 83,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "b5d367055f9f3ba6",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "Kurs: Kvalifisert Førstehjelp: Solvang/Ullensaker, ny modell med e-læring",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "04c6d6d5a9c276a7",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "11:00",
-      "type": "Profilering",
-      "description": "Sanitet: Nittedalsdagene / Matfestivalen: Stand med sanitet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "7dc0dff259a6a5a2",
       "dateIso": "2026-09-20",

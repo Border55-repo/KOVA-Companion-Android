@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-15T00:00:49+01:00",
-  "checkedAt": "2026-12-17T23:40:56+01:00",
+  "updatedAt": "2026-12-18T00:01:10+01:00",
+  "checkedAt": "2026-12-18T00:01:10+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH",
-  "eventCount": 34,
+  "eventCount": 33,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "9f6d6059c099133c",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "15:00",
-      "type": "Sanitetsvakt",
-      "description": "Pors - vakt: Pors kamp, Tid er oppmøte huset",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
-    },
     {
       "id": "53e0a4b9672b44fd",
       "dateIso": "2026-09-20",

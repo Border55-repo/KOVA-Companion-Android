@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:00:48+01:00",
-  "checkedAt": "2026-12-17T23:55:44+01:00",
+  "updatedAt": "2026-12-18T00:01:00+01:00",
+  "checkedAt": "2026-12-18T00:01:00+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 125,
+  "eventCount": 123,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "46d541057a43cb0d",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:00",
-      "type": "Interne kurs",
-      "description": "KFØR:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "eb0caf88252e4672",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:00",
-      "type": "Profilering",
-      "description": "Åpen brannstasjon: Arrangementet er fra 10:00 til 14:00. Oppmøte på huset kl 09:00 for pakking.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "b8698896ceac8228",
       "dateIso": "2026-09-20",

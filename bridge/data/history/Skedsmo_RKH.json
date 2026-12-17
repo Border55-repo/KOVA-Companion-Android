@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "74a5701d699abd9209316953",
+      "observedAt": "2026-12-18T00:00:55+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "c43d06eda7657c50",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "08:00",
+        "type": "Aktivitet",
+        "description": "Norges RK Ressursgruppe vann låner 51:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "b643d8253e9b762dc02f22c5",
+      "observedAt": "2026-12-18T00:00:55+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "10043cee959db80d",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:00",
+        "type": "Eksterne kurs",
+        "description": "KFØR Ullensaker: KFØR - Ullensaker",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "6fc112d1f1c8fda46b30052f",
+      "observedAt": "2026-12-18T00:00:55+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "a8bba95c15c55f8d",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakter: Ambulansevakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "c56756390f2f4254b139e085",
+      "observedAt": "2026-12-18T00:00:55+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1e3b805fb2b73160",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "10:00",
+        "type": "Profilering",
+        "description": "Stand åpen brannstasjon:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "ee79e6cec1657b44fd554915",
       "observedAt": "2026-12-16T00:01:17+01:00",
       "organization": "Skedsmo RKH",
@@ -1700,5 +1760,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:01:17+01:00"
+  "updatedAt": "2026-12-18T00:00:55+01:00"
 }

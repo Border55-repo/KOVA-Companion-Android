@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2df5667a77141f5346831a2a",
+      "observedAt": "2026-12-18T00:00:51+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "b5d367055f9f3ba6",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:00",
+        "type": "Eksterne kurs",
+        "description": "Kurs: Kvalifisert Førstehjelp: Solvang/Ullensaker, ny modell med e-læring",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "d7fe4602b6880fbd7d59323f",
+      "observedAt": "2026-12-18T00:00:51+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "04c6d6d5a9c276a7",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "11:00",
+        "type": "Profilering",
+        "description": "Sanitet: Nittedalsdagene / Matfestivalen: Stand med sanitet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "54d4fd68cb6e226459a81ac9",
       "observedAt": "2026-12-17T00:00:46+01:00",
       "organization": "Nittedal RKH",
@@ -1991,5 +2021,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:00:46+01:00"
+  "updatedAt": "2026-12-18T00:00:51+01:00"
 }
