@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7da73400bcb4d38aff70062c",
+      "observedAt": "2026-12-18T00:16:02+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6b0d5e43dcbf132e",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "08:30",
+        "type": "Sanitetsvakt",
+        "description": "Lillehammer rulleskirenn: Lillehammer rulleskirenn/ Rekrutteringsdag skikrets",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "6543977f69b4396dbb6ea7fb",
       "observedAt": "2026-12-16T00:11:31+01:00",
       "organization": "LillehammerRKH",
@@ -836,5 +851,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:11:31+01:00"
+  "updatedAt": "2026-12-18T00:16:02+01:00"
 }

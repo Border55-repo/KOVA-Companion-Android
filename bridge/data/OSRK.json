@@ -7,52 +7,16 @@
     "category": "annet"
   },
   "status": "ok",
-  "updatedAt": "2026-12-13T00:05:53+01:00",
-  "checkedAt": "2026-12-17T23:55:46+01:00",
+  "updatedAt": "2026-12-18T00:16:05+01:00",
+  "checkedAt": "2026-12-18T00:16:05+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK",
-  "eventCount": 24,
+  "eventCount": 20,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4a6d57ddac4cd000",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "12:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "abdd5a9cf72a95c7",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "15:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "25ac9cae54639348",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "d96d0531be64b688",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "21:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
     {
       "id": "c67477b0ce461a10",
       "dateIso": "2026-09-20",

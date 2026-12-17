@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a4d0667e13f3c904f016d56c",
+      "observedAt": "2026-12-18T00:16:05+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "4a6d57ddac4cd000",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "ea5a8d500ee9d2fe1de0f40a",
+      "observedAt": "2026-12-18T00:16:05+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "abdd5a9cf72a95c7",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "8e8889a7bbbc31b331482daf",
+      "observedAt": "2026-12-18T00:16:05+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "25ac9cae54639348",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "a535c108ace8d374af8b036f",
+      "observedAt": "2026-12-18T00:16:05+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "d96d0531be64b688",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "21:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "d9a1fc9764983126386325aa",
       "observedAt": "2026-12-13T00:05:53+01:00",
       "organization": "OSRK",
@@ -371,5 +431,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:05:53+01:00"
+  "updatedAt": "2026-12-18T00:16:05+01:00"
 }
