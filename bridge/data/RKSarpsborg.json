@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:10:46+01:00",
-  "checkedAt": "2026-12-17T23:44:36+01:00",
+  "updatedAt": "2026-12-18T00:05:51+01:00",
+  "checkedAt": "2026-12-18T00:05:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 56,
+  "eventCount": 53,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "5b5126dfe3546f90",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "08:00",
-      "type": "Sanitetsvakt",
-      "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
-    {
-      "id": "cca8f684eb89935a",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "12:00",
-      "type": "Sanitetsvakt",
-      "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
-    {
-      "id": "3ea41c0f2b9eedcc",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "d7fef0cf66908fc3",
       "dateIso": "2026-09-20",

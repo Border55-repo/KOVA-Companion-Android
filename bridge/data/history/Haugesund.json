@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c8fe4ab7242b6bdd1f4702e4",
+      "observedAt": "2026-12-18T00:05:59+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "eac78d12259eef26",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "08:00",
+        "type": "Øvelse",
+        "description": "Øvelse NRH m/båt: Øvelse NRH m/Båt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
+      "changeId": "d6089699bf27dd10eaaddff7",
+      "observedAt": "2026-12-18T00:05:59+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "aa89b1f6eee5a37f",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:45",
+        "type": "Forebygging",
+        "description": "Åpen dag brannstasjonen : Oppmøte på huset kl.09:45. Ferdig rigget på brannstasjonen kl.10:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "62f0392ac55b15ee673c615e",
       "observedAt": "2026-12-12T00:05:53+01:00",
       "organization": "Haugesund",
@@ -425,5 +455,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T00:05:53+01:00"
+  "updatedAt": "2026-12-18T00:05:59+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d9af484a0b7b2b59c63bb1c9",
+      "observedAt": "2026-12-18T00:05:57+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e208df964e6edf46",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "NM rulleskiskyting:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "6778d07c84e059d4ad27e557",
       "observedAt": "2026-12-16T13:30:48+01:00",
       "organization": "BrandbuRKH",
@@ -434,5 +449,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T13:30:48+01:00"
+  "updatedAt": "2026-12-18T00:05:57+01:00"
 }

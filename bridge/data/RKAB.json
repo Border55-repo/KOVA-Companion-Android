@@ -7,25 +7,16 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:10:45+01:00",
-  "checkedAt": "2026-12-17T23:44:35+01:00",
+  "updatedAt": "2026-12-18T00:05:48+01:00",
+  "checkedAt": "2026-12-18T00:05:48+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
   "eventCount": 210,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2b1e2a3f7426e7bc",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "12:00",
-      "type": "Beredskapsvakt",
-      "description": "Kombovakt sanitet og Amk: Stafett for livet Os",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
     {
       "id": "73c1835ed509c520",
       "dateIso": "2026-09-20",
@@ -1905,6 +1896,15 @@
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "Bergen Travpark 2027: V75M",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "8fbe8e29b8a7a942",
+      "dateIso": "2027-12-17",
+      "dateLabel": "2027-12-17",
+      "time": "16:00",
+      "type": "Ambulansevakt",
+      "description": "AMK Desember 2027: #fordeles senere i turnus",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     }
   ]

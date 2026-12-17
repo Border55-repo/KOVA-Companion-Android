@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a0e0ca898df417f738ba4260",
+      "observedAt": "2026-12-18T00:05:48+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "8fbe8e29b8a7a942",
+        "dateIso": "2027-12-17",
+        "dateLabel": "2027-12-17",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "12783e41f6dd78c7402056d8",
+      "observedAt": "2026-12-18T00:05:48+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "2b1e2a3f7426e7bc",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "12:00",
+        "type": "Beredskapsvakt",
+        "description": "Kombovakt sanitet og Amk: Stafett for livet Os",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "33ac783494da1f23a6f56a59",
       "observedAt": "2026-12-17T00:10:45+01:00",
       "organization": "RKAB",
@@ -3293,5 +3323,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:10:45+01:00"
+  "updatedAt": "2026-12-18T00:05:48+01:00"
 }

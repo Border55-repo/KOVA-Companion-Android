@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-12T00:05:53+01:00",
-  "checkedAt": "2026-12-17T23:50:47+01:00",
+  "updatedAt": "2026-12-18T00:05:59+01:00",
+  "checkedAt": "2026-12-18T00:05:59+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund",
-  "eventCount": 17,
+  "eventCount": 15,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "eac78d12259eef26",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "08:00",
-      "type": "Øvelse",
-      "description": "Øvelse NRH m/båt: Øvelse NRH m/Båt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
-    },
-    {
-      "id": "aa89b1f6eee5a37f",
-      "dateIso": "2026-09-19",
-      "dateLabel": "2026-09-19",
-      "time": "09:45",
-      "type": "Forebygging",
-      "description": "Åpen dag brannstasjonen : Oppmøte på huset kl.09:45. Ferdig rigget på brannstasjonen kl.10:30",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
-    },
     {
       "id": "ce98b5bd05ff4e80",
       "dateIso": "2026-09-20",

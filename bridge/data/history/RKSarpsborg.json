@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0cddbde23fa9834a57780ddb",
+      "observedAt": "2026-12-18T00:05:51+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "5b5126dfe3546f90",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "bd5f6b1727e5014cbb018727",
+      "observedAt": "2026-12-18T00:05:51+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "cca8f684eb89935a",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "05a8be33d1d30e9769d93d94",
+      "observedAt": "2026-12-18T00:05:51+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "3ea41c0f2b9eedcc",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Bistand Halden RK - Kretsmesterskap i Turn Halden: Kretsmesterskap i turn Halden Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "f33906a9fc94133d4f52b180",
       "observedAt": "2026-12-17T00:10:46+01:00",
       "organization": "RKSarpsborg",
@@ -1499,5 +1544,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:10:46+01:00"
+  "updatedAt": "2026-12-18T00:05:51+01:00"
 }
