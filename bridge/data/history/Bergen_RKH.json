@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f40e6177a6f1da23f40237ab",
+      "observedAt": "2026-12-19T00:00:54+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "9c2745dab2183760",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "17:45",
+        "type": "Sanitetsvakt",
+        "description": "Brann mot Bodø/Glimt: Brann mot Bodø/Glimt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "73a5937f9287138f5faa9a86",
       "observedAt": "2026-12-17T00:05:51+01:00",
       "organization": "Bergen RKH",
@@ -2771,5 +2786,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T00:05:51+01:00"
+  "updatedAt": "2026-12-19T00:00:54+01:00"
 }

@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-18T00:01:15+01:00",
-  "checkedAt": "2026-12-18T23:45:58+01:00",
+  "updatedAt": "2026-12-19T00:00:56+01:00",
+  "checkedAt": "2026-12-19T00:00:56+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH",
-  "eventCount": 121,
+  "eventCount": 118,
   "changes": {
     "added": 0,
-    "removed": 4,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2b20b713f2276a6d",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "07:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Søndag første vakt (tilstede Halden Arena 08-12)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "55da1fbf406ab038",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "12:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Søndag andre vakt (tilstede Halden Arena 12-17)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
-    {
-      "id": "99805441e180e1da",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Kretsmesterskap i turn: Søndag tredje vakt (tilstede Halden Arena 17-21) ble dimmitert tidligere",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
-    },
     {
       "id": "1c3d75610898ff57",
       "dateIso": "2026-09-22",

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7c5c11208cda2ecd81bf35d7",
+      "observedAt": "2026-12-19T00:00:45+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b8698896ceac8228",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "09:00",
+        "type": "Interne kurs",
+        "description": "KFØR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "80cb072c463c09aa35e671bc",
+      "observedAt": "2026-12-19T00:00:45+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a9ae6f71597a82a9",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt OUS - turnus:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "c90dcbb722212e1e5b90bced",
       "observedAt": "2026-12-18T15:26:02+01:00",
       "organization": "UllensakerRKH",
@@ -2915,5 +2945,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T15:26:02+01:00"
+  "updatedAt": "2026-12-19T00:00:45+01:00"
 }

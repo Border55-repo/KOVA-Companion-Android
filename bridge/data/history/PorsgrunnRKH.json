@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5e8a63d4fe16cedd034b9eda",
+      "observedAt": "2026-12-19T00:00:52+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "53e0a4b9672b44fd",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "Pors - vakt: Pors kamp, Tid er oppmøte huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "698f5da3852628b000046c41",
       "observedAt": "2026-12-18T00:01:10+01:00",
       "organization": "PorsgrunnRKH",
@@ -767,5 +782,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:10+01:00"
+  "updatedAt": "2026-12-19T00:00:52+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "730cdac9dcbd5361f38dabd8",
+      "observedAt": "2026-12-19T00:00:50+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9ed1c36188af9db0",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "NHIL: Sanitetsvakt - Eldsfjellturen (AVLYST)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "9c3e499b0d36786195aabbbc",
       "observedAt": "2026-12-18T00:01:08+01:00",
       "organization": "NRKH",
@@ -1655,5 +1670,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:08+01:00"
+  "updatedAt": "2026-12-19T00:00:50+01:00"
 }

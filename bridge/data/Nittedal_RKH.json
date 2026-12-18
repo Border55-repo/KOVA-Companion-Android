@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-18T00:00:52+01:00",
-  "checkedAt": "2026-12-18T23:55:54+01:00",
+  "updatedAt": "2026-12-19T00:00:40+01:00",
+  "checkedAt": "2026-12-19T00:00:40+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 83,
+  "eventCount": 81,
   "changes": {
     "added": 0,
     "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7dc0dff259a6a5a2",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "12:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt for NES: Fotballkamp Vålerenga",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "aa99c317c6eee981",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "17:30",
-      "type": "Sanitetsvakt",
-      "description": "Sanitestvakt for Skedsmo RKH: Sanitetsvakt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "60a27a766d979294",
       "dateIso": "2026-09-21",

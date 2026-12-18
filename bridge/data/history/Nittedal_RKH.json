@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "01b0842d89dbe70c01121430",
+      "observedAt": "2026-12-19T00:00:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "7dc0dff259a6a5a2",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "12:30",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt for NES: Fotballkamp Vålerenga",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "6b647ba3bd686cfbf8dd4e9e",
+      "observedAt": "2026-12-19T00:00:40+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "aa99c317c6eee981",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Sanitestvakt for Skedsmo RKH: Sanitetsvakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "2df5667a77141f5346831a2a",
       "observedAt": "2026-12-18T00:00:51+01:00",
       "organization": "Nittedal RKH",
@@ -2021,5 +2051,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:00:51+01:00"
+  "updatedAt": "2026-12-19T00:00:40+01:00"
 }

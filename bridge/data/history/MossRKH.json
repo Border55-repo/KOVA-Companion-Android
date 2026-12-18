@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e14535f615ab4ca570d9b076",
+      "observedAt": "2026-12-19T00:00:48+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "fc0bf76876ea35f9",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Bistand Halden: sanitetsvakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "336e90be9caf826cdf25cf9d",
       "observedAt": "2026-12-18T00:01:07+01:00",
       "organization": "MossRKH",
@@ -1385,5 +1400,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:07+01:00"
+  "updatedAt": "2026-12-19T00:00:48+01:00"
 }

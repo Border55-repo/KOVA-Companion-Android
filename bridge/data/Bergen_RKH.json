@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-17T00:05:51+01:00",
-  "checkedAt": "2026-12-18T23:45:57+01:00",
+  "updatedAt": "2026-12-19T00:00:54+01:00",
+  "checkedAt": "2026-12-19T00:00:54+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 80,
+  "eventCount": 79,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "9c2745dab2183760",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "17:45",
-      "type": "Sanitetsvakt",
-      "description": "Brann mot Bodø/Glimt: Brann mot Bodø/Glimt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "c0a4284c27e9a5a2",
       "dateIso": "2026-09-25",
