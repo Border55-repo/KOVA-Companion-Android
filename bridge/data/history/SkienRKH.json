@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "794ada504d2fe9af5ea9ff14",
+      "observedAt": "2026-12-19T00:05:51+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "77f3e230df7cc2c3",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "15:30",
+        "type": "Sanitetsvakt",
+        "description": "Skagerak arena: Odd - Egersund",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "6e605623ecc9cf4e4953dcbe",
       "observedAt": "2026-12-15T00:05:39+01:00",
       "organization": "SkienRKH",
@@ -1361,5 +1376,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T00:05:39+01:00"
+  "updatedAt": "2026-12-19T00:05:51+01:00"
 }

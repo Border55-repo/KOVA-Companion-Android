@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "182763c96f57ca7ea829d10c",
+      "observedAt": "2026-12-19T00:05:54+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "ce98b5bd05ff4e80",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "14:45",
+        "type": "Sanitetsvakt",
+        "description": "FKH Herrer - Strømmen: Oppmøte på huset 14:45, vaktstart 15:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "c8fe4ab7242b6bdd1f4702e4",
       "observedAt": "2026-12-18T00:05:59+01:00",
       "organization": "Haugesund",
@@ -455,5 +470,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:05:59+01:00"
+  "updatedAt": "2026-12-19T00:05:54+01:00"
 }

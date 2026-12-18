@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a3c14859de8b70748877f587",
+      "observedAt": "2026-12-19T00:05:44+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "73c1835ed509c520",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "00:00",
+        "type": "Beredskapsvakt",
+        "description": "Kombovakt sanitet og AMK: Stafett for livet Os / AMK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "05d487a7aba7258bc7e237ab",
+      "observedAt": "2026-12-19T00:05:44+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "d676ce2f7fad0a2b",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "17:00",
+        "type": "Ambulansevakt",
+        "description": "SK Brann Herrer 2026: Brann - Bodø/Glimt. Tilstede stadion kl 1815",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "a0e0ca898df417f738ba4260",
       "observedAt": "2026-12-18T00:05:48+01:00",
       "organization": "RKAB",
@@ -3323,5 +3353,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:05:48+01:00"
+  "updatedAt": "2026-12-19T00:05:44+01:00"
 }
