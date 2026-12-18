@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d0f39d36cbdad25005a3466a",
+      "observedAt": "2026-12-19T00:10:58+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ebae04347d57ad0b",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "11:45",
+        "type": "Sanitetsvakt",
+        "description": "Generasjonslekene Follo Museum : Generasjonslekene (sanitetsvakt + rekruttering)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "640ccf07d3ba4cf2e6def89f",
       "observedAt": "2026-12-14T00:15:45+01:00",
       "organization": "VÅRKH",
@@ -1115,5 +1130,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:15:45+01:00"
+  "updatedAt": "2026-12-19T00:10:58+01:00"
 }
