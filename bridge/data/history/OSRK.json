@@ -2,6 +2,81 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b832f5fd4d72be744cde73fc",
+      "observedAt": "2026-12-19T00:15:55+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "c67477b0ce461a10",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "00:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "dd6292c0b6ac108c93dafb21",
+      "observedAt": "2026-12-19T00:15:55+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "d747ee95e9e3adfe",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "03:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "c133968980ffc07b484d0a9a",
+      "observedAt": "2026-12-19T00:15:55+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "f1f62d0aee563218",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "06:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "7bbfeea2e131a4d2fdea50e0",
+      "observedAt": "2026-12-19T00:15:55+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "40730708d1cdef0b",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Stafett for livet: Stafett for livet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "9c2f87d246f20fd3936d3814",
+      "observedAt": "2026-12-19T00:15:55+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "a2432b148e81c392",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "Nore Neset karate: Nore Neset Karate",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "a4d0667e13f3c904f016d56c",
       "observedAt": "2026-12-18T00:16:05+01:00",
       "organization": "OSRK",
@@ -431,5 +506,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:16:05+01:00"
+  "updatedAt": "2026-12-19T00:15:55+01:00"
 }

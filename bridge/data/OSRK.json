@@ -7,61 +7,16 @@
     "category": "annet"
   },
   "status": "ok",
-  "updatedAt": "2026-12-18T00:16:05+01:00",
-  "checkedAt": "2026-12-18T23:55:56+01:00",
+  "updatedAt": "2026-12-19T00:15:55+01:00",
+  "checkedAt": "2026-12-19T00:15:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK",
-  "eventCount": 20,
+  "eventCount": 15,
   "changes": {
     "added": 0,
-    "removed": 4,
+    "removed": 5,
     "changed": 0
   },
   "events": [
-    {
-      "id": "c67477b0ce461a10",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "00:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "d747ee95e9e3adfe",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "03:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "f1f62d0aee563218",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "06:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "40730708d1cdef0b",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "09:00",
-      "type": "Sanitetsvakt",
-      "description": "Stafett for livet: Stafett for livet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "a2432b148e81c392",
-      "dateIso": "2026-09-20",
-      "dateLabel": "2026-09-20",
-      "time": "09:30",
-      "type": "Sanitetsvakt",
-      "description": "Nore Neset karate: Nore Neset Karate",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
     {
       "id": "ef09c96387ff5684",
       "dateIso": "2026-09-25",
