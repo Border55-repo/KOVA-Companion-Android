@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c90dcbb722212e1e5b90bced",
+      "observedAt": "2026-12-18T15:26:02+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "added",
+      "event": {
+        "id": "ce1fa3fc82a0d3a6",
+        "dateIso": "2026-12-17",
+        "dateLabel": "2026-12-17",
+        "time": "17:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt OUS - forespørsel:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "82f016c502745caf3fb3af5f",
       "observedAt": "2026-12-18T00:01:00+01:00",
       "organization": "UllensakerRKH",
@@ -2900,5 +2915,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:00+01:00"
+  "updatedAt": "2026-12-18T15:26:02+01:00"
 }
