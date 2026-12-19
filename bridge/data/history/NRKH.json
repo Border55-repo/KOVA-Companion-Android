@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "873885ba89da692c79659a9a",
+      "observedAt": "2026-12-20T00:05:55+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0234d2ec32a66abf",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "12:30",
+        "type": "Eksterne kurs",
+        "description": "Øvelse industrivern FRAMO: Øvelse for industrivern FRAMO",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "cb7f570f73c2f1b1b4934cfc",
+      "observedAt": "2026-12-20T00:05:55+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "f968633ed72cce97",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Lokalrådsmøte 2026: Lokalrådsmøte 8",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "730cdac9dcbd5361f38dabd8",
       "observedAt": "2026-12-19T00:00:50+01:00",
       "organization": "NRKH",
@@ -1670,5 +1700,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:50+01:00"
+  "updatedAt": "2026-12-20T00:05:55+01:00"
 }
