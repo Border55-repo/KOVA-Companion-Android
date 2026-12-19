@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9e1c7b66f22f80bc5739b277",
+      "observedAt": "2026-12-19T09:05:57+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "c0c5a534a2127a55",
+        "dateIso": "2027-01-23",
+        "dateLabel": "2027-01-23",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Akedag for Røde Kors Ungdom: Losby",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "6a3fdefaa128442b400b655f",
       "observedAt": "2026-12-19T08:50:47+01:00",
       "organization": "Skedsmo RKH",
@@ -1820,5 +1835,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T08:50:47+01:00"
+  "updatedAt": "2026-12-19T09:05:57+01:00"
 }

@@ -8,13 +8,13 @@
     "webPush": true
   },
   "status": "ok",
-  "checkedAt": "2026-12-19T08:50:57+01:00",
-  "lastSuccessfulRunAt": "2026-12-19T08:50:57+01:00",
-  "lastFullySuccessfulRunAt": "2026-12-19T08:50:57+01:00",
+  "checkedAt": "2026-12-19T09:06:08+01:00",
+  "lastSuccessfulRunAt": "2026-12-19T09:06:08+01:00",
+  "lastFullySuccessfulRunAt": "2026-12-19T09:06:08+01:00",
   "consecutiveFailureRuns": 0,
   "pendingPushes": 0,
-  "lastPushAt": "2026-12-19T08:50:57+01:00",
-  "lastPushCount": 2,
+  "lastPushAt": "2026-12-19T09:06:08+01:00",
+  "lastPushCount": 1,
   "organizationCount": 37,
   "helpCorpsCount": 33,
   "polledThisRun": 13,
@@ -27,7 +27,7 @@
       "status": "ok",
       "eventCount": 37,
       "updatedAt": "2026-12-18T00:00:50+01:00",
-      "checkedAt": "2026-12-19T08:50:46+01:00",
+      "checkedAt": "2026-12-19T09:05:56+01:00",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "status": "ok",
       "eventCount": 81,
       "updatedAt": "2026-12-19T00:00:40+01:00",
-      "checkedAt": "2026-12-19T08:50:47+01:00",
+      "checkedAt": "2026-12-19T09:05:56+01:00",
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "eventCount": 76,
-      "updatedAt": "2026-12-19T08:50:47+01:00",
-      "checkedAt": "2026-12-19T08:50:50+01:00",
+      "eventCount": 77,
+      "updatedAt": "2026-12-19T09:05:57+01:00",
+      "checkedAt": "2026-12-19T09:05:59+01:00",
       "error": null
     },
     {
@@ -60,73 +60,73 @@
       "status": "ok",
       "eventCount": 122,
       "updatedAt": "2026-12-19T00:00:45+01:00",
-      "checkedAt": "2026-12-19T08:50:50+01:00",
+      "checkedAt": "2026-12-19T09:05:59+01:00",
       "error": null
     },
     {
-      "name": "Bergen Røde Kors Ambulansen",
-      "code": "RKAB",
-      "category": "ambulanse",
-      "file": "RKAB.json",
-      "status": "ok",
-      "eventCount": 208,
-      "updatedAt": "2026-12-19T00:05:44+01:00",
-      "checkedAt": "2026-12-19T08:50:51+01:00",
-      "error": null
-    },
-    {
-      "name": "Sarpsborg Røde Kors Hjelpekorps",
-      "code": "RKSarpsborg",
+      "name": "Mysen og Omegn Røde Kors Hjelpekorps",
+      "code": "MORKH",
       "category": "hjelpekorps",
-      "file": "RKSarpsborg.json",
+      "file": "MORKH.json",
       "status": "ok",
-      "eventCount": 50,
-      "updatedAt": "2026-12-19T00:05:46+01:00",
-      "checkedAt": "2026-12-19T08:50:52+01:00",
+      "eventCount": 91,
+      "updatedAt": "2026-12-18T00:01:04+01:00",
+      "checkedAt": "2026-12-19T09:06:00+01:00",
       "error": null
     },
     {
-      "name": "Ringerike og Hole Røde Kors Hjelpekorps",
-      "code": "RingerikeHoleRKH",
+      "name": "Moss Røde Kors Hjelpekorps",
+      "code": "MossRKH",
       "category": "hjelpekorps",
-      "file": "RingerikeHoleRKH.json",
+      "file": "MossRKH.json",
       "status": "ok",
-      "eventCount": 22,
-      "updatedAt": "2026-12-13T00:15:48+01:00",
-      "checkedAt": "2026-12-19T08:50:52+01:00",
+      "eventCount": 43,
+      "updatedAt": "2026-12-19T00:00:48+01:00",
+      "checkedAt": "2026-12-19T09:06:00+01:00",
       "error": null
     },
     {
-      "name": "Sotra Røde Kors Hjelpekorps",
-      "code": "SRKH",
+      "name": "Nordhordland Røde Kors Hjelpekorps",
+      "code": "NRKH",
       "category": "hjelpekorps",
-      "file": "SRKH.json",
+      "file": "NRKH.json",
       "status": "ok",
-      "eventCount": 39,
-      "updatedAt": "2026-12-16T00:01:27+01:00",
-      "checkedAt": "2026-12-19T08:50:52+01:00",
+      "eventCount": 123,
+      "updatedAt": "2026-12-19T00:00:50+01:00",
+      "checkedAt": "2026-12-19T09:06:01+01:00",
       "error": null
     },
     {
-      "name": "Ski Røde Kors Hjelpekorps Ambulanse",
-      "code": "SRKH AMB",
+      "name": "Oslo Røde Kors Hjelpekorps Beredskapsambulanse",
+      "code": "OsloRKHBA",
       "category": "hjelpekorps",
-      "file": "SRKH_AMB.json",
+      "file": "OsloRKHBA.json",
       "status": "ok",
-      "eventCount": 14,
-      "updatedAt": "2026-12-05T00:15:42+01:00",
-      "checkedAt": "2026-12-19T08:50:53+01:00",
+      "eventCount": 28,
+      "updatedAt": "2026-12-14T00:05:50+01:00",
+      "checkedAt": "2026-12-19T09:06:02+01:00",
       "error": null
     },
     {
-      "name": "Skien Røde Kors Hjelpekorps",
-      "code": "SkienRKH",
+      "name": "Porsgrunn Røde Kors Hjelpekorps",
+      "code": "PorsgrunnRKH",
       "category": "hjelpekorps",
-      "file": "SkienRKH.json",
+      "file": "PorsgrunnRKH.json",
       "status": "ok",
-      "eventCount": 67,
-      "updatedAt": "2026-12-19T00:05:51+01:00",
-      "checkedAt": "2026-12-19T08:50:53+01:00",
+      "eventCount": 32,
+      "updatedAt": "2026-12-19T00:00:52+01:00",
+      "checkedAt": "2026-12-19T09:06:02+01:00",
+      "error": null
+    },
+    {
+      "name": "Røde Kors Båten Bjørgvin",
+      "code": "RCB",
+      "category": "bat",
+      "file": "RCB.json",
+      "status": "ok",
+      "eventCount": 4,
+      "updatedAt": "2026-11-24T00:10:31+01:00",
+      "checkedAt": "2026-12-19T09:06:03+01:00",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "status": "ok",
       "eventCount": 10,
       "updatedAt": "2026-12-18T00:01:11+01:00",
-      "checkedAt": "2026-12-19T08:50:54+01:00",
+      "checkedAt": "2026-12-19T09:06:03+01:00",
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "status": "ok",
       "eventCount": 79,
       "updatedAt": "2026-12-19T00:00:54+01:00",
-      "checkedAt": "2026-12-19T08:50:54+01:00",
+      "checkedAt": "2026-12-19T09:06:04+01:00",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "status": "ok",
       "eventCount": 118,
       "updatedAt": "2026-12-19T00:00:56+01:00",
-      "checkedAt": "2026-12-19T08:50:55+01:00",
+      "checkedAt": "2026-12-19T09:06:05+01:00",
       "error": null
     }
   ]
