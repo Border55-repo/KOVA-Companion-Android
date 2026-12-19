@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1e3bfd89a32134bda6915b0a",
+      "observedAt": "2026-12-20T00:00:48+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "60a27a766d979294",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "08:00",
+        "type": "Transport",
+        "description": "Transport: RK32 på verksted: Utbedring karosseriskade",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "66833e95e923ea23aec9ba26",
+      "observedAt": "2026-12-20T00:00:48+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "6c6bfaec948558ec",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Trening Regodkjenning AFØR :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "17e99f2c56bdc917df0e3f3a",
+      "observedAt": "2026-12-20T00:00:48+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "8659f9920629d29b",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:30",
+        "type": "Rådsmøte",
+        "description": "Møte: Arbeidsmøte i Lokalråd + Fagansvarlige:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "01b0842d89dbe70c01121430",
       "observedAt": "2026-12-19T00:00:40+01:00",
       "organization": "Nittedal RKH",
@@ -2051,5 +2096,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:40+01:00"
+  "updatedAt": "2026-12-20T00:00:48+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4c392e74f3448c7c3877dfb0",
+      "observedAt": "2026-12-20T00:00:52+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "a34d4cc5d616e34a",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakter: Ambulansevakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "9e1c7b66f22f80bc5739b277",
       "observedAt": "2026-12-19T09:05:57+01:00",
       "organization": "Skedsmo RKH",
@@ -1835,5 +1850,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T09:05:57+01:00"
+  "updatedAt": "2026-12-20T00:00:52+01:00"
 }

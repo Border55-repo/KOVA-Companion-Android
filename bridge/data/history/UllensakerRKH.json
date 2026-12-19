@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "da2acd22e76f7a8f82c57017",
+      "observedAt": "2026-12-20T00:00:54+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "bf50a0079cfaa60b",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "08:00",
+        "type": "Øvelse",
+        "description": "Øvre Rommerike Brann og Redning Internt Opplæring:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "7c5c11208cda2ecd81bf35d7",
       "observedAt": "2026-12-19T00:00:45+01:00",
       "organization": "UllensakerRKH",
@@ -2945,5 +2960,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:45+01:00"
+  "updatedAt": "2026-12-20T00:00:54+01:00"
 }

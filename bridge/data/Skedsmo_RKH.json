@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T09:05:57+01:00",
-  "checkedAt": "2026-12-19T23:55:47+01:00",
+  "updatedAt": "2026-12-20T00:00:52+01:00",
+  "checkedAt": "2026-12-20T00:00:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 77,
+  "eventCount": 76,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a34d4cc5d616e34a",
-      "dateIso": "2026-09-21",
-      "dateLabel": "2026-09-21",
-      "time": "18:00",
-      "type": "Ambulansevakt",
-      "description": "Ambulansevakter: Ambulansevakt",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-    },
     {
       "id": "9dd8eea6f716b9b5",
       "dateIso": "2026-09-22",
