@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "87800d48ed1a0a64b7739702",
+      "observedAt": "2026-12-20T00:12:43+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2dac0d509786c6a7",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 29: Korpskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "e8fff41b9cebff826362b17a",
       "observedAt": "2026-12-15T22:26:17+01:00",
       "organization": "SteinkjerRKH",
@@ -944,5 +959,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T22:26:17+01:00"
+  "updatedAt": "2026-12-20T00:12:43+01:00"
 }
