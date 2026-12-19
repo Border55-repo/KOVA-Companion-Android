@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T00:00:43+01:00",
-  "checkedAt": "2026-12-19T08:45:57+01:00",
+  "updatedAt": "2026-12-19T08:50:47+01:00",
+  "checkedAt": "2026-12-19T08:50:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH",
-  "eventCount": 74,
+  "eventCount": 76,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 2,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -681,6 +681,24 @@
       "time": "16:45",
       "type": "Sanitetsvakt",
       "description": "LSK kamper i Europa Leauge: LSK- AFC Bournemouth",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+    },
+    {
+      "id": "6a029cbd9c55747a",
+      "dateIso": "2027-02-24",
+      "dateLabel": "2027-02-24",
+      "time": "17:00",
+      "type": "Aktivitet",
+      "description": "Ungdom låner hjelpekorpsrommet :",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+    },
+    {
+      "id": "54bbdd11a9f65593",
+      "dateIso": "2027-03-10",
+      "dateLabel": "2027-03-10",
+      "time": "17:00",
+      "type": "Aktivitet",
+      "description": "Ungdom låner hjelpekorpsrommet :",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
     }
   ]

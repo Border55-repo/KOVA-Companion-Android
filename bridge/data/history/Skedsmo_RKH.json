@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6a3fdefaa128442b400b655f",
+      "observedAt": "2026-12-19T08:50:47+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "6a029cbd9c55747a",
+        "dateIso": "2027-02-24",
+        "dateLabel": "2027-02-24",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Ungdom låner hjelpekorpsrommet :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "395fbf010f7750bc3ce71432",
+      "observedAt": "2026-12-19T08:50:47+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "54bbdd11a9f65593",
+        "dateIso": "2027-03-10",
+        "dateLabel": "2027-03-10",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Ungdom låner hjelpekorpsrommet :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "9a7c548cb499093438440691",
       "observedAt": "2026-12-19T00:00:43+01:00",
       "organization": "Skedsmo RKH",
@@ -1790,5 +1820,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:43+01:00"
+  "updatedAt": "2026-12-19T08:50:47+01:00"
 }
