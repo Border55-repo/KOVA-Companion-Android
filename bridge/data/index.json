@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-19T00:55:55+01:00",
+  "updatedAt": "2026-12-19T01:00:57+01:00",
   "organizationCount": 37,
   "helpCorpsCount": 33,
   "organizations": [
@@ -60,7 +60,7 @@
       "category": "hjelpekorps",
       "file": "B_rumRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:46:06+01:00",
+      "checkedAt": "2026-12-19T01:00:56+01:00",
       "eventCount": 96,
       "updatedAt": "2026-12-19T00:11:01+01:00"
     },
@@ -70,7 +70,7 @@
       "category": "hjelpekorps",
       "file": "B_SauheradRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:46:06+01:00",
+      "checkedAt": "2026-12-19T01:00:56+01:00",
       "eventCount": 29,
       "updatedAt": "2026-12-13T00:15:42+01:00"
     },
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:55:49+01:00",
+      "checkedAt": "2026-12-19T01:00:51+01:00",
       "eventCount": 37,
       "updatedAt": "2026-12-18T00:00:50+01:00"
     },
@@ -90,7 +90,7 @@
       "category": "hjelpekorps",
       "file": "Fana_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:46:07+01:00",
+      "checkedAt": "2026-12-19T01:00:57+01:00",
       "eventCount": 54,
       "updatedAt": "2026-12-18T00:10:49+01:00"
     },
@@ -120,7 +120,7 @@
       "category": "hjelpekorps",
       "file": "LaksevaagRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:50+01:00",
+      "checkedAt": "2026-12-19T01:00:53+01:00",
       "eventCount": 67,
       "updatedAt": "2026-12-16T21:20:43+01:00"
     },
@@ -130,7 +130,7 @@
       "category": "hjelpekorps",
       "file": "LardalRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:50+01:00",
+      "checkedAt": "2026-12-19T01:00:54+01:00",
       "eventCount": 0,
       "updatedAt": "2026-09-22T23:31:19+02:00"
     },
@@ -140,7 +140,7 @@
       "category": "hjelpekorps",
       "file": "LillehammerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:51+01:00",
+      "checkedAt": "2026-12-19T01:00:54+01:00",
       "eventCount": 33,
       "updatedAt": "2026-12-18T00:16:02+01:00"
     },
@@ -150,7 +150,7 @@
       "category": "hjelpekorps",
       "file": "LillesandRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:51+01:00",
+      "checkedAt": "2026-12-19T01:00:54+01:00",
       "eventCount": 0,
       "updatedAt": "2026-11-23T11:40:30+01:00"
     },
@@ -160,7 +160,7 @@
       "category": "hjelpekorps",
       "file": "Lunner_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:52+01:00",
+      "checkedAt": "2026-12-19T01:00:55+01:00",
       "eventCount": 54,
       "updatedAt": "2026-12-16T19:06:00+01:00"
     },
@@ -190,7 +190,7 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:55:49+01:00",
+      "checkedAt": "2026-12-19T01:00:52+01:00",
       "eventCount": 81,
       "updatedAt": "2026-12-19T00:00:40+01:00"
     },
@@ -250,7 +250,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:55:50+01:00",
+      "checkedAt": "2026-12-19T01:00:52+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-19T00:00:43+01:00"
     },
@@ -310,7 +310,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:55:50+01:00",
+      "checkedAt": "2026-12-19T01:00:53+01:00",
       "eventCount": 122,
       "updatedAt": "2026-12-19T00:00:45+01:00"
     },
@@ -360,7 +360,7 @@
       "category": "annet",
       "file": "OSRK.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:35:52+01:00",
+      "checkedAt": "2026-12-19T01:00:55+01:00",
       "eventCount": 15,
       "updatedAt": "2026-12-19T00:15:55+01:00"
     },
