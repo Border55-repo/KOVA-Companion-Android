@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ba2555f58f8af1090c80ff8c",
+      "observedAt": "2026-12-19T22:10:48+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "fb8947a07f4159ad",
+        "dateIso": "2027-03-06",
+        "dateLabel": "2027-03-06",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Ikke bekreftet – Backyard treningsløp - Røde kors lokale som base: Gratis treningsløp med mulighet for donasjoner, synlighet og rekruttering. Vi er sanitetsvakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "8e941fb777e2db7dcf82c92b",
       "observedAt": "2026-12-16T00:01:27+01:00",
       "organization": "SRKH",
@@ -1226,5 +1241,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T00:01:27+01:00"
+  "updatedAt": "2026-12-19T22:10:48+01:00"
 }
