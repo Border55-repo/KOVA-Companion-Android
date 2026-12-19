@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "522510b8f0d4fa35a33eb020",
+      "observedAt": "2026-12-20T00:10:50+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "057b58ca770e3e55",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:30",
+        "type": "Aktivitet",
+        "description": "Temakveld: Korpsmøte/ den nye søksveilederen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "794ada504d2fe9af5ea9ff14",
       "observedAt": "2026-12-19T00:05:51+01:00",
       "organization": "SkienRKH",
@@ -1376,5 +1391,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:05:51+01:00"
+  "updatedAt": "2026-12-20T00:10:50+01:00"
 }

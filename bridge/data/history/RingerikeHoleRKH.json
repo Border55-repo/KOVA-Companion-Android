@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3a93006dede9f43c5d946e5f",
+      "observedAt": "2026-12-20T00:10:47+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "removed",
+      "event": {
+        "id": "71fc22b129690428",
+        "dateIso": "2026-09-21",
+        "dateLabel": "2026-09-21",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Ferdighetstrening basisferdigheter (ute)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "c7cf5462789d14520bccb413",
       "observedAt": "2026-12-13T00:15:48+01:00",
       "organization": "RingerikeHoleRKH",
@@ -389,5 +404,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T00:15:48+01:00"
+  "updatedAt": "2026-12-20T00:10:47+01:00"
 }
