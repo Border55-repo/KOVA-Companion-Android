@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3adedce9e9877824ec399667",
+      "observedAt": "2026-12-20T13:40:58+01:00",
+      "organization": "AskerRKH",
+      "kind": "added",
+      "event": {
+        "id": "cbd3978910f1c07c",
+        "dateIso": "2027-01-15",
+        "dateLabel": "2027-01-15",
+        "time": "15:30",
+        "type": "Aktivitet",
+        "description": "Låven opptatt: Låven opptatt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "06345ed5fa3b034119417bcb",
       "observedAt": "2026-12-17T13:40:46+01:00",
       "organization": "AskerRKH",
@@ -629,5 +644,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T13:40:46+01:00"
+  "updatedAt": "2026-12-20T13:40:58+01:00"
 }
