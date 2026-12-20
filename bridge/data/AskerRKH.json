@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T14:10:57+01:00",
-  "checkedAt": "2026-12-20T14:10:57+01:00",
+  "updatedAt": "2026-12-20T14:25:52+01:00",
+  "checkedAt": "2026-12-20T14:25:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH",
-  "eventCount": 34,
+  "eventCount": 38,
   "changes": {
-    "added": 5,
+    "added": 4,
     "removed": 0,
     "changed": 0
   },
@@ -321,6 +321,42 @@
       "time": "18:00",
       "type": "Korpskveld",
       "description": "Korpskveld 6: Korpskveld 6",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "dba56c581adb52a0",
+      "dateIso": "2027-04-15",
+      "dateLabel": "2027-04-15",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 7: Korpskveld 7",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "42e5d0957f6f57d1",
+      "dateIso": "2027-04-29",
+      "dateLabel": "2027-04-29",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 8: Korpskveld 8",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "735a1231e5ee64a9",
+      "dateIso": "2027-05-13",
+      "dateLabel": "2027-05-13",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 9: Korpskveld 9",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "cdfa5baa8c8debb3",
+      "dateIso": "2027-05-27",
+      "dateLabel": "2027-05-27",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 10: Korpskveld 10",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
     }
   ]
