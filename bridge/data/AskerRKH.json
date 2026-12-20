@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T13:40:58+01:00",
-  "checkedAt": "2026-12-20T13:55:58+01:00",
+  "updatedAt": "2026-12-20T14:10:57+01:00",
+  "checkedAt": "2026-12-20T14:10:57+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH",
-  "eventCount": 29,
+  "eventCount": 34,
   "changes": {
-    "added": 1,
+    "added": 5,
     "removed": 0,
     "changed": 0
   },
@@ -276,6 +276,51 @@
       "time": "18:00",
       "type": "Aktivitet",
       "description": "Nyttårsbord/Valg:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "a98d9c65a618facd",
+      "dateIso": "2027-02-04",
+      "dateLabel": "2027-02-04",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 2: Korpskveld 2",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "48b3e8c97bd91c18",
+      "dateIso": "2027-02-18",
+      "dateLabel": "2027-02-18",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 3: Korpskveld 3",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "e6e0bc763a8fc0e2",
+      "dateIso": "2027-03-04",
+      "dateLabel": "2027-03-04",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 4: Korpskveld 4",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "bc3bb45fc460f1a6",
+      "dateIso": "2027-03-18",
+      "dateLabel": "2027-03-18",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 5: Korpskveld 5",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "ae894943a2f5057f",
+      "dateIso": "2027-04-01",
+      "dateLabel": "2027-04-01",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld 6: Korpskveld 6",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
     }
   ]
