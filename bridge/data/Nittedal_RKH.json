@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T11:35:49+01:00",
-  "checkedAt": "2026-12-20T11:35:49+01:00",
+  "updatedAt": "2026-12-20T11:40:44+01:00",
+  "checkedAt": "2026-12-20T11:40:44+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
   "eventCount": 79,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "changed": 0
+    "changed": 1
   },
   "events": [
     {
@@ -666,12 +666,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {
-      "id": "7683193050f9e658",
+      "id": "b8f7bb45473aa1e4",
       "dateIso": "2026-12-31",
       "dateLabel": "2026-12-31",
       "time": "23:00",
       "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Nyttårsfeiring:",
+      "description": "Sanitetsvakt: Nyttårsfeiring: Sanitetsvakt",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {
