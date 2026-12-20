@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bf251c111780693e24566179",
+      "observedAt": "2026-12-20T11:35:49+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "added",
+      "event": {
+        "id": "7683193050f9e658",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "23:00",
+        "type": "Sanitetsvakt",
+        "description": "Sanitetsvakt: Nyttårsfeiring:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "1e3bfd89a32134bda6915b0a",
       "observedAt": "2026-12-20T00:00:48+01:00",
       "organization": "Nittedal RKH",
@@ -2096,5 +2111,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:00:48+01:00"
+  "updatedAt": "2026-12-20T11:35:49+01:00"
 }

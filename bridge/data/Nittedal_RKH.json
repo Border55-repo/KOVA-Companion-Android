@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T00:00:48+01:00",
-  "checkedAt": "2026-12-20T11:30:57+01:00",
+  "updatedAt": "2026-12-20T11:35:49+01:00",
+  "checkedAt": "2026-12-20T11:35:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 78,
+  "eventCount": 79,
   "changes": {
-    "added": 0,
-    "removed": 3,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -663,6 +663,15 @@
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "Ambulansevakt: Suppleringsvakt for AMK",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+    },
+    {
+      "id": "7683193050f9e658",
+      "dateIso": "2026-12-31",
+      "dateLabel": "2026-12-31",
+      "time": "23:00",
+      "type": "Sanitetsvakt",
+      "description": "Sanitetsvakt: Nyttårsfeiring:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
     },
     {
