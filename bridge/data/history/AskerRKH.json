@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cda6f24525cbe3441a70a5ec",
+      "observedAt": "2026-12-20T15:20:51+01:00",
+      "organization": "AskerRKH",
+      "kind": "added",
+      "event": {
+        "id": "a360209501219d19",
+        "dateIso": "2027-04-22",
+        "dateLabel": "2027-04-22",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Ekstraordinær Korpskveld : Ekstraordinær Korpskveld søk og redning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
+      "changeId": "7fe1d262cd79d0a4952ba2d1",
+      "observedAt": "2026-12-20T15:20:51+01:00",
+      "organization": "AskerRKH",
+      "kind": "changed",
+      "event": {
+        "id": "5c66fdf9b4d62533",
+        "dateIso": "2027-02-25",
+        "dateLabel": "2027-02-25",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Ekstraordinær Korpskveld : Ekstraordinær Korpskveld FØRSTEHJELP",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      },
+      "oldEvent": {
+        "id": "ac74089da06de567",
+        "dateIso": "2027-02-25",
+        "dateLabel": "2027-02-25",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Ekstraordinær Korpskveld FØRSTEHJELP: Ekstraordinær Korpskveld FØRSTEHJELP",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "57221d9de8cad707d433f517",
       "observedAt": "2026-12-20T14:55:58+01:00",
       "organization": "AskerRKH",
@@ -974,5 +1013,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T14:55:58+01:00"
+  "updatedAt": "2026-12-20T15:20:51+01:00"
 }
