@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "36e7d145dd75f272c5ed5332",
+      "observedAt": "2026-12-21T00:23:20+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "9dd8eea6f716b9b5",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder høst 2026: Søksøvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "4c392e74f3448c7c3877dfb0",
       "observedAt": "2026-12-20T00:00:52+01:00",
       "organization": "Skedsmo RKH",
@@ -1850,5 +1865,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:00:52+01:00"
+  "updatedAt": "2026-12-21T00:23:20+01:00"
 }

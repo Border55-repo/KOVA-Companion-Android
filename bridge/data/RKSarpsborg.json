@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T00:05:46+01:00",
-  "checkedAt": "2026-12-20T23:25:48+01:00",
+  "updatedAt": "2026-12-21T00:23:24+01:00",
+  "checkedAt": "2026-12-21T00:23:24+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 50,
+  "eventCount": 49,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "cc32d5ffcabf7154",
-      "dateIso": "2026-09-22",
-      "dateLabel": "2026-09-22",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpsmøte: Søksøvelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "76d285ed71d30ef1",
       "dateIso": "2026-09-25",

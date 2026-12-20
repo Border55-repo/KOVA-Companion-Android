@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6f77a37c311e1ee95f277337",
+      "observedAt": "2026-12-21T00:23:24+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "cc32d5ffcabf7154",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpsmøte: Søksøvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "fafe40834ebf1af49d7c3c81",
       "observedAt": "2026-12-19T00:05:46+01:00",
       "organization": "RKSarpsborg",
@@ -1589,5 +1604,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:05:46+01:00"
+  "updatedAt": "2026-12-21T00:23:24+01:00"
 }

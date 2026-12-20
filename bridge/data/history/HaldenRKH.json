@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d0381df54c6c7e52c22806a4",
+      "observedAt": "2026-12-21T00:23:28+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1c3d75610898ff57",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: VHF samband, Arve Hermansen kommer (Jörg ansvar)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "46ecaa28bb3268789898b679",
       "observedAt": "2026-12-19T00:00:56+01:00",
       "organization": "HaldenRKH",
@@ -3362,5 +3377,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:56+01:00"
+  "updatedAt": "2026-12-21T00:23:28+01:00"
 }
