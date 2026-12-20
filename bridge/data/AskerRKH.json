@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T15:20:51+01:00",
-  "checkedAt": "2026-12-20T15:20:51+01:00",
+  "updatedAt": "2026-12-20T15:35:48+01:00",
+  "checkedAt": "2026-12-20T15:35:48+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH",
-  "eventCount": 52,
+  "eventCount": 54,
   "changes": {
-    "added": 1,
+    "added": 2,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -252,6 +252,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
     },
     {
+      "id": "23d3bc2dc9e8b98e",
+      "dateIso": "2027-01-05",
+      "dateLabel": "2027-01-05",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Aspirantkveld i bærum Førstehjelp (ABCDE): Aspirantkveld i bærum Førstehjelp (ABCDE)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
       "id": "cbd3978910f1c07c",
       "dateIso": "2027-01-15",
       "dateLabel": "2027-01-15",
@@ -276,6 +285,15 @@
       "time": "18:00",
       "type": "Aktivitet",
       "description": "Nyttårsbord/Valg:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+    },
+    {
+      "id": "56f3728bc7950e95",
+      "dateIso": "2027-01-25",
+      "dateLabel": "2027-01-25",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Aspirantkveld i bærum Førstehjelp (ABCDE): Aspirantkveld i bærum Førstehjelp (ABCDE)",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
     },
     {
