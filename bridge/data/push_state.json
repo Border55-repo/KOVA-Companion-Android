@@ -1,7 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:38:51+01:00",
+  "updatedAt": "2026-12-20T14:56:01+01:00",
   "sent": {
+    "a2ebae76a2d1b2fb52af6a55": "2026-12-20T14:56:01+01:00",
+    "57221d9de8cad707d433f517": "2026-12-20T14:56:01+01:00",
+    "6bbabae282f92fcb3d34e510": "2026-12-20T14:56:01+01:00",
     "fe5292d6cf1a1410395cdc76": "2026-12-20T14:38:51+01:00",
     "ffeff59e9fec655bd4bc1b68": "2026-12-20T14:38:51+01:00",
     "6e8fcd593843a2cbe098ae76": "2026-12-20T14:38:51+01:00",
@@ -1998,26 +2001,7 @@
     "f13993cc3e97b2f0144040aa": "2026-10-19T19:51:05+02:00",
     "2ac294b26844e2e4c3281f4f": "2026-10-19T19:51:05+02:00",
     "3ceb09d7e466ef8dc4b22199": "2026-10-19T19:45:55+02:00",
-    "6eee3e6d4129aae2b46c73c9": "2026-10-19T19:45:55+02:00",
-    "729567a60df0cccc325a6348": "2026-10-19T19:30:56+02:00",
-    "01ce148bc8432ae9e5095b44": "2026-10-19T15:21:04+02:00",
-    "b7866edb68efe96df4aad4e7": "2026-10-19T15:21:04+02:00"
+    "6eee3e6d4129aae2b46c73c9": "2026-10-19T19:45:55+02:00"
   },
-  "pending": {
-    "a2ebae76a2d1b2fb52af6a55": {
-      "changeId": "a2ebae76a2d1b2fb52af6a55",
-      "observedAt": "2026-12-20T14:38:39+01:00",
-      "organization": "AskerRKH",
-      "kind": "added",
-      "event": {
-        "id": "dc4a834766f5fc0f",
-        "dateIso": "2027-11-25",
-        "dateLabel": "2027-11-25",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld 13: Korpskveld 21",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
-      }
-    }
-  }
+  "pending": {}
 }
