@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T10:55:59+01:00",
-  "checkedAt": "2026-12-21T23:55:47+01:00",
+  "updatedAt": "2026-12-22T00:15:50+01:00",
+  "checkedAt": "2026-12-22T00:15:50+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 122,
+  "eventCount": 120,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "5f81dd48e8213dc6",
-      "dateIso": "2026-09-23",
-      "dateLabel": "2026-09-23",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "Førstehjelpskurs: Førtehjelpstrening Alver kyrkje",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
-    {
-      "id": "0f9fe507f440775b",
-      "dateIso": "2026-09-23",
-      "dateLabel": "2026-09-23",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskvelder, høst 2026: Omvisning, Brannstasjonen",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "144daff7cbc237f7",
       "dateIso": "2026-09-24",

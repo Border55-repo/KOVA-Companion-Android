@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "aacd1fe89eae0df0286b0b17",
+      "observedAt": "2026-12-22T00:15:53+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b3e52517d8a3d302",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Fagressursmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "5e8a63d4fe16cedd034b9eda",
       "observedAt": "2026-12-19T00:00:52+01:00",
       "organization": "PorsgrunnRKH",
@@ -782,5 +797,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:52+01:00"
+  "updatedAt": "2026-12-22T00:15:53+01:00"
 }
