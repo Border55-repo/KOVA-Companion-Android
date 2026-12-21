@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T00:05:54+01:00",
-  "checkedAt": "2026-12-21T20:30:51+01:00",
+  "updatedAt": "2026-12-21T20:46:10+01:00",
+  "checkedAt": "2026-12-21T20:46:10+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund",
-  "eventCount": 14,
+  "eventCount": 17,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 3,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -141,6 +141,33 @@
       "time": "10:45",
       "type": "Sanitetsvakt",
       "description": "FKH herrer - Odd: Oppmøte på huset 10:45, vaktstart 11:30",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+    },
+    {
+      "id": "e0d5c5005a535795",
+      "dateIso": "2027-01-07",
+      "dateLabel": "2027-01-07",
+      "time": "13:30",
+      "type": "Forebygging",
+      "description": "Trafikkofrenes dag 2027: Oppmøte på huset 13:30, oppmøte trafikkstasjonen kl 14:15",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+    },
+    {
+      "id": "a184b2872b36cde1",
+      "dateIso": "2027-01-07",
+      "dateLabel": "2027-01-07",
+      "time": "18:00",
+      "type": "Forebygging",
+      "description": "Trafikkofrenes dag - fakkeltog 2027: Oppmøte på rådhusplassen 18:00",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+    },
+    {
+      "id": "37b63279b5d85f55",
+      "dateIso": "2027-01-07",
+      "dateLabel": "2027-01-07",
+      "time": "18:45",
+      "type": "Forebygging",
+      "description": "Trafikkofrenes dag - Minnegudstjeneste: Oppmøte i vår frelsers kirke kl 18:45",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
     }
   ]

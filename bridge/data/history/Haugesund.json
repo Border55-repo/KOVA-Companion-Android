@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "49092a0da3c40c55dd12a95a",
+      "observedAt": "2026-12-21T20:46:10+01:00",
+      "organization": "Haugesund",
+      "kind": "added",
+      "event": {
+        "id": "e0d5c5005a535795",
+        "dateIso": "2027-01-07",
+        "dateLabel": "2027-01-07",
+        "time": "13:30",
+        "type": "Forebygging",
+        "description": "Trafikkofrenes dag 2027: Oppmøte på huset 13:30, oppmøte trafikkstasjonen kl 14:15",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
+      "changeId": "94e64adb7ee44ba801e4f548",
+      "observedAt": "2026-12-21T20:46:10+01:00",
+      "organization": "Haugesund",
+      "kind": "added",
+      "event": {
+        "id": "a184b2872b36cde1",
+        "dateIso": "2027-01-07",
+        "dateLabel": "2027-01-07",
+        "time": "18:00",
+        "type": "Forebygging",
+        "description": "Trafikkofrenes dag - fakkeltog 2027: Oppmøte på rådhusplassen 18:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
+      "changeId": "cd3d0dfb64898f1846cd9738",
+      "observedAt": "2026-12-21T20:46:10+01:00",
+      "organization": "Haugesund",
+      "kind": "added",
+      "event": {
+        "id": "37b63279b5d85f55",
+        "dateIso": "2027-01-07",
+        "dateLabel": "2027-01-07",
+        "time": "18:45",
+        "type": "Forebygging",
+        "description": "Trafikkofrenes dag - Minnegudstjeneste: Oppmøte i vår frelsers kirke kl 18:45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "182763c96f57ca7ea829d10c",
       "observedAt": "2026-12-19T00:05:54+01:00",
       "organization": "Haugesund",
@@ -470,5 +515,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:05:54+01:00"
+  "updatedAt": "2026-12-21T20:46:10+01:00"
 }
