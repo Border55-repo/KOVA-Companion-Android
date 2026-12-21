@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "19affbb127dcb8a0f8d7a66b",
+      "observedAt": "2026-12-21T01:15:53+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "218da48fe6516f40",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Brystsmerter og DHLR (hva skjer under et infarkt m.m.)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "7db113a9f011cae8b6816c60",
+      "observedAt": "2026-12-21T01:15:53+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "63d979088d6674c2",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "20:00",
+        "type": "Dugnad",
+        "description": "Kveldens kakebaker til sosialt etter møte: Kveldens kakebaker til sosialt etter møte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "6e2dad3fbaf40857228fa99e",
       "observedAt": "2026-12-18T00:01:04+01:00",
       "organization": "MORKH",
@@ -3185,5 +3215,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:04+01:00"
+  "updatedAt": "2026-12-21T01:15:53+01:00"
 }
