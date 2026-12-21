@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "02312ec7d71abaab4a3bbfe3",
+      "observedAt": "2026-12-21T19:55:48+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "bae1a2af03a0f221",
+        "dateIso": "2027-04-28",
+        "dateLabel": "2027-04-28",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Beredskapssamling: Tune rådhus - Avreise med 5.2 (evt 5.1) kl .16:45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "25da2cafdfa1f4ec0ae35e57",
+      "observedAt": "2026-12-21T19:55:48+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "974f5959394ad2c9",
+        "dateIso": "2027-05-22",
+        "dateLabel": "2027-05-22",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "DM og sommerfest: Halden. Mer info når vi får.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "c3858c3b64b63c0e98621c9f",
+      "observedAt": "2026-12-21T19:55:48+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "1bbfa0560e548137",
+        "dateIso": "2027-09-03",
+        "dateLabel": "2027-09-03",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "NM hjelpekorps: Mer når vi vet mer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "6f045bef3330f3af89e51ac8",
       "observedAt": "2026-12-21T19:35:50+01:00",
       "organization": "MORKH",
@@ -3332,5 +3377,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T19:35:50+01:00"
+  "updatedAt": "2026-12-21T19:55:48+01:00"
 }
