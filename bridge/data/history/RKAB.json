@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "aa712a327aac681919c7f6a0",
+      "observedAt": "2026-12-21T15:20:53+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "25be5875a5128ba0",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Nyttårsaften 31. desember 2026 (ikke bekreftet):  31. des – ikke bekreftet vakt (R-01)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "bcdd3017c78df8174a3473d0",
+      "observedAt": "2026-12-21T15:20:53+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "960ddc20346c72dd",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Nyttårsaften 31. desember 2026 (ikke bekreftet):  31. des – ikke bekreftet vakt (R-02)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "6842dad923b1b8b917dcf9d0",
+      "observedAt": "2026-12-21T15:20:53+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "167e93fb4e75ee7b",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "INTERESSEPÅMELDING – Nyttårsaften 31. desember 2026 (ikke bekreftet): INTERESSEPÅMELDING 31. des – ikke bekreftet, fordeles 17. des",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "84182fc5f2e9aef1eafea8f5",
       "observedAt": "2026-12-21T00:23:23+01:00",
       "organization": "RKAB",
@@ -3383,5 +3428,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:23:23+01:00"
+  "updatedAt": "2026-12-21T15:20:53+01:00"
 }
