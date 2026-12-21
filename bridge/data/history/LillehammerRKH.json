@@ -2,6 +2,141 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "44fd1bab35c41bcd69dd1963",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "9fe23915f9c716ef",
+        "dateIso": "2027-02-03",
+        "dateLabel": "2027-02-03",
+        "time": "14:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Onsdag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "cd45183651975c4b725e5202",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "45780135c85ee4c4",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "12:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Torsdag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "94d5247d23b4fb997401befc",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "969b2ea539a1c867",
+        "dateIso": "2027-02-05",
+        "dateLabel": "2027-02-05",
+        "time": "06:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Fredag, del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "c7c246fdd2867a550a53328b",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "c3aad6e3f2ddfc7b",
+        "dateIso": "2027-02-05",
+        "dateLabel": "2027-02-05",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Fredag, del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "4ae4d9f60b123161e6a83d01",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "0a5f237b95b5fff4",
+        "dateIso": "2027-02-06",
+        "dateLabel": "2027-02-06",
+        "time": "06:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Lørdag, del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "08f8dace1c11d18814402aea",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "992b999be3340263",
+        "dateIso": "2027-02-06",
+        "dateLabel": "2027-02-06",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Lørdag, del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "5f0b5b914f441d1990aa9575",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "04c2cce3db1324a4",
+        "dateIso": "2027-02-06",
+        "dateLabel": "2027-02-06",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Lørdag, del 3",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "4d98e5aa1068f19e27431e55",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "9b45a0f2c9454810",
+        "dateIso": "2027-02-07",
+        "dateLabel": "2027-02-07",
+        "time": "06:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Søndag, del 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
+      "changeId": "b0546b5e95fef1ed9314548e",
+      "observedAt": "2026-12-21T10:50:46+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "added",
+      "event": {
+        "id": "abc391ab156d0c9e",
+        "dateIso": "2027-02-07",
+        "dateLabel": "2027-02-07",
+        "time": "11:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsskytterstevne 2026: Søndag, del 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "7da73400bcb4d38aff70062c",
       "observedAt": "2026-12-18T00:16:02+01:00",
       "organization": "LillehammerRKH",
@@ -851,5 +986,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:16:02+01:00"
+  "updatedAt": "2026-12-21T10:50:46+01:00"
 }
