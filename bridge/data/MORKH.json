@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T17:35:53+01:00",
-  "checkedAt": "2026-12-21T18:55:52+01:00",
+  "updatedAt": "2026-12-21T19:16:05+01:00",
+  "checkedAt": "2026-12-21T19:16:05+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 90,
+  "eventCount": 91,
   "changes": {
     "added": 1,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -645,6 +645,15 @@
       "time": "00:00",
       "type": "Eksterne kurs",
       "description": "KFØR - Fredrikstad: Telles ikke som påmelding (dette må gjøres via link som man finner i ukebrevet fra distriktet)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "f59b95353b8ca4ef",
+      "dateIso": "2027-03-10",
+      "dateLabel": "2027-03-10",
+      "time": "18:00",
+      "type": "Interne møter",
+      "description": "VALGMØTE D-RÅD: Røde Kors huset i MYSEN",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
