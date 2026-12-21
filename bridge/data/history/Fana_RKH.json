@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a6c8759daa4165e5df14fa10",
+      "observedAt": "2026-12-22T00:06:14+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "f34c58ed97263810",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Stabsmøte KFØR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "5bc6b239665481747cad88a2",
       "observedAt": "2026-12-18T00:10:49+01:00",
       "organization": "Fana RKH",
@@ -1535,5 +1550,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:10:49+01:00"
+  "updatedAt": "2026-12-22T00:06:14+01:00"
 }
