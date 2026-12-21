@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ee9364dae1a40298eb0c645d",
+      "observedAt": "2026-12-21T01:05:35+01:00",
+      "organization": "StvRKO",
+      "kind": "removed",
+      "event": {
+        "id": "8cb05451ca82f9f2",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "17:00",
+        "type": "Aktivitet",
+        "description": "Aktivitet tilknyttet barnebasen: Aktivitet tilknyttet barnebasen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=StvRKO"
+      }
+    },
+    {
       "changeId": "9e9b9f34a4936e9796a084aa",
       "observedAt": "2026-12-15T10:21:12+01:00",
       "organization": "StvRKO",
@@ -572,5 +587,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T10:21:12+01:00"
+  "updatedAt": "2026-12-21T01:05:35+01:00"
 }
