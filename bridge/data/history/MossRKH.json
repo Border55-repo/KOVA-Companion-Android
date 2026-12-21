@@ -2,6 +2,141 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e25f9c790b4c0229fcadd2bc",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "d6c7dfa34369685d",
+        "dateIso": "2027-01-05",
+        "dateLabel": "2027-01-05",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Henteoppdrag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "cdf036ceda94a4d5a6545226",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "4361483c853ce6de",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Depot & rutiner",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "d6e06a7720ab4110d97257f2",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "d62a52066cbf132c",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Hypotermiforebygging",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "bb9ca88aef679f8b9e610025",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "cdb50c5df06e8be3",
+        "dateIso": "2027-01-26",
+        "dateLabel": "2027-01-26",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Informasjon valg & verv + Lokalforening",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "e3aa4b96f5ffdc1995be35fd",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "bf32f36dab349377",
+        "dateIso": "2027-02-02",
+        "dateLabel": "2027-02-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "92a89b09a83c22f6da3873f0",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "612ecfa5d5618ad6",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sambfandsøvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "da0a78fcb5e5a082ca3cb764",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "88d201ee84e12fc4",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Valgmøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "21e734ecb34c3ab924750599",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "e910764adb713ee4",
+        "dateIso": "2027-02-23",
+        "dateLabel": "2027-02-23",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sosialt vinterferie",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "d59d039e97f4c76cd8b1d016",
+      "observedAt": "2026-12-21T09:55:56+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "7782e1581a4691ac",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Øvelse Melløs",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "e14535f615ab4ca570d9b076",
       "observedAt": "2026-12-19T00:00:48+01:00",
       "organization": "MossRKH",
@@ -1400,5 +1535,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T00:00:48+01:00"
+  "updatedAt": "2026-12-21T09:55:56+01:00"
 }
