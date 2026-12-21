@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ec293b1524305e5662c6237a",
+      "observedAt": "2026-12-21T10:55:59+01:00",
+      "organization": "NRKH",
+      "kind": "added",
+      "event": {
+        "id": "46b9feb6c0fb4e4d",
+        "dateIso": "2027-01-20",
+        "dateLabel": "2027-01-20",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Introkurs: Introkurs for nye aspiranter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "873885ba89da692c79659a9a",
       "observedAt": "2026-12-20T00:05:55+01:00",
       "organization": "NRKH",
@@ -1700,5 +1715,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:05:55+01:00"
+  "updatedAt": "2026-12-21T10:55:59+01:00"
 }

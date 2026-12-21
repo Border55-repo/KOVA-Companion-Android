@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T00:05:55+01:00",
-  "checkedAt": "2026-12-21T10:36:05+01:00",
+  "updatedAt": "2026-12-21T10:55:59+01:00",
+  "checkedAt": "2026-12-21T10:55:59+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 121,
+  "eventCount": 122,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -645,6 +645,15 @@
       "time": "18:00",
       "type": "Korpskveld",
       "description": "Korpskvelder, vår 2027: Oppstartskveld!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+    },
+    {
+      "id": "46b9feb6c0fb4e4d",
+      "dateIso": "2027-01-20",
+      "dateLabel": "2027-01-20",
+      "time": "18:00",
+      "type": "Interne kurs",
+      "description": "Introkurs: Introkurs for nye aspiranter",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {
