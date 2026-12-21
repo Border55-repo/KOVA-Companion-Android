@@ -2,6 +2,120 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e42db9ec70687f7ae70277db",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "508803e435a5ef0b",
+        "dateIso": "2027-01-05",
+        "dateLabel": "2027-01-05",
+        "time": "18:30",
+        "type": "Rådsmøte",
+        "description": "Fagledermøte: En fot i bakken før våren.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "e4dd3e1aa489e0e93c64ebd9",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "2aa2e1bb526b99b1",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD: Myk start",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "35ebc5e292507ac69f7f62d2",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "f734d9e0c7d0adfa",
+        "dateIso": "2027-02-25",
+        "dateLabel": "2027-02-25",
+        "time": "18:30",
+        "type": "Eksterne kurs",
+        "description": "Fagkveld AFØR: KUN FOR AFØR personell. Ta med 5.6. Sted vites ikke enda.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "6f01e6aa29fda2b8c75282ae",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "00384ce63c768253",
+        "dateIso": "2027-05-20",
+        "dateLabel": "2027-05-20",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Fagkveld AFØR: KUN FOR AFØR personell. Ta med 5.6. Sted vites ikke enda.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "56c60a5f0329d6dab7a494d3",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "f4f5be8cd263891e",
+        "dateIso": "2027-09-16",
+        "dateLabel": "2027-09-16",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Fagkveld AFØR: KUN FOR AFØR personell. Ta med 5.6. Sted vites ikke enda.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "341ce40f8029085c0314764b",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "b171b6e57d38588f",
+        "dateIso": "2027-11-18",
+        "dateLabel": "2027-11-18",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Fagkveld AFØR: KUN FOR AFØR personell. Ta med 5.6. Sted vites ikke enda.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "0d7f50f3e2d499daed5059cb",
+      "observedAt": "2026-12-21T20:35:52+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "f470bfd904e05be6",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "5. dagersfest: 5.dagsfest Trøgstad. Bruk 5.1 (!)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "2ad8fed316d9db3f",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "5. dagersfest: 5.dagsfest Trøgstad. Bruk 5.1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "6b931abfce5ed37edb33c3da",
       "observedAt": "2026-12-21T20:15:51+01:00",
       "organization": "MORKH",
@@ -3422,5 +3536,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T20:15:51+01:00"
+  "updatedAt": "2026-12-21T20:35:52+01:00"
 }
