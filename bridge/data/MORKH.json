@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T19:16:05+01:00",
-  "checkedAt": "2026-12-21T19:16:05+01:00",
+  "updatedAt": "2026-12-21T19:35:50+01:00",
+  "checkedAt": "2026-12-21T19:35:50+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 91,
+  "eventCount": 92,
   "changes": {
     "added": 1,
     "removed": 0,
-    "changed": 0
+    "changed": 2
   },
   "events": [
     {
@@ -24,6 +24,15 @@
       "time": "19:00",
       "type": "Aktivitet",
       "description": "Tauredningsgruppe: Kun for tauredningsgruppa RK-huset",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "766c903eaf364273",
+      "dateIso": "2026-09-25",
+      "dateLabel": "2026-09-25",
+      "time": "17:15",
+      "type": "Sanitetsvakt",
+      "description": "TRAVVAKT: Lag 3",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -504,12 +513,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "c66957ada1b0d667",
+      "id": "2e00f3afddf8eef3",
       "dateIso": "2026-12-22",
       "dateLabel": "2026-12-22",
       "time": "10:00",
       "type": "Ambulansevakt",
-      "description": "Julekjøring for SØK: Avtal med Sarp hvilken bil som skal benyttes",
+      "description": "Julekjøring for SØK: DEKKET",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -540,12 +549,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "47537974f24cb090",
+      "id": "0bce105f0b771c10",
       "dateIso": "2026-12-26",
       "dateLabel": "2026-12-26",
       "time": "10:00",
       "type": "Ambulansevakt",
-      "description": "Julekjøring for SØK : Avtal med Sarp hvilken bil som skal benyttes",
+      "description": "Julekjøring for SØK : DEKKET",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
