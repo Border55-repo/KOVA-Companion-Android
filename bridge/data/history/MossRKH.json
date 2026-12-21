@@ -2,6 +2,54 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a963c5cf8253d53f0afc0a31",
+      "observedAt": "2026-12-21T10:35:54+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "5a60a147f06858fe",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Øvelse Melløs",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "7782e1581a4691ac",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Øvelse Melløs",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "1a3ce0d850d451c49d5ea021",
+      "observedAt": "2026-12-21T10:35:54+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "3c870b3bb4462f32",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Psykososialt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "fa7a0e60d968af8d",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Psykososialt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "8ab54830cbaa785a0abddfd6",
       "observedAt": "2026-12-21T10:16:06+01:00",
       "organization": "MossRKH",
@@ -1784,5 +1832,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T10:16:06+01:00"
+  "updatedAt": "2026-12-21T10:35:54+01:00"
 }

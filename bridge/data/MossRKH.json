@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T10:16:06+01:00",
-  "checkedAt": "2026-12-21T10:16:06+01:00",
+  "updatedAt": "2026-12-21T10:35:54+01:00",
+  "checkedAt": "2026-12-21T10:35:54+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
   "eventCount": 67,
   "changes": {
-    "added": 15,
+    "added": 0,
     "removed": 0,
-    "changed": 1
+    "changed": 2
   },
   "events": [
     {
@@ -450,12 +450,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "7782e1581a4691ac",
+      "id": "5a60a147f06858fe",
       "dateIso": "2027-03-02",
       "dateLabel": "2027-03-02",
       "time": "18:30",
       "type": "Korpskveld",
-      "description": "Korspkveld: Øvelse Melløs",
+      "description": "Korpskveld: Øvelse Melløs",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
@@ -513,12 +513,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
-      "id": "fa7a0e60d968af8d",
+      "id": "3c870b3bb4462f32",
       "dateIso": "2027-04-20",
       "dateLabel": "2027-04-20",
       "time": "18:30",
       "type": "Korpskveld",
-      "description": "Korspkveld: Psykososialt",
+      "description": "Korpskveld: Psykososialt",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
