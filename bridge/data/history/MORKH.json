@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6eddd631ccb012354eb145f1",
+      "observedAt": "2026-12-21T17:35:53+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "c00976940042e9ee",
+        "dateIso": "2027-01-16",
+        "dateLabel": "2027-01-16",
+        "time": "11:15",
+        "type": "Aktivitet",
+        "description": "Vintersamling - Alle i HJK Østfold: Vintersamling - Alle i HJK Østfold - oppmøte Rudskogen 12:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "f6b4760f6e206ce26bc57130",
+      "observedAt": "2026-12-21T17:35:53+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "2ad8fed316d9db3f",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "5. dagersfest: 5.dagsfest Trøgstad. Bruk 5.1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "9f6c7132c3d10377",
+        "dateIso": "2026-12-29",
+        "dateLabel": "2026-12-29",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "5. dagersfest: 5.dagsfest trøgstad. Bruk 5.2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "19affbb127dcb8a0f8d7a66b",
       "observedAt": "2026-12-21T01:15:53+01:00",
       "organization": "MORKH",
@@ -3215,5 +3254,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T01:15:53+01:00"
+  "updatedAt": "2026-12-21T17:35:53+01:00"
 }

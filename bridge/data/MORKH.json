@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T01:15:53+01:00",
-  "checkedAt": "2026-12-21T17:15:43+01:00",
+  "updatedAt": "2026-12-21T17:35:53+01:00",
+  "checkedAt": "2026-12-21T17:35:53+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 89,
+  "eventCount": 90,
   "changes": {
-    "added": 0,
-    "removed": 2,
-    "changed": 0
+    "added": 1,
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -576,12 +576,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "9f6c7132c3d10377",
+      "id": "2ad8fed316d9db3f",
       "dateIso": "2026-12-29",
       "dateLabel": "2026-12-29",
       "time": "16:00",
       "type": "Sanitetsvakt",
-      "description": "5. dagersfest: 5.dagsfest trøgstad. Bruk 5.2",
+      "description": "5. dagersfest: 5.dagsfest Trøgstad. Bruk 5.1",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -627,6 +627,15 @@
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "DEKKET - Julekjøring for SØK:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "c00976940042e9ee",
+      "dateIso": "2027-01-16",
+      "dateLabel": "2027-01-16",
+      "time": "11:15",
+      "type": "Aktivitet",
+      "description": "Vintersamling - Alle i HJK Østfold: Vintersamling - Alle i HJK Østfold - oppmøte Rudskogen 12:00",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
