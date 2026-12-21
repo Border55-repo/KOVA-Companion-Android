@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T19:55:48+01:00",
-  "checkedAt": "2026-12-21T19:55:48+01:00",
+  "updatedAt": "2026-12-21T20:15:51+01:00",
+  "checkedAt": "2026-12-21T20:15:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 95,
+  "eventCount": 98,
   "changes": {
     "added": 3,
     "removed": 0,
@@ -864,12 +864,39 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "c2ce8ed5e8769c11",
+      "dateIso": "2027-05-28",
+      "dateLabel": "2027-05-28",
+      "time": "00:00",
+      "type": "Aktivitet",
+      "description": "Nasjonal ledersamling for hjelpekorps: Gardermoen. Mer info kommer.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "1bbfa0560e548137",
       "dateIso": "2027-09-03",
       "dateLabel": "2027-09-03",
       "time": "00:00",
       "type": "Aktivitet",
       "description": "NM hjelpekorps: Mer når vi vet mer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "258caa26f114350b",
+      "dateIso": "2027-11-12",
+      "dateLabel": "2027-11-12",
+      "time": "00:00",
+      "type": "Aktivitet",
+      "description": "Nasjonal felles samling: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "6812f0930606b324",
+      "dateIso": "2027-11-16",
+      "dateLabel": "2027-11-16",
+      "time": "18:00",
+      "type": "Eksterne møter",
+      "description": "KORPSKVELD: Felles korpskveld. Mer info når vi har",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     }
   ]
