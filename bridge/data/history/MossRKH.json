@@ -2,6 +2,255 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8ab54830cbaa785a0abddfd6",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "c674c5fc5d0c1261",
+        "dateIso": "2027-03-09",
+        "dateLabel": "2027-03-09",
+        "time": "17:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Regodkjenning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "1f1742c8f1464056e21e72b5",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "97db6ae6b1a606cd",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "17:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Regodkjenning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "02a8e3c6cbd989d180544d65",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "020be55a663878f4",
+        "dateIso": "2027-03-23",
+        "dateLabel": "2027-03-23",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Fri, nyt ferien",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "0e9311f4cabbfbe992c4df18",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "d5aeb0e8f9d9eb9d",
+        "dateIso": "2027-03-30",
+        "dateLabel": "2027-03-30",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: FAKS/Søkemetoder",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "37525146f6b7cc0f00243bc6",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "dcc8683a0c9059fc",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Ringløype førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "8cc4c9de745ac4cde01baf9e",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "66a7e15442c2f385",
+        "dateIso": "2027-04-13",
+        "dateLabel": "2027-04-13",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Lagleder søk",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "166ed65638d32ce5ba1a5627",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "fa7a0e60d968af8d",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Psykososialt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "8a54cba9ea9a0becedc95441",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "452e9ffc59bcdf99",
+        "dateIso": "2027-04-27",
+        "dateLabel": "2027-04-27",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Idrettsskade",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "0d56745e7142936758ff9e1d",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "707ad88dcb9a13f1",
+        "dateIso": "2027-05-04",
+        "dateLabel": "2027-05-04",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Fredrikstad Cup",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "0b3942cded230c85a578d042",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "cbf3849c41800f53",
+        "dateIso": "2027-05-11",
+        "dateLabel": "2027-05-11",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Skadestedsledelse & førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "b918a93651fba603145f0650",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "fb55be8a622507b2",
+        "dateIso": "2027-05-18",
+        "dateLabel": "2027-05-18",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "7d7be98a6de711f8bd303138",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "d56cac3947ade813",
+        "dateIso": "2027-05-25",
+        "dateLabel": "2027-05-25",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Øvelse Mysen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "fe351105c21777352802e03b",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "aa68ededfd5af7dd",
+        "dateIso": "2027-06-01",
+        "dateLabel": "2027-06-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Rus m/ Kurt Nygård",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "22cf53bbd6d8d50a50d3b218",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "26f034b8ad53519f",
+        "dateIso": "2027-06-08",
+        "dateLabel": "2027-06-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Vannredning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "6bfafb2045412432e2fee370",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "f11d82eae069ff86",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Avslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
+      "changeId": "7c62bc1e62a4ae19698bf4ec",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "565b58c31c754154",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sambandsøvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "612ecfa5d5618ad6",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sambfandsøvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "e25f9c790b4c0229fcadd2bc",
       "observedAt": "2026-12-21T09:55:56+01:00",
       "organization": "MossRKH",
@@ -1535,5 +1784,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T09:55:56+01:00"
+  "updatedAt": "2026-12-21T10:16:06+01:00"
 }

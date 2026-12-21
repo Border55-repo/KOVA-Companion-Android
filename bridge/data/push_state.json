@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:56:10+01:00",
+  "updatedAt": "2026-12-21T10:16:26+01:00",
   "sent": {
+    "8ab54830cbaa785a0abddfd6": "2026-12-21T10:16:26+01:00",
+    "1f1742c8f1464056e21e72b5": "2026-12-21T10:16:26+01:00",
+    "02a8e3c6cbd989d180544d65": "2026-12-21T10:16:26+01:00",
+    "0e9311f4cabbfbe992c4df18": "2026-12-21T10:16:26+01:00",
+    "37525146f6b7cc0f00243bc6": "2026-12-21T10:16:26+01:00",
+    "8cc4c9de745ac4cde01baf9e": "2026-12-21T10:16:26+01:00",
+    "166ed65638d32ce5ba1a5627": "2026-12-21T10:16:26+01:00",
+    "8a54cba9ea9a0becedc95441": "2026-12-21T10:16:26+01:00",
+    "0d56745e7142936758ff9e1d": "2026-12-21T10:16:26+01:00",
+    "0b3942cded230c85a578d042": "2026-12-21T10:16:26+01:00",
     "e25f9c790b4c0229fcadd2bc": "2026-12-21T09:56:10+01:00",
     "cdf036ceda94a4d5a6545226": "2026-12-21T09:56:10+01:00",
     "d6e06a7720ab4110d97257f2": "2026-12-21T09:56:10+01:00",
@@ -1991,17 +2001,107 @@
     "0f1a7ab7121984c56163fa4a": "2026-10-20T18:35:36+02:00",
     "223ced733ac1bf0cae40fe9c": "2026-10-20T18:35:36+02:00",
     "b3d044387a6966dce5efa28a": "2026-10-20T18:35:36+02:00",
-    "c0ab72bc367a85ebd5a85f2b": "2026-10-20T18:35:36+02:00",
-    "872c6f89cfa6c4e144150ce8": "2026-10-20T18:35:36+02:00",
-    "b13c4515227050831725e925": "2026-10-20T17:25:31+02:00",
-    "b7ee198a80cda86f438137b0": "2026-10-20T17:20:30+02:00",
-    "5845e413afbeb06a10a4f496": "2026-10-20T17:00:29+02:00",
-    "f4f2961576b35dce0c22579a": "2026-10-20T16:40:26+02:00",
-    "21d19cab100dd4323ecb1c7b": "2026-10-20T15:55:32+02:00",
-    "e37c844fb6fde4db74122cab": "2026-10-20T14:10:31+02:00",
-    "4324ae7ca5708b3f8cb11260": "2026-10-20T11:25:35+02:00",
-    "30f4f80f6e3f308848e3ff04": "2026-10-20T10:30:31+02:00",
-    "3b099eefb725c0519958f506": "2026-10-20T00:15:37+02:00"
+    "c0ab72bc367a85ebd5a85f2b": "2026-10-20T18:35:36+02:00"
   },
-  "pending": {}
+  "pending": {
+    "b918a93651fba603145f0650": {
+      "changeId": "b918a93651fba603145f0650",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "fb55be8a622507b2",
+        "dateIso": "2027-05-18",
+        "dateLabel": "2027-05-18",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korspkveld: Øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    "7d7be98a6de711f8bd303138": {
+      "changeId": "7d7be98a6de711f8bd303138",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "d56cac3947ade813",
+        "dateIso": "2027-05-25",
+        "dateLabel": "2027-05-25",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Øvelse Mysen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    "fe351105c21777352802e03b": {
+      "changeId": "fe351105c21777352802e03b",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "aa68ededfd5af7dd",
+        "dateIso": "2027-06-01",
+        "dateLabel": "2027-06-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Rus m/ Kurt Nygård",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    "22cf53bbd6d8d50a50d3b218": {
+      "changeId": "22cf53bbd6d8d50a50d3b218",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "26f034b8ad53519f",
+        "dateIso": "2027-06-08",
+        "dateLabel": "2027-06-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Vannredning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    "6bfafb2045412432e2fee370": {
+      "changeId": "6bfafb2045412432e2fee370",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "f11d82eae069ff86",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Avslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    "7c62bc1e62a4ae19698bf4ec": {
+      "changeId": "7c62bc1e62a4ae19698bf4ec",
+      "observedAt": "2026-12-21T10:16:06+01:00",
+      "organization": "MossRKH",
+      "kind": "changed",
+      "event": {
+        "id": "565b58c31c754154",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sambandsøvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      },
+      "oldEvent": {
+        "id": "612ecfa5d5618ad6",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sambfandsøvelser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    }
+  }
 }
