@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T14:21:02+01:00",
-  "checkedAt": "2026-12-20T23:35:52+01:00",
+  "updatedAt": "2026-12-21T01:10:49+01:00",
+  "checkedAt": "2026-12-21T01:10:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH",
-  "eventCount": 56,
+  "eventCount": 54,
   "changes": {
-    "added": 2,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "dbeb3fe4d252c5a5",
-      "dateIso": "2026-09-22",
-      "dateLabel": "2026-09-22",
-      "time": "17:00",
-      "type": "Eksterne kurs",
-      "description": "KSAM:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
-    {
-      "id": "69a53b96116115df",
-      "dateIso": "2026-09-22",
-      "dateLabel": "2026-09-22",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Medlemsmøte:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
-    },
     {
       "id": "f30a7ab1d0c0ee60",
       "dateIso": "2026-09-23",

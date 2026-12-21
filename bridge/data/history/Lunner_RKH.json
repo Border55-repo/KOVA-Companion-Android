@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "817f49f2bd1b1bb3dea02f30",
+      "observedAt": "2026-12-21T01:10:49+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "dbeb3fe4d252c5a5",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "17:00",
+        "type": "Eksterne kurs",
+        "description": "KSAM:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
+      "changeId": "86ebc73f6275ee9cc9780d7c",
+      "observedAt": "2026-12-21T01:10:49+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "69a53b96116115df",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Medlemsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "a07b20269712f3c516fcb56f",
       "observedAt": "2026-12-20T14:21:02+01:00",
       "organization": "Lunner RKH",
@@ -1331,5 +1361,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T14:21:02+01:00"
+  "updatedAt": "2026-12-21T01:10:49+01:00"
 }
