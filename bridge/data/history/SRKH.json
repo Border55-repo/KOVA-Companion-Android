@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a28f399247cd1fa8bc68f258",
+      "observedAt": "2026-12-22T00:00:59+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a2ab93865d2fdd14",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "Straume panorama :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "ba2555f58f8af1090c80ff8c",
       "observedAt": "2026-12-19T22:10:48+01:00",
       "organization": "SRKH",
@@ -1241,5 +1256,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T22:10:48+01:00"
+  "updatedAt": "2026-12-22T00:00:59+01:00"
 }

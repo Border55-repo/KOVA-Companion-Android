@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6567187da4b22cf4d84b26e8",
+      "observedAt": "2026-12-22T00:00:50+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4bcb220239048573",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "16:00",
+        "type": "Interne kurs",
+        "description": "Omsorg låner vito:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "6b33b37e998a5c67ac61b22b",
+      "observedAt": "2026-12-22T00:00:50+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "43b9241a716539db",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "18:00",
+        "type": "Rådsmøte",
+        "description": "Lokalrådsmøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "c3097363361e440973f5ba9a",
       "observedAt": "2026-12-21T00:23:21+01:00",
       "organization": "UllensakerRKH",
@@ -2975,5 +3005,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:23:21+01:00"
+  "updatedAt": "2026-12-22T00:00:50+01:00"
 }

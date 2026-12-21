@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T00:23:18+01:00",
-  "checkedAt": "2026-12-21T23:55:45+01:00",
+  "updatedAt": "2026-12-22T00:00:46+01:00",
+  "checkedAt": "2026-12-22T00:00:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 78,
+  "eventCount": 77,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "3a05dc5c514f88da",
-      "dateIso": "2026-09-23",
-      "dateLabel": "2026-09-23",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Åpent møte i Nittedal kommune: Beredskapsmøte, oppmøte ved rådhuset",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "d9e2dbac26c31c6a",
       "dateIso": "2026-09-24",

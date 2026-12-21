@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bf462409253c4d1bae77fd37",
+      "observedAt": "2026-12-22T00:00:57+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "removed",
+      "event": {
+        "id": "a8bfa3419206d67c",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "19:00",
+        "type": "Sanitetsvakt",
+        "description": "Elvelangs: Sanitet og sikkerhet ved arrangementet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "3a93006dede9f43c5d946e5f",
       "observedAt": "2026-12-20T00:10:47+01:00",
       "organization": "RingerikeHoleRKH",
@@ -404,5 +419,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:10:47+01:00"
+  "updatedAt": "2026-12-22T00:00:57+01:00"
 }
