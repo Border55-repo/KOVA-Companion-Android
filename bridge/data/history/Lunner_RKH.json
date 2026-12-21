@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "039639153f517b0cfdd5537f",
+      "observedAt": "2026-12-22T00:10:59+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "f30a7ab1d0c0ee60",
+        "dateIso": "2026-09-23",
+        "dateLabel": "2026-09-23",
+        "time": "17:00",
+        "type": "Eksterne kurs",
+        "description": "KSAM:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "817f49f2bd1b1bb3dea02f30",
       "observedAt": "2026-12-21T01:10:49+01:00",
       "organization": "Lunner RKH",
@@ -1361,5 +1376,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T01:10:49+01:00"
+  "updatedAt": "2026-12-22T00:10:59+01:00"
 }
