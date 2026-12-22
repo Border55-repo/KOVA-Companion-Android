@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T02:55:52+01:00",
-  "checkedAt": "2026-12-22T02:55:52+01:00",
+  "updatedAt": "2026-12-22T03:15:50+01:00",
+  "checkedAt": "2026-12-22T03:15:50+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 132,
+  "eventCount": 139,
   "changes": {
-    "added": 8,
+    "added": 7,
     "removed": 0,
     "changed": 0
   },
@@ -1152,12 +1152,75 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "0b34aab1ea42bbc8",
+      "dateIso": "2027-05-26",
+      "dateLabel": "2027-05-26",
+      "time": "18:00",
+      "type": "Aktivitet",
+      "description": "FELLES SOMMERAVSLUTNING MORK: Tentativ dato. Info kommer.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "c2ce8ed5e8769c11",
       "dateIso": "2027-05-28",
       "dateLabel": "2027-05-28",
       "time": "00:00",
       "type": "Aktivitet",
       "description": "Nasjonal ledersamling for hjelpekorps: Gardermoen. Mer info kommer.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "ae263397d006291f",
+      "dateIso": "2027-06-01",
+      "dateLabel": "2027-06-01",
+      "time": "18:30",
+      "type": "Interne møter",
+      "description": "FAGLEDERMØTE / AU: Avslutning og en fot i bakken før sommeren",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "da9237049660db5f",
+      "dateIso": "2027-06-01",
+      "dateLabel": "2027-06-01",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: Medlemmene holder kvelden - Kom med forslag til tema til Hege",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "f7af076dec5db94a",
+      "dateIso": "2027-06-08",
+      "dateLabel": "2027-06-08",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: Bli kjent med utstyr på depot - Hvor ligger hva osv.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "e3d0eff63ecda225",
+      "dateIso": "2027-06-15",
+      "dateLabel": "2027-06-15",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - ALLE (Mest AFØR): COREPULS og RETTS",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "6e5ecad32e19e40c",
+      "dateIso": "2027-06-15",
+      "dateLabel": "2027-06-15",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - Aspiranter / Nye / De som trenger refresh: DHLR TRENING",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "165bea5616bc508d",
+      "dateIso": "2027-06-22",
+      "dateLabel": "2027-06-22",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD: KOS PÅ, I OG VED VANNET. Vi håper på knallvær",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
