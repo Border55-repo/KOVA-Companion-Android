@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T00:00:46+01:00",
-  "checkedAt": "2026-12-22T23:55:52+01:00",
+  "updatedAt": "2026-12-23T00:01:03+01:00",
+  "checkedAt": "2026-12-23T00:01:03+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 77,
+  "eventCount": 76,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "d9e2dbac26c31c6a",
-      "dateIso": "2026-09-24",
-      "dateLabel": "2026-09-24",
-      "time": "18:00",
-      "type": "Øvelse",
-      "description": "Trening AFØR Regodkjenning :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "f467b1ddad6216c6",
       "dateIso": "2026-09-25",

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "28d50c78fd75998aea0af8e9",
+      "observedAt": "2026-12-23T00:01:07+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c872c8d4282f6d4d",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "18:00",
+        "type": "Interne kurs",
+        "description": "Grunnkursrekken 2026: Kvalifisert søk og redning (KSOR) - teori torsdag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "1129caa5c8ed56926e2c5b60",
       "observedAt": "2026-12-21T01:05:36+01:00",
       "organization": "TRKH",
@@ -734,5 +749,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T01:05:36+01:00"
+  "updatedAt": "2026-12-23T00:01:07+01:00"
 }

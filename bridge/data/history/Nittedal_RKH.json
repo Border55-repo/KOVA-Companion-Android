@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9563d0baf8efa4689d47220d",
+      "observedAt": "2026-12-23T00:01:03+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "d9e2dbac26c31c6a",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Trening AFØR Regodkjenning :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "8aaa153daf87a8b13ca1067d",
       "observedAt": "2026-12-22T00:00:46+01:00",
       "organization": "Nittedal RKH",
@@ -2165,5 +2180,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:00:46+01:00"
+  "updatedAt": "2026-12-23T00:01:03+01:00"
 }

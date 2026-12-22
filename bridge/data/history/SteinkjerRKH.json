@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a33040602c0929ce2ad9528b",
+      "observedAt": "2026-12-23T00:01:06+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "d92fc7e4ee767f3f",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "16:00",
+        "type": "Interne kurs",
+        "description": "Grunnkurs Psykososial Førstehjelp:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "87800d48ed1a0a64b7739702",
       "observedAt": "2026-12-20T00:12:43+01:00",
       "organization": "SteinkjerRKH",
@@ -959,5 +974,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:12:43+01:00"
+  "updatedAt": "2026-12-23T00:01:06+01:00"
 }
