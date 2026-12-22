@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0a65238acc07bdd7b092f9b0",
+      "observedAt": "2026-12-23T00:10:45+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "9dc4061a6d14b3c2",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Tauredningsgruppe: Kun for tauredningsgruppa RK-huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "039bd66055c66804d29f007c",
       "observedAt": "2026-12-22T03:54:22+01:00",
       "organization": "MORKH",
@@ -4448,5 +4463,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T03:54:22+01:00"
+  "updatedAt": "2026-12-23T00:10:45+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T00:15:50+01:00",
-  "checkedAt": "2026-12-22T23:51:10+01:00",
+  "updatedAt": "2026-12-23T00:10:48+01:00",
+  "checkedAt": "2026-12-23T00:10:48+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 120,
+  "eventCount": 119,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "144daff7cbc237f7",
-      "dateIso": "2026-09-24",
-      "dateLabel": "2026-09-24",
-      "time": "18:00",
-      "type": "Båtvakt",
-      "description": "Patrulje/trening, Nordhordland 66: Patrulje/trening, Nordhordland 66",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "77f294ee05bda99f",
       "dateIso": "2026-09-26",
