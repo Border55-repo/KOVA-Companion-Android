@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1fa6e46c2d89ffd75d1f4d38",
+      "observedAt": "2026-12-22T12:10:51+01:00",
+      "organization": "NesRKH",
+      "kind": "added",
+      "event": {
+        "id": "2bc15b033ffb5d73",
+        "dateIso": "2027-01-18",
+        "dateLabel": "2027-01-18",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Barnas ski leker/ nes ski og sykkel anlegg : Oppmøte lokalet 16.30, avreise 16.45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
+      "changeId": "c737c3487266063cf183378d",
+      "observedAt": "2026-12-22T12:10:51+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "d65537949c646c48",
+        "dateIso": "2026-09-19",
+        "dateLabel": "2026-09-19",
+        "time": "10:15",
+        "type": "Aktivitet",
+        "description": "Åpen dag på brannstasjonen: Oppmøte lokalet 10:15   Avreise lokalet 10.45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
+      "changeId": "6ef6a7a3910ac81bc4681ce0",
+      "observedAt": "2026-12-22T12:10:51+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2897ed1ae520f416",
+        "dateIso": "2026-09-20",
+        "dateLabel": "2026-09-20",
+        "time": "11:00",
+        "type": "Sanitetsvakt",
+        "description": "Vålerenga - Fredrikstad : Oppmøte lokalet: 11:00 - Avreise lokalet: 11:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
+      "changeId": "4bfcd184319d87a1f0a5b5fb",
+      "observedAt": "2026-12-22T12:10:51+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "619877fa780d3f22",
+        "dateIso": "2026-09-22",
+        "dateLabel": "2026-09-22",
+        "time": "19:00",
+        "type": "Aktivitet",
+        "description": "Korpskveld : FAKS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "400a52bd6ab27942639bd2d3",
       "observedAt": "2026-12-14T00:05:48+01:00",
       "organization": "NesRKH",
@@ -464,5 +524,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:05:48+01:00"
+  "updatedAt": "2026-12-22T12:10:51+01:00"
 }
