@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "807af65013d1c6fc40609a1b",
+      "observedAt": "2026-12-22T01:35:51+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "b20491444a2438da",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - Påmelding åpner når semesterplan er godkjent: Aspiranter: INTRODUKSJON TIL ALLE PLATTFORMENE VÅRE TA MED EGEN PC!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "07c4cda280a4e251a1bff4fd",
+      "observedAt": "2026-12-22T01:35:51+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "a63182ee15d8e00b",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - Påmelding åpner når semesterplanen er godkjent.: Operative & aspiranter påmeldt K kurs vår 2027: PASIENTUNDERSØKELSE - VI ØVER",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "795a6716a44e0476aa474018",
       "observedAt": "2026-12-21T20:55:45+01:00",
       "organization": "MORKH",
@@ -3566,5 +3596,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T20:55:45+01:00"
+  "updatedAt": "2026-12-22T01:35:51+01:00"
 }
