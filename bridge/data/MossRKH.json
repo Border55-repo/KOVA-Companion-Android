@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T10:35:54+01:00",
-  "checkedAt": "2026-12-22T21:10:52+01:00",
+  "updatedAt": "2026-12-22T21:30:54+01:00",
+  "checkedAt": "2026-12-22T21:30:54+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
-  "eventCount": 67,
+  "eventCount": 68,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "changed": 2
+    "changed": 0
   },
   "events": [
     {
@@ -339,6 +339,15 @@
       "time": "18:00",
       "type": "Korpskveld",
       "description": "Korpskvelder: Juleavslutning/ grøtfest",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+    },
+    {
+      "id": "e22c337a6a0c4b0d",
+      "dateIso": "2026-12-22",
+      "dateLabel": "2026-12-22",
+      "time": "10:00",
+      "type": "Ambulansevakt",
+      "description": "Ambulansekjøring: Julekjøring Ambulanse",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
