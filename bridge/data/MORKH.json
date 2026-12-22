@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T03:15:50+01:00",
-  "checkedAt": "2026-12-22T03:15:50+01:00",
+  "updatedAt": "2026-12-22T03:35:47+01:00",
+  "checkedAt": "2026-12-22T03:35:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 139,
+  "eventCount": 154,
   "changes": {
-    "added": 7,
+    "added": 15,
     "removed": 0,
     "changed": 0
   },
@@ -648,6 +648,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "22a8f068ef41123e",
+      "dateIso": "2027-01-12",
+      "dateLabel": "2027-01-12",
+      "time": "16:00",
+      "type": "Aktivitet",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "2aa2e1bb526b99b1",
       "dateIso": "2027-01-12",
       "dateLabel": "2027-01-12",
@@ -663,6 +672,15 @@
       "time": "11:15",
       "type": "Aktivitet",
       "description": "Vintersamling - Alle i HJK Østfold: Vintersamling - Alle i HJK Østfold - oppmøte Rudskogen 12:00",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "265ef69ea9381605",
+      "dateIso": "2027-01-19",
+      "dateLabel": "2027-01-19",
+      "time": "00:00",
+      "type": "Aktivitet",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -690,6 +708,15 @@
       "time": "18:30",
       "type": "Aktivitet",
       "description": "VALGMØTE Hjelpekorpset: Husk at du må ha betalt medlemskap for å kunne stemme",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "e318cf7acbc1ef0b",
+      "dateIso": "2027-02-02",
+      "dateLabel": "2027-02-02",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -729,12 +756,30 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "d637c65d2c899911",
+      "dateIso": "2027-02-09",
+      "dateLabel": "2027-02-09",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "dc0cc34cde7a5b2a",
       "dateIso": "2027-02-09",
       "dateLabel": "2027-02-09",
       "time": "18:30",
       "type": "Korpskveld",
       "description": "KORPSKVELD - FOR ALLE: PSYKIATRI: TEMA KOMMER - Kristin (pluss mulig ekstern foreleser fra Skjellfoss)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "f067236d174878a3",
+      "dateIso": "2027-02-16",
+      "dateLabel": "2027-02-16",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -756,6 +801,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "b2cd5a042151061a",
+      "dateIso": "2027-02-23",
+      "dateLabel": "2027-02-23",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "dbb7e1f7dfb64341",
       "dateIso": "2027-02-23",
       "dateLabel": "2027-02-23",
@@ -771,6 +825,15 @@
       "time": "18:30",
       "type": "Eksterne kurs",
       "description": "Fagkveld AFØR: KUN FOR AFØR personell. Ta med 5.6. Sted vites ikke enda.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "b4c66dd01fbb4203",
+      "dateIso": "2027-03-02",
+      "dateLabel": "2027-03-02",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -816,6 +879,15 @@
       "time": "10:00",
       "type": "Interne kurs",
       "description": "KSAM Østfold: Telles ikke som påmelding (dette må gjøres via link som man finner i ukebrevet fra distriktet)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "d66b736fdac1d53c",
+      "dateIso": "2027-03-16",
+      "dateLabel": "2027-03-16",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -900,6 +972,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "adb57c1c0f5e81d4",
+      "dateIso": "2027-03-30",
+      "dateLabel": "2027-03-30",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "45259663f0de7c63",
       "dateIso": "2027-03-30",
       "dateLabel": "2027-03-30",
@@ -924,6 +1005,15 @@
       "time": "00:00",
       "type": "Øvelse",
       "description": "PLIVO 2027: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "338f72a4390f617d",
+      "dateIso": "2027-04-06",
+      "dateLabel": "2027-04-06",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -1008,6 +1098,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "ab7f95967be1a8fd",
+      "dateIso": "2027-04-20",
+      "dateLabel": "2027-04-20",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "83826dedfddcd756",
       "dateIso": "2027-04-20",
       "dateLabel": "2027-04-20",
@@ -1080,6 +1179,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "0d2ef7f91dc2ddfb",
+      "dateIso": "2027-05-04",
+      "dateLabel": "2027-05-04",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "71f77987a72d8266",
       "dateIso": "2027-05-04",
       "dateLabel": "2027-05-04",
@@ -1098,6 +1206,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "ab14e8f179416539",
+      "dateIso": "2027-05-11",
+      "dateLabel": "2027-05-11",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "5c7fccd7bafdb7b1",
       "dateIso": "2027-05-11",
       "dateLabel": "2027-05-11",
@@ -1113,6 +1230,15 @@
       "time": "15:00",
       "type": "Aktivitet",
       "description": "17 mai! BORGERTOGET!: Kom med kule innslag så vi får vist frem MORK",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "2bf072e6036f5d61",
+      "dateIso": "2027-05-18",
+      "dateLabel": "2027-05-18",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -1140,6 +1266,15 @@
       "time": "00:00",
       "type": "Aktivitet",
       "description": "DM og sommerfest: Halden. Mer info når vi får.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "aa929e983d3e59e6",
+      "dateIso": "2027-05-25",
+      "dateLabel": "2027-05-25",
+      "time": "00:00",
+      "type": "Korpskveld",
+      "description": "KAKEBAKER - Trenger vi to? Moss kommer:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
