@@ -2,6 +2,105 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "511e3e676b14eded982724ff",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "d938ec27d0d1f79a",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer. Råder alle til å stemme etter valgkomitéens instilling.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "eeceaa24ac29b578db28f192",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "dbb7e1f7dfb64341",
+        "dateIso": "2027-02-23",
+        "dateLabel": "2027-02-23",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "ØVELSE! - FOR ALLE (Fagledere er med på å holde øvelsen): OBS! Disse kveldene kan bli noe senere ferdig.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "050bc91223ef5e41f54662b4",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "ab022050f2b23c80",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:30",
+        "type": "Interne møter",
+        "description": "FAGLEDERMØTE:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "990435a4babb2855c42c09b7",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "e294c5d173178b94",
+        "dateIso": "2027-03-02",
+        "dateLabel": "2027-03-02",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "MEDLEMMENE - FOR ALLE: Noe opp mot KSAM",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "1ebbe12c7fbf42e23c37346c",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "3a23f2988cec0aba",
+        "dateIso": "2027-03-09",
+        "dateLabel": "2027-03-09",
+        "time": "17:15",
+        "type": "Øvelse",
+        "description": "ØVELSE I MOSS!!!! - FOR ALLE: Tider er tentative. Avreise med 5.1 (og evt 5.2) er senest kl 17:15 - Oppmøte korpshuset i Moss",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "a742c9f51b41ba1d018ab42a",
+      "observedAt": "2026-12-22T02:16:06+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "43abe5a0a5d2ca79",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "17:30",
+        "type": "Aktivitet",
+        "description": "SENT NYTTÅRSBORD. ALDERSGRENSE 18 ÅR!: Om det blir noe av er forutsatt at folk melder seg til rydding dagen etter. Vi er et lag!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "444d96fb645aa3b4",
+        "dateIso": "2027-02-20",
+        "dateLabel": "2027-02-20",
+        "time": "17:30",
+        "type": "Aktivitet",
+        "description": "SENT NYTTÅRSBORD.: Om det blir noe av er forutsatt at folk melder seg til rydding dagen etter. Vi er et lag!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "137167b1ea3539ba135c9263",
       "observedAt": "2026-12-22T01:55:50+01:00",
       "organization": "MORKH",
@@ -3686,5 +3785,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T01:55:50+01:00"
+  "updatedAt": "2026-12-22T02:16:06+01:00"
 }
