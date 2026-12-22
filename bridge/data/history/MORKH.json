@@ -2,6 +2,135 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "be55868acc4781a049885124",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "43a7ff9d167eaa70",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - ASPIRANTER: Bruk av samband - For aspiranter (og andre som føler de trenger en refresh)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "12357efd85738eed625e5bd9",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "9aea7f98bbe6eb52",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - Operative medlemmer: Utsjekk på kjøretøy og se over ambulansen (datoer og følg utsjekksliste)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "682eb1092dd57d3975132a18",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "bcfba9c5886cd673",
+        "dateIso": "2027-03-23",
+        "dateLabel": "2027-03-23",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "GOD PÅSKE!: Påskeferie",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "117a032a705a37b45c7f3351",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "45259663f0de7c63",
+        "dateIso": "2027-03-30",
+        "dateLabel": "2027-03-30",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - FOR ALLE: Hjerneslag og diabetes",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "868258416c411a27db8a9155",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "ebd73cb3136cafa1",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "18:30",
+        "type": "Interne møter",
+        "description": "FAGLEDERMØTE: KL må holde - OPL jobber",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "3fef853c153276f7f864bfa4",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "a12c8d8e537e46fc",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - MEDLEMMENE: Tema kommer - Kom med ønsker å meld det til Hege",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "3c6c80bd4234b13e2898cc6d",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "7ebf71a541ecda99",
+        "dateIso": "2027-04-13",
+        "dateLabel": "2027-04-13",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "RESERTIFISERING - De som trenger det: (Trenger markører – sensorer utpekes etter kravene fra Dråd)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "9cdd5d03ba45cc509b5b987d",
+      "observedAt": "2026-12-22T02:35:50+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "f815e651db4177f5",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - FOR ALLE: KSOR - Vi trener på kart, kompass og ser på FAKS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "6007d8356e023525",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD: KSOR - Vi trener på kart, kompass og ser på FAKS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "511e3e676b14eded982724ff",
       "observedAt": "2026-12-22T02:16:06+01:00",
       "organization": "MORKH",
@@ -3785,5 +3914,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T02:16:06+01:00"
+  "updatedAt": "2026-12-22T02:35:50+01:00"
 }

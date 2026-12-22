@@ -7,12 +7,12 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T02:16:06+01:00",
-  "checkedAt": "2026-12-22T02:16:06+01:00",
+  "updatedAt": "2026-12-22T02:35:50+01:00",
+  "checkedAt": "2026-12-22T02:35:50+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 117,
+  "eventCount": 124,
   "changes": {
-    "added": 5,
+    "added": 7,
     "removed": 0,
     "changed": 1
   },
@@ -738,12 +738,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "6007d8356e023525",
+      "id": "f815e651db4177f5",
       "dateIso": "2027-02-16",
       "dateLabel": "2027-02-16",
       "time": "18:30",
       "type": "Korpskveld",
-      "description": "KORPSKVELD: KSOR - Vi trener på kart, kompass og ser på FAKS",
+      "description": "KORPSKVELD - FOR ALLE: KSOR - Vi trener på kart, kompass og ser på FAKS",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
@@ -828,6 +828,24 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "43a7ff9d167eaa70",
+      "dateIso": "2027-03-16",
+      "dateLabel": "2027-03-16",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - ASPIRANTER: Bruk av samband - For aspiranter (og andre som føler de trenger en refresh)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "9aea7f98bbe6eb52",
+      "dateIso": "2027-03-16",
+      "dateLabel": "2027-03-16",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - Operative medlemmer: Utsjekk på kjøretøy og se over ambulansen (datoer og følg utsjekksliste)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "9782da9cdc4b1694",
       "dateIso": "2027-03-17",
       "dateLabel": "2027-03-17",
@@ -873,6 +891,24 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "bcfba9c5886cd673",
+      "dateIso": "2027-03-23",
+      "dateLabel": "2027-03-23",
+      "time": "00:00",
+      "type": "Aktivitet",
+      "description": "GOD PÅSKE!: Påskeferie",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "45259663f0de7c63",
+      "dateIso": "2027-03-30",
+      "dateLabel": "2027-03-30",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: Hjerneslag og diabetes",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "d65b00f0fbf85cd5",
       "dateIso": "2027-04-02",
       "dateLabel": "2027-04-02",
@@ -900,6 +936,24 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "ebd73cb3136cafa1",
+      "dateIso": "2027-04-06",
+      "dateLabel": "2027-04-06",
+      "time": "18:30",
+      "type": "Interne møter",
+      "description": "FAGLEDERMØTE: KL må holde - OPL jobber",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "a12c8d8e537e46fc",
+      "dateIso": "2027-04-06",
+      "dateLabel": "2027-04-06",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - MEDLEMMENE: Tema kommer - Kom med ønsker å meld det til Hege",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "e9ca390231ec3dd1",
       "dateIso": "2027-04-07",
       "dateLabel": "2027-04-07",
@@ -924,6 +978,15 @@
       "time": "00:00",
       "type": "Øvelse",
       "description": "PLIVO: Mer info kommer",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "7ebf71a541ecda99",
+      "dateIso": "2027-04-13",
+      "dateLabel": "2027-04-13",
+      "time": "18:00",
+      "type": "Aktivitet",
+      "description": "RESERTIFISERING - De som trenger det: (Trenger markører – sensorer utpekes etter kravene fra Dråd)",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
