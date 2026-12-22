@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-16T21:20:43+01:00",
-  "checkedAt": "2026-12-22T23:45:47+01:00",
+  "updatedAt": "2026-12-23T00:05:46+01:00",
+  "checkedAt": "2026-12-23T00:05:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 67,
+  "eventCount": 66,
   "changes": {
-    "added": 3,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "489c02a942b6c3c8",
-      "dateIso": "2026-09-24",
-      "dateLabel": "2026-09-24",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: ATV-teori: Terje lærer oss ATV-teori",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "dfdadb0792847064",
       "dateIso": "2026-09-26",

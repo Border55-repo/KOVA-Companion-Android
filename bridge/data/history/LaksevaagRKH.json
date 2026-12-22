@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "801311a4d40937ca70c45a66",
+      "observedAt": "2026-12-23T00:05:46+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "489c02a942b6c3c8",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: ATV-teori: Terje lærer oss ATV-teori",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "725e8612b370791596337742",
       "observedAt": "2026-12-16T21:20:43+01:00",
       "organization": "LaksevaagRKH",
@@ -1835,5 +1850,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T21:20:43+01:00"
+  "updatedAt": "2026-12-23T00:05:46+01:00"
 }
