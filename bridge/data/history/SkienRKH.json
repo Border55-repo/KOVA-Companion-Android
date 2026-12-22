@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "620032a4edf35a6b160aed72",
+      "observedAt": "2026-12-22T12:35:52+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "f5624bb44e9b777a",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "11:00",
+        "type": "Sanitetsvakt",
+        "description": "Nyttårsløpet 2026:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "522510b8f0d4fa35a33eb020",
       "observedAt": "2026-12-20T00:10:50+01:00",
       "organization": "SkienRKH",
@@ -1391,5 +1406,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T00:10:50+01:00"
+  "updatedAt": "2026-12-22T12:35:52+01:00"
 }

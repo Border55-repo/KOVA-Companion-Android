@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-20T00:10:50+01:00",
-  "checkedAt": "2026-12-22T12:15:50+01:00",
+  "updatedAt": "2026-12-22T12:35:52+01:00",
+  "checkedAt": "2026-12-22T12:35:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH",
-  "eventCount": 66,
+  "eventCount": 65,
   "changes": {
     "added": 0,
     "removed": 1,
@@ -276,15 +276,6 @@
       "time": "09:00",
       "type": "Aktivitet",
       "description": "Juleaksjon:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
-    },
-    {
-      "id": "f5624bb44e9b777a",
-      "dateIso": "2026-12-31",
-      "dateLabel": "2026-12-31",
-      "time": "11:00",
-      "type": "Sanitetsvakt",
-      "description": "Nyttårsløpet 2026:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
     },
     {
