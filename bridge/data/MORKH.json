@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T02:35:50+01:00",
-  "checkedAt": "2026-12-22T02:35:50+01:00",
+  "updatedAt": "2026-12-22T02:55:52+01:00",
+  "checkedAt": "2026-12-22T02:55:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 124,
+  "eventCount": 132,
   "changes": {
-    "added": 7,
+    "added": 8,
     "removed": 0,
-    "changed": 1
+    "changed": 0
   },
   "events": [
     {
@@ -1017,6 +1017,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "c740765fabac4b97",
+      "dateIso": "2027-04-20",
+      "dateLabel": "2027-04-20",
+      "time": "18:30",
+      "type": "Øvelse",
+      "description": "KORPSKVELD - ØVELSE - FOR ALLE: Klær etter vær.  Merk at øvelseskvelden kan bli noe senere ferdig enn vanlig.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "c7d79ae67e019ec8",
       "dateIso": "2027-04-22",
       "dateLabel": "2027-04-22",
@@ -1044,6 +1053,15 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "0767b9dd2ef0e9ea",
+      "dateIso": "2027-04-27",
+      "dateLabel": "2027-04-27",
+      "time": "17:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: VI SKAL TIL MOSS! Idrettskade. Røde Korshuset Moss. Bruk 5.1 (evt 5.2 om behov) Avreise senest 17:30",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "e8eb284c869810dd",
       "dateIso": "2027-04-28",
       "dateLabel": "2027-04-28",
@@ -1062,6 +1080,51 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
+      "id": "71f77987a72d8266",
+      "dateIso": "2027-05-04",
+      "dateLabel": "2027-05-04",
+      "time": "18:30",
+      "type": "Interne møter",
+      "description": "FAGLEDERMØTE:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "874e5018649f0f6e",
+      "dateIso": "2027-05-04",
+      "dateLabel": "2027-05-04",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - Medlemmene: Tema kommer - Meld inn forslag/ønske til Hege",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "5c7fccd7bafdb7b1",
+      "dateIso": "2027-05-11",
+      "dateLabel": "2027-05-11",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: RINGLØYPE - klær etter vær",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "588f9bb6094348e9",
+      "dateIso": "2027-05-17",
+      "dateLabel": "2027-05-17",
+      "time": "15:00",
+      "type": "Aktivitet",
+      "description": "17 mai! BORGERTOGET!: Kom med kule innslag så vi får vist frem MORK",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "2fb565c8d0c2ea6c",
+      "dateIso": "2027-05-18",
+      "dateLabel": "2027-05-18",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "KORPSKVELD - FOR ALLE: Beredskap - Er vi forberedt om det utenkelige skjer? Hvem har ansvar for hva?",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
       "id": "00384ce63c768253",
       "dateIso": "2027-05-20",
       "dateLabel": "2027-05-20",
@@ -1077,6 +1140,15 @@
       "time": "00:00",
       "type": "Aktivitet",
       "description": "DM og sommerfest: Halden. Mer info når vi får.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "9a4040f6e42a1316",
+      "dateIso": "2027-05-25",
+      "dateLabel": "2027-05-25",
+      "time": "18:30",
+      "type": "Øvelse",
+      "description": "ØVELSE - FOR ALLE: MOSS KOMMER Å ØVER MED OSS!",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {

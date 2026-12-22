@@ -2,6 +2,126 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b2368cc9297cd8af6dcf4dff",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "c740765fabac4b97",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "KORPSKVELD - ØVELSE - FOR ALLE: Klær etter vær.  Merk at øvelseskvelden kan bli noe senere ferdig enn vanlig.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "7ebef3fbed8366697b45c215",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "0767b9dd2ef0e9ea",
+        "dateIso": "2027-04-27",
+        "dateLabel": "2027-04-27",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - FOR ALLE: VI SKAL TIL MOSS! Idrettskade. Røde Korshuset Moss. Bruk 5.1 (evt 5.2 om behov) Avreise senest 17:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "ec4c78735fd4a4e7b618d2e2",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "71f77987a72d8266",
+        "dateIso": "2027-05-04",
+        "dateLabel": "2027-05-04",
+        "time": "18:30",
+        "type": "Interne møter",
+        "description": "FAGLEDERMØTE:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "ced62c1482204aa09a9b3ae3",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "874e5018649f0f6e",
+        "dateIso": "2027-05-04",
+        "dateLabel": "2027-05-04",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - Medlemmene: Tema kommer - Meld inn forslag/ønske til Hege",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "0676e20420f272ea8404ef09",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "5c7fccd7bafdb7b1",
+        "dateIso": "2027-05-11",
+        "dateLabel": "2027-05-11",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - FOR ALLE: RINGLØYPE - klær etter vær",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "ed7927bdcf685c5158ce9b1b",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "588f9bb6094348e9",
+        "dateIso": "2027-05-17",
+        "dateLabel": "2027-05-17",
+        "time": "15:00",
+        "type": "Aktivitet",
+        "description": "17 mai! BORGERTOGET!: Kom med kule innslag så vi får vist frem MORK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "8e61f1ba96a9ae06ff9ffe4c",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "2fb565c8d0c2ea6c",
+        "dateIso": "2027-05-18",
+        "dateLabel": "2027-05-18",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - FOR ALLE: Beredskap - Er vi forberedt om det utenkelige skjer? Hvem har ansvar for hva?",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "795622b34b11090db9c10e97",
+      "observedAt": "2026-12-22T02:55:52+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "9a4040f6e42a1316",
+        "dateIso": "2027-05-25",
+        "dateLabel": "2027-05-25",
+        "time": "18:30",
+        "type": "Øvelse",
+        "description": "ØVELSE - FOR ALLE: MOSS KOMMER Å ØVER MED OSS!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "be55868acc4781a049885124",
       "observedAt": "2026-12-22T02:35:50+01:00",
       "organization": "MORKH",
@@ -3914,5 +4034,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T02:35:50+01:00"
+  "updatedAt": "2026-12-22T02:55:52+01:00"
 }
