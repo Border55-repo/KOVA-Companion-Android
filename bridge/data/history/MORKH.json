@@ -2,6 +2,90 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "039bd66055c66804d29f007c",
+      "observedAt": "2026-12-22T03:54:22+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "ebf64100b6d218cb",
+        "dateIso": "2027-06-01",
+        "dateLabel": "2027-06-01",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "KAKEBAKER:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "fb85caf374fc9e29279841ae",
+      "observedAt": "2026-12-22T03:54:22+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "cade524d73eafc87",
+        "dateIso": "2027-06-08",
+        "dateLabel": "2027-06-08",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "KAKEBAKER:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "519db77908319eb70e1cfd79",
+      "observedAt": "2026-12-22T03:54:22+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "c3cb73eab66d4cd2",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "KAKEBAKER:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "c44c1f38f97c301c9aae7d15",
+      "observedAt": "2026-12-22T03:54:22+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "956c6354ccfb5d5c",
+        "dateIso": "2027-06-22",
+        "dateLabel": "2027-06-22",
+        "time": "00:00",
+        "type": "Korpskveld",
+        "description": "KAKEBAKER - Her trenger vi to! Så koser vi oss ved vannet :):",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "2f531758a7cd6436b2a17134",
+      "observedAt": "2026-12-22T03:54:22+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "070e414c7ff611b8",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "00:00",
+        "type": "Aktivitet",
+        "description": "KAKEBAKER:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "22a8f068ef41123e",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "16:00",
+        "type": "Aktivitet",
+        "description": "KAKEBAKER:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "d6015b10eab83712b6f99a0d",
       "observedAt": "2026-12-22T03:35:47+01:00",
       "organization": "MORKH",
@@ -4364,5 +4448,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T03:35:47+01:00"
+  "updatedAt": "2026-12-22T03:54:22+01:00"
 }
