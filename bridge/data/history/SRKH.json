@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ab08c114fbfeba964f598aca",
+      "observedAt": "2026-12-23T00:16:04+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e2af65e923a17fd8",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Hvordan går vi fram hos pasienter med demens? Else har ansvar",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "a28f399247cd1fa8bc68f258",
       "observedAt": "2026-12-22T00:00:59+01:00",
       "organization": "SRKH",
@@ -1256,5 +1271,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:00:59+01:00"
+  "updatedAt": "2026-12-23T00:16:04+01:00"
 }

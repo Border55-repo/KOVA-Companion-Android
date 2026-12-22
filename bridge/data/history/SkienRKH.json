@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d7c9900f87666cea4526df57",
+      "observedAt": "2026-12-23T00:16:06+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "134a7a1fb6463e3d",
+        "dateIso": "2026-09-24",
+        "dateLabel": "2026-09-24",
+        "time": "17:15",
+        "type": "Sanitetsvakt",
+        "description": "Klosterskogen Travbane:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "620032a4edf35a6b160aed72",
       "observedAt": "2026-12-22T12:35:52+01:00",
       "organization": "SkienRKH",
@@ -1406,5 +1421,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T12:35:52+01:00"
+  "updatedAt": "2026-12-23T00:16:06+01:00"
 }
