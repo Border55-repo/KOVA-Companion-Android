@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T21:30:54+01:00",
-  "checkedAt": "2026-12-23T19:10:48+01:00",
+  "updatedAt": "2026-12-23T19:30:53+01:00",
+  "checkedAt": "2026-12-23T19:30:53+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH",
-  "eventCount": 68,
+  "eventCount": 67,
   "changes": {
-    "added": 1,
-    "removed": 0,
+    "added": 0,
+    "removed": 1,
     "changed": 0
   },
   "events": [
@@ -348,15 +348,6 @@
       "time": "10:00",
       "type": "Ambulansevakt",
       "description": "Ambulansekjøring: Julekjøring Ambulanse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
-    },
-    {
-      "id": "b6ceb2245dc3a67e",
-      "dateIso": "2026-12-30",
-      "dateLabel": "2026-12-30",
-      "time": "18:00",
-      "type": "Øvelse",
-      "description": "Bassengtrening: Bassengtrening",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
     },
     {
