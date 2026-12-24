@@ -7,34 +7,16 @@
     "category": "annet"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T00:15:55+01:00",
-  "checkedAt": "2026-12-23T22:26:01+01:00",
+  "updatedAt": "2026-12-24T21:33:55+01:00",
+  "checkedAt": "2026-12-24T21:33:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK",
-  "eventCount": 15,
+  "eventCount": 13,
   "changes": {
     "added": 0,
-    "removed": 5,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "ef09c96387ff5684",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "07:15",
-      "type": "Sanitetsvakt",
-      "description": "STOLTZEN OPP: STOLTZEN OPP",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
-    {
-      "id": "59554853ed1e4994",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "12:30",
-      "type": "Sanitetsvakt",
-      "description": "STOLTZEN OPP: Stoltzen Opp",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
-    },
     {
       "id": "1a77b9d8c4be2196",
       "dateIso": "2026-09-26",

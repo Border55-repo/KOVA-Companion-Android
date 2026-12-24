@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3517027377a5451761900ef6",
+      "observedAt": "2026-12-24T21:33:49+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e2a48d01144f8a9e",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "00:00",
+        "type": "Eksterne kurs",
+        "description": "Kurs: Videregående Førstehjelp (bruk 9seter): Helg 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "d0381df54c6c7e52c22806a4",
       "observedAt": "2026-12-21T00:23:28+01:00",
       "organization": "HaldenRKH",
@@ -3377,5 +3392,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:23:28+01:00"
+  "updatedAt": "2026-12-24T21:33:49+01:00"
 }
