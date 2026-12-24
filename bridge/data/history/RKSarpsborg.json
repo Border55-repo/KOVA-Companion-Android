@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6bb7081f37c0c7e809949d05",
+      "observedAt": "2026-12-24T08:31:41+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "76d285ed71d30ef1",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "08:00",
+        "type": "Eksterne kurs",
+        "description": "Videregående førstehjelp (VFØR) Østfold 2026: Påmeldingsfrist 31.07.26 - mer info kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "6f77a37c311e1ee95f277337",
       "observedAt": "2026-12-21T00:23:24+01:00",
       "organization": "RKSarpsborg",
@@ -1604,5 +1619,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:23:24+01:00"
+  "updatedAt": "2026-12-24T08:31:41+01:00"
 }

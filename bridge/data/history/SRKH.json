@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "46cbcca473c176dd2e13a4a3",
+      "observedAt": "2026-12-24T08:31:43+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "73067b29367ee187",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "18:00",
+        "type": "Eksterne kurs",
+        "description": "TRØKK: For påmelding kontakt ledelse, for både asprianter og godkjente",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "ab08c114fbfeba964f598aca",
       "observedAt": "2026-12-23T00:16:04+01:00",
       "organization": "SRKH",
@@ -1271,5 +1286,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:16:04+01:00"
+  "updatedAt": "2026-12-24T08:31:43+01:00"
 }

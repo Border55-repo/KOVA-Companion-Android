@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-23T00:16:04+01:00",
-  "checkedAt": "2026-12-23T22:15:58+01:00",
+  "updatedAt": "2026-12-24T08:31:43+01:00",
+  "checkedAt": "2026-12-24T08:31:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH",
-  "eventCount": 38,
+  "eventCount": 37,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "73067b29367ee187",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "18:00",
-      "type": "Eksterne kurs",
-      "description": "TRØKK: For påmelding kontakt ledelse, for både asprianter og godkjente",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
-    },
     {
       "id": "90730394a29a048d",
       "dateIso": "2026-09-26",

@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-19T13:05:47+01:00",
-  "checkedAt": "2026-12-23T22:20:44+01:00",
+  "updatedAt": "2026-12-24T08:31:46+01:00",
+  "checkedAt": "2026-12-24T08:31:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 79,
+  "eventCount": 76,
   "changes": {
     "added": 0,
-    "removed": 0,
-    "changed": 1
+    "removed": 3,
+    "changed": 0
   },
   "events": [
-    {
-      "id": "c0a4284c27e9a5a2",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "07:15",
-      "type": "Sanitetsvakt",
-      "description": "Stoltzen opp Varegg: stoltzen opp varegg fredag dag",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "005c5f39ecec26c4",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "12:30",
-      "type": "Sanitetsvakt",
-      "description": "Stoltzen opp Varegg: Stoltzen opp varegg fredag kveld",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "a00133102cc884a9",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "21:30",
-      "type": "Sanitetsvakt",
-      "description": "NHH Konsert og kjellerfest: NHH Konsert og kjellerfest",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "23090744eb3a6cf9",
       "dateIso": "2026-09-26",
