@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dd784aae4dcda28d1e773602",
+      "observedAt": "2026-12-24T16:02:47+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1321b3e5b33a6618",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "20:00",
+        "type": "Sanitetsvakt",
+        "description": "Oktoberfest:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "9697040e49f11f57d2f4235e",
       "observedAt": "2026-12-22T00:01:02+01:00",
       "organization": "BrandbuRKH",
@@ -479,5 +494,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:01:02+01:00"
+  "updatedAt": "2026-12-24T16:02:47+01:00"
 }

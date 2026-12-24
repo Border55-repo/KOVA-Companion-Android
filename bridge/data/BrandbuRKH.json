@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T00:01:02+01:00",
-  "checkedAt": "2026-12-23T22:26:02+01:00",
+  "updatedAt": "2026-12-24T16:02:47+01:00",
+  "checkedAt": "2026-12-24T16:02:47+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH",
-  "eventCount": 22,
+  "eventCount": 21,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1321b3e5b33a6618",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "20:00",
-      "type": "Sanitetsvakt",
-      "description": "Oktoberfest:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
-    },
     {
       "id": "4748cb4616e48b6b",
       "dateIso": "2026-09-26",
