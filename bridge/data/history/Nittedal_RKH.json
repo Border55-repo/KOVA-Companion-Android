@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2bc27557659f0f80fbf74d85",
+      "observedAt": "2026-12-24T02:22:16+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "f467b1ddad6216c6",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "17:30",
+        "type": "Eksterne kurs",
+        "description": "Kurs: Videregående Førstehjelp: VFØR Østfold 2026, Sarpsborg RKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "9563d0baf8efa4689d47220d",
       "observedAt": "2026-12-23T00:01:03+01:00",
       "organization": "Nittedal RKH",
@@ -2180,5 +2195,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:01:03+01:00"
+  "updatedAt": "2026-12-24T02:22:16+01:00"
 }

@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-23T00:10:45+01:00",
-  "checkedAt": "2026-12-23T22:10:48+01:00",
+  "updatedAt": "2026-12-24T02:22:20+01:00",
+  "checkedAt": "2026-12-24T02:22:20+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 157,
+  "eventCount": 155,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "766c903eaf364273",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "17:15",
-      "type": "Sanitetsvakt",
-      "description": "TRAVVAKT: Lag 3",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "e1745f1b56f80cda",
-      "dateIso": "2026-09-25",
-      "dateLabel": "2026-09-25",
-      "time": "17:30",
-      "type": "Sanitetsvakt",
-      "description": "Travvvakt :  Oppmøte RK huset 17:30 første løp 18:05 siste løp ca  21:25",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "284b722b15427d1e",
       "dateIso": "2026-09-29",

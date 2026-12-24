@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4941fb052330d1c590d2ac5a",
+      "observedAt": "2026-12-24T02:22:20+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "766c903eaf364273",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "17:15",
+        "type": "Sanitetsvakt",
+        "description": "TRAVVAKT: Lag 3",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "6a697a3013439d7c1288eada",
+      "observedAt": "2026-12-24T02:22:20+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "e1745f1b56f80cda",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "17:30",
+        "type": "Sanitetsvakt",
+        "description": "Travvvakt :  Oppmøte RK huset 17:30 første løp 18:05 siste løp ca  21:25",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "0a65238acc07bdd7b092f9b0",
       "observedAt": "2026-12-23T00:10:45+01:00",
       "organization": "MORKH",
@@ -4463,5 +4493,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:10:45+01:00"
+  "updatedAt": "2026-12-24T02:22:20+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "82c51d2efc85dc8995f69abb",
+      "observedAt": "2026-12-24T02:22:23+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "56df072ceeb42b5c",
+        "dateIso": "2026-09-25",
+        "dateLabel": "2026-09-25",
+        "time": "17:30",
+        "type": "Eksterne kurs",
+        "description": "Videregående Førstehjelp: Helg 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "5f487fbbe31f8a98664bdb57",
       "observedAt": "2026-12-23T19:30:53+01:00",
       "organization": "MossRKH",
@@ -1862,5 +1877,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T19:30:53+01:00"
+  "updatedAt": "2026-12-24T02:22:23+01:00"
 }
