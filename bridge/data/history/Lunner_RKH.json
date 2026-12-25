@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "db8f9331b46f14b938893b2e",
+      "observedAt": "2026-12-25T21:01:38+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "80ae4b9d21013ef4",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "06:00",
+        "type": "Øvelse",
+        "description": "Øvelse Rosten:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "039639153f517b0cfdd5537f",
       "observedAt": "2026-12-22T00:10:59+01:00",
       "organization": "Lunner RKH",
@@ -1376,5 +1391,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:10:59+01:00"
+  "updatedAt": "2026-12-25T21:01:38+01:00"
 }

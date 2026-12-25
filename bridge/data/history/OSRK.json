@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "086d38080002b5e0405609d4",
+      "observedAt": "2026-12-25T21:01:38+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "1a77b9d8c4be2196",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "07:15",
+        "type": "Sanitetsvakt",
+        "description": "Stoltzen OPP: Stoltzen OPP",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
+      "changeId": "a38755be0aa0a77bf73afb0a",
+      "observedAt": "2026-12-25T21:01:38+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "b00e9086a2712a65",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "12:30",
+        "type": "Sanitetsvakt",
+        "description": "Stoltzen OPP:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "2066010a4cdecd816cab48d6",
       "observedAt": "2026-12-24T21:33:55+01:00",
       "organization": "OSRK",
@@ -536,5 +566,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T21:33:55+01:00"
+  "updatedAt": "2026-12-25T21:01:38+01:00"
 }

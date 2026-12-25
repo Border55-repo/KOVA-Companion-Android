@@ -7,70 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-23T00:05:46+01:00",
-  "checkedAt": "2026-12-24T21:33:52+01:00",
+  "updatedAt": "2026-12-25T21:01:30+01:00",
+  "checkedAt": "2026-12-25T21:01:30+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 66,
+  "eventCount": 60,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 6,
     "changed": 0
   },
   "events": [
-    {
-      "id": "dfdadb0792847064",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "TRØKK: Førstehjelp ved selvmordsfare",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "1930e79a439e78eb",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "TRØKK: Grunnkurs beredskap",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "5ef5b1e602ca9ade",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Eksterne kurs",
-      "description": "TRØKK: Videregående psykososial førstehjelp",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "866dd9762e448de6",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "12:00",
-      "type": "Sanitetsvakt",
-      "description": "Sanitetsvakt: Verdens Hjertedag: Lagunen. Samarbeid med Fana RKH. Kjekt om flere blir med!",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "c333dc95751a11b2",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "13:00",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT: Rosa-sløyfe løp: Dagsturhytten i Siglingavatnet Friluftspark",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "7541db9816481a01",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "14:00",
-      "type": "Eksterne kurs",
-      "description": "TRØKK: Prinsippene i praksis",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "884522c7e65c60f5",
       "dateIso": "2026-09-27",
