@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6718a1c672563ba823a403fc",
+      "observedAt": "2026-12-25T01:38:43+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "changed",
+      "event": {
+        "id": "360a0595fb8d1b34",
+        "dateIso": "2026-12-27",
+        "dateLabel": "2026-12-27",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": " Juleenduro: Tid er oppmøte på huset -avlyst",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      },
+      "oldEvent": {
+        "id": "4f8673dbd9dbcd9b",
+        "dateIso": "2026-12-27",
+        "dateLabel": "2026-12-27",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": " Juleenduro: Tid er oppmøte på huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
+      "changeId": "86fb22ac0ec36f7066f10fb4",
+      "observedAt": "2026-12-25T01:38:43+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "01c6531ce4178c64",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "08:30",
+        "type": "Sanitetsvakt",
+        "description": "Grenlandsløpet: Tid er oppmøte på huset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "aacd1fe89eae0df0286b0b17",
       "observedAt": "2026-12-22T00:15:53+01:00",
       "organization": "PorsgrunnRKH",
@@ -797,5 +836,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:15:53+01:00"
+  "updatedAt": "2026-12-25T01:38:43+01:00"
 }

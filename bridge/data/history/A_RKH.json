@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "83129a434542963fee752b31",
+      "observedAt": "2026-12-25T01:38:46+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "be756802cf402692",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "08:00",
+        "type": "Sanitetsvakt",
+        "description": "Turnkonkuranse: Teamgym turnkonkurranse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "6b1541cf6b9a55a52e9ec6fb",
+      "observedAt": "2026-12-25T01:38:46+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "73a65b6e65d87d01",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "JKA cup, karate: Åsane Karateklubb",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "aaea417d39a291c7ec23e7a8",
+      "observedAt": "2026-12-25T01:38:46+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6943ae6a6181dc53",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Turnkonkuranse: Teamgym turnkonkurranse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "f1d5e611083992cc3e408265",
       "observedAt": "2026-12-18T00:01:11+01:00",
       "organization": "AÅRKH",
@@ -272,5 +317,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:01:11+01:00"
+  "updatedAt": "2026-12-25T01:38:46+01:00"
 }

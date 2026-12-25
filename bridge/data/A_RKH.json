@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-18T00:01:11+01:00",
-  "checkedAt": "2026-12-24T08:31:46+01:00",
+  "updatedAt": "2026-12-25T01:38:46+01:00",
+  "checkedAt": "2026-12-25T01:38:46+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH",
-  "eventCount": 10,
+  "eventCount": 7,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "be756802cf402692",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "08:00",
-      "type": "Sanitetsvakt",
-      "description": "Turnkonkuranse: Teamgym turnkonkurranse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
-    {
-      "id": "73a65b6e65d87d01",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Sanitetsvakt",
-      "description": "JKA cup, karate: Åsane Karateklubb",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
-    {
-      "id": "6943ae6a6181dc53",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "14:00",
-      "type": "Sanitetsvakt",
-      "description": "Turnkonkuranse: Teamgym turnkonkurranse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
-    },
     {
       "id": "32dc378d921115ad",
       "dateIso": "2026-10-02",

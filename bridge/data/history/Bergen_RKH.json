@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "edfb0e9a93252265ad9dd340",
+      "observedAt": "2026-12-25T01:38:48+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "23090744eb3a6cf9",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "07:15",
+        "type": "Sanitetsvakt",
+        "description": "Stoltzen opp Varegg: Stoltzen opp Lørdag dag",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "50eb1b1100d8ad39e2a5bcfe",
+      "observedAt": "2026-12-25T01:38:48+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "749548bf6c7f8f01",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "09:15",
+        "type": "Sanitetsvakt",
+        "description": "Teknas Veldedighetsløp: Teknas Veldedighetsløp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "519cda00588544f375e376aa",
+      "observedAt": "2026-12-25T01:38:48+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "ea66528908f38869",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "12:30",
+        "type": "Sanitetsvakt",
+        "description": "Stoltzen opp Varegg: Stoltzen opp lørdag kveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "eb79e418c48ad5ce5e8d7e80",
+      "observedAt": "2026-12-25T01:38:48+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "b338badc7bfb2bc8",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "20:30",
+        "type": "Sanitetsvakt",
+        "description": "NHH Konsert og kjellerfest: NHH Kjellerfest",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "4bf549675d74d90824e36eb4",
       "observedAt": "2026-12-24T08:31:46+01:00",
       "organization": "Bergen RKH",
@@ -2855,5 +2915,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T08:31:46+01:00"
+  "updatedAt": "2026-12-25T01:38:48+01:00"
 }

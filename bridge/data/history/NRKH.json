@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c0ac78827b41836b301c7fbd",
+      "observedAt": "2026-12-25T01:38:38+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "77f294ee05bda99f",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "09:00",
+        "type": "Profilering",
+        "description": "Landbruksdagane på Austrheim: Landbruksdagane Austrheim",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "8f4c1acb50220530ebdf9087",
+      "observedAt": "2026-12-25T01:38:38+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "35e7ea49d40af933",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "12:00",
+        "type": "Båtvakt",
+        "description": "Patrulje/trening, Nordhordland 66: Patrulje/trening, Nordhordland 66",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "ce87e29093f94fc78a41358f",
+      "observedAt": "2026-12-25T01:38:38+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "379a82b36dd79b2c",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "20:00",
+        "type": "Sanitetsvakt",
+        "description": "Hordabø IL: Cover Me (Bruce Springsteen) - Hordabøhallen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "fc7f8aa0d9a2764d14a2e835",
       "observedAt": "2026-12-23T00:10:48+01:00",
       "organization": "NRKH",
@@ -1760,5 +1805,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:10:48+01:00"
+  "updatedAt": "2026-12-25T01:38:38+01:00"
 }

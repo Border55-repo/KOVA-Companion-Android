@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "840d00abd4c6c0d0123f0542",
+      "observedAt": "2026-12-25T01:38:33+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "a6b482997b2e0e3e",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "13:30",
+        "type": "Sanitetsvakt",
+        "description": "Fotballkamp VIF 2 - Bærum: Sanitetsvakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "2bc27557659f0f80fbf74d85",
       "observedAt": "2026-12-24T02:22:16+01:00",
       "organization": "Nittedal RKH",
@@ -2195,5 +2210,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T02:22:16+01:00"
+  "updatedAt": "2026-12-25T01:38:33+01:00"
 }
