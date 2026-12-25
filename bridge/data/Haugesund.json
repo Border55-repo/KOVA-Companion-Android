@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-21T20:46:10+01:00",
-  "checkedAt": "2026-12-24T08:31:39+01:00",
+  "updatedAt": "2026-12-25T07:56:30+01:00",
+  "checkedAt": "2026-12-25T07:56:30+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund",
-  "eventCount": 17,
+  "eventCount": 15,
   "changes": {
-    "added": 3,
-    "removed": 0,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "03d618715bee45e5",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "10:45",
-      "type": "Sanitetsvakt",
-      "description": "FKH damer - LSK Kvinner: Oppmøte på huset 10:45. Vaktstart 11:30. Kampstart 13:00.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
-    },
-    {
-      "id": "ef7b7de68dfb1996",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "Vard Haugesund - Fana: Oppmøte på huset 18:00, Vaktstart 18:30",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
-    },
     {
       "id": "867e9881cc704e27",
       "dateIso": "2026-09-30",

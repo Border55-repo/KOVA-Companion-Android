@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9ed51928f3336430109fd243",
+      "observedAt": "2026-12-25T07:56:39+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1994b9f058c19173",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "07:00",
+        "type": "Sanitetsvakt",
+        "description": "Grenlansløpet:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "d7c9900f87666cea4526df57",
       "observedAt": "2026-12-23T00:16:06+01:00",
       "organization": "SkienRKH",
@@ -1421,5 +1436,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:16:06+01:00"
+  "updatedAt": "2026-12-25T07:56:39+01:00"
 }

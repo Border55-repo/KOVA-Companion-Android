@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d5c8c97cafe72d36ead86ba9",
+      "observedAt": "2026-12-25T07:56:36+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "90730394a29a048d",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "13:00",
+        "type": "Sanitetsvakt",
+        "description": "Fotballvakt: Sotra - PorsGrenland",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "46cbcca473c176dd2e13a4a3",
       "observedAt": "2026-12-24T08:31:43+01:00",
       "organization": "SRKH",
@@ -1286,5 +1301,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T08:31:43+01:00"
+  "updatedAt": "2026-12-25T07:56:36+01:00"
 }
