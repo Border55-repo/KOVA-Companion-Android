@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-25T07:56:41+01:00",
+  "updatedAt": "2026-12-25T15:29:33+01:00",
   "organizationCount": 38,
   "helpCorpsCount": 34,
   "organizations": [
@@ -60,7 +60,7 @@
       "category": "hjelpekorps",
       "file": "B_rumRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T21:34:00+01:00",
+      "checkedAt": "2026-12-25T15:29:31+01:00",
       "eventCount": 95,
       "updatedAt": "2026-12-24T02:22:28+01:00"
     },
@@ -70,9 +70,9 @@
       "category": "hjelpekorps",
       "file": "B_SauheradRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T21:34:01+01:00",
-      "eventCount": 29,
-      "updatedAt": "2026-12-13T00:15:42+01:00"
+      "checkedAt": "2026-12-25T15:29:33+01:00",
+      "eventCount": 28,
+      "updatedAt": "2026-12-25T15:29:32+01:00"
     },
     {
       "name": "Eidsvoll og Hurdal Røde Kors Hjelpekorps",
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-25T07:56:29+01:00",
+      "checkedAt": "2026-12-25T15:29:18+01:00",
       "eventCount": 36,
       "updatedAt": "2026-12-21T00:23:15+01:00"
     },
@@ -90,9 +90,9 @@
       "category": "hjelpekorps",
       "file": "Fana_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:43+01:00",
-      "eventCount": 53,
-      "updatedAt": "2026-12-22T00:06:14+01:00"
+      "checkedAt": "2026-12-25T15:29:24+01:00",
+      "eventCount": 51,
+      "updatedAt": "2026-12-25T15:29:21+01:00"
     },
     {
       "name": "Halden Røde Kors Hjelpekorps",
@@ -200,7 +200,7 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-25T07:56:29+01:00",
+      "checkedAt": "2026-12-25T15:29:19+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-25T01:38:33+01:00"
     },
@@ -260,7 +260,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-25T07:56:29+01:00",
+      "checkedAt": "2026-12-25T15:29:19+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-22T00:00:47+01:00"
     },
@@ -300,9 +300,9 @@
       "category": "hjelpekorps",
       "file": "SteinkjerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:44+01:00",
-      "eventCount": 41,
-      "updatedAt": "2026-12-23T00:01:06+01:00"
+      "checkedAt": "2026-12-25T15:29:27+01:00",
+      "eventCount": 40,
+      "updatedAt": "2026-12-25T15:29:25+01:00"
     },
     {
       "name": "Tromsø Røde Kors Hjelpekorps",
@@ -310,9 +310,9 @@
       "category": "hjelpekorps",
       "file": "TRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:45+01:00",
-      "eventCount": 34,
-      "updatedAt": "2026-12-23T00:01:07+01:00"
+      "checkedAt": "2026-12-25T15:29:29+01:00",
+      "eventCount": 33,
+      "updatedAt": "2026-12-25T15:29:28+01:00"
     },
     {
       "name": "Ullensaker Røde Kors Hjelpekorps",
@@ -320,7 +320,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-25T07:56:30+01:00",
+      "checkedAt": "2026-12-25T15:29:20+01:00",
       "eventCount": 118,
       "updatedAt": "2026-12-22T00:00:50+01:00"
     },
@@ -330,7 +330,7 @@
       "category": "hjelpekorps",
       "file": "VenneslaRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:45+01:00",
+      "checkedAt": "2026-12-25T15:29:30+01:00",
       "eventCount": 40,
       "updatedAt": "2026-12-18T00:10:45+01:00"
     },
@@ -340,7 +340,7 @@
       "category": "hjelpekorps",
       "file": "V_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:46+01:00",
+      "checkedAt": "2026-12-25T15:29:31+01:00",
       "eventCount": 45,
       "updatedAt": "2026-12-21T01:05:39+01:00"
     },
@@ -350,7 +350,7 @@
       "category": "hjelpekorps",
       "file": "VossRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:45+01:00",
+      "checkedAt": "2026-12-25T15:29:30+01:00",
       "eventCount": 1,
       "updatedAt": "2026-12-11T00:01:27+01:00"
     },
@@ -390,7 +390,7 @@
       "category": "omsorg",
       "file": "StvRKO.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T16:02:44+01:00",
+      "checkedAt": "2026-12-25T15:29:27+01:00",
       "eventCount": 39,
       "updatedAt": "2026-12-21T01:05:35+01:00"
     }

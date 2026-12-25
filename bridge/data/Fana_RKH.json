@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T00:06:14+01:00",
-  "checkedAt": "2026-12-24T16:02:43+01:00",
+  "updatedAt": "2026-12-25T15:29:21+01:00",
+  "checkedAt": "2026-12-25T15:29:21+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 53,
+  "eventCount": 51,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "db378551dc3e61bf",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Eksterne møter",
-      "description": "Økonomi- og kasserersamling: Økonomi- og kasserersamling",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "3cfe43d0be87d0a7",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT - USF - KONSERT - LØRDAG 26.09.: SANITETSVAKT - USF - KONSERT - LØRDAG 26.09.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "db26b130c623024f",
       "dateIso": "2026-09-27",

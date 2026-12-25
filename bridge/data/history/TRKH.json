@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "767a0cc85b123f2d505f87bf",
+      "observedAt": "2026-12-25T15:29:28+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "2f281da0aea305b2",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "11:30",
+        "type": "Sanitetsvakt",
+        "description": "Rosa sløyfe-løpet Tromsø 2026: Rosa sløyfe-løpet Tromsø",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "28d50c78fd75998aea0af8e9",
       "observedAt": "2026-12-23T00:01:07+01:00",
       "organization": "TRKH",
@@ -749,5 +764,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:01:07+01:00"
+  "updatedAt": "2026-12-25T15:29:28+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-13T00:15:42+01:00",
-  "checkedAt": "2026-12-24T21:34:01+01:00",
+  "updatedAt": "2026-12-25T15:29:32+01:00",
+  "checkedAt": "2026-12-25T15:29:32+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH",
-  "eventCount": 29,
+  "eventCount": 28,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "e757a632e9217985",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "09:00",
-      "type": "Sanitetsvakt",
-      "description": "Rallebanen: Rallebanen",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH"
-    },
     {
       "id": "c15fd11898f9f207",
       "dateIso": "2026-09-27",

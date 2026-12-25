@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-23T00:01:07+01:00",
-  "checkedAt": "2026-12-24T16:02:45+01:00",
+  "updatedAt": "2026-12-25T15:29:28+01:00",
+  "checkedAt": "2026-12-25T15:29:28+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH",
-  "eventCount": 34,
+  "eventCount": 33,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "2f281da0aea305b2",
-      "dateIso": "2026-09-26",
-      "dateLabel": "2026-09-26",
-      "time": "11:30",
-      "type": "Sanitetsvakt",
-      "description": "Rosa sløyfe-løpet Tromsø 2026: Rosa sløyfe-løpet Tromsø",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
-    },
     {
       "id": "9fd50f3118882fe7",
       "dateIso": "2026-09-29",

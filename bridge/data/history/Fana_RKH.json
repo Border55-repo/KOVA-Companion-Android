@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "7d85ff288f078aad38f3ab00",
+      "observedAt": "2026-12-25T15:29:21+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "db378551dc3e61bf",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "09:00",
+        "type": "Eksterne møter",
+        "description": "Økonomi- og kasserersamling: Økonomi- og kasserersamling",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "6ba2afe5d35ec1ae03d48f52",
+      "observedAt": "2026-12-25T15:29:21+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "3cfe43d0be87d0a7",
+        "dateIso": "2026-09-26",
+        "dateLabel": "2026-09-26",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - USF - KONSERT - LØRDAG 26.09.: SANITETSVAKT - USF - KONSERT - LØRDAG 26.09.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "a6c8759daa4165e5df14fa10",
       "observedAt": "2026-12-22T00:06:14+01:00",
       "organization": "Fana RKH",
@@ -1550,5 +1580,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:06:14+01:00"
+  "updatedAt": "2026-12-25T15:29:21+01:00"
 }
