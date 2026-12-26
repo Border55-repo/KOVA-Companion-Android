@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4b790df8ef57e46dea551f32",
+      "observedAt": "2026-12-26T11:28:27+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ed75d202cacdddd8",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "18:30",
+        "type": "Sanitetsvakt",
+        "description": "Lysvandring Follo Museum: Lysvandring Follo Museum",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "9f9a7f25ddf4120a44764ebb",
       "observedAt": "2026-12-21T01:05:39+01:00",
       "organization": "VÅRKH",
@@ -1145,5 +1160,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T01:05:39+01:00"
+  "updatedAt": "2026-12-26T11:28:27+01:00"
 }

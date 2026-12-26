@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f95bd49afe4820fe61146150",
+      "observedAt": "2026-12-26T11:28:24+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6a87616e0ffbcd49",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "12:00",
+        "type": "Sanitetsvakt",
+        "description": "Steinkjer Skogmaraton: Steinkjer Skogmaraton, oppmøte RK huset 12:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "c20fd2679ee6d49e65159c5a",
       "observedAt": "2026-12-25T15:29:25+01:00",
       "organization": "SteinkjerRKH",
@@ -989,5 +1004,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T15:29:25+01:00"
+  "updatedAt": "2026-12-26T11:28:24+01:00"
 }

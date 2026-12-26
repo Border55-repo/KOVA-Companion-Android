@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cd2c4b414d56d4755d687873",
+      "observedAt": "2026-12-26T11:28:21+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "added",
+      "event": {
+        "id": "a84d392df5b3175f",
+        "dateIso": "2026-12-21",
+        "dateLabel": "2026-12-21",
+        "time": "17:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulanse på forespørsel :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "6567187da4b22cf4d84b26e8",
       "observedAt": "2026-12-22T00:00:50+01:00",
       "organization": "UllensakerRKH",
@@ -3005,5 +3020,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T00:00:50+01:00"
+  "updatedAt": "2026-12-26T11:28:21+01:00"
 }

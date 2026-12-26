@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d3593d3815ef420a771dc46f",
+      "observedAt": "2026-12-26T11:28:23+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "db26b130c623024f",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "09:00",
+        "type": "Eksterne kurs",
+        "description": "TRØKK-26 - DELTAKELSE PÅ KURS:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "7d85ff288f078aad38f3ab00",
       "observedAt": "2026-12-25T15:29:21+01:00",
       "organization": "Fana RKH",
@@ -1580,5 +1595,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T15:29:21+01:00"
+  "updatedAt": "2026-12-26T11:28:23+01:00"
 }
