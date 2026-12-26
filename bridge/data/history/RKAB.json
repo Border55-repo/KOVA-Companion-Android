@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "980b28b8aa9919664787cfd5",
+      "observedAt": "2026-12-26T04:26:53+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "81918ea72ba8bf9a",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "17:00",
+        "type": "Ambulansevakt",
+        "description": "Bergen Travpark 2026: V65",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "506149c94d9777cf22e61c72",
       "observedAt": "2026-12-25T07:56:33+01:00",
       "organization": "RKAB",
@@ -3503,5 +3518,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T07:56:33+01:00"
+  "updatedAt": "2026-12-26T04:26:53+01:00"
 }

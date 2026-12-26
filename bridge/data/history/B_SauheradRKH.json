@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0554605099093c449ac2bb82",
+      "observedAt": "2026-12-26T04:26:58+01:00",
+      "organization": "BøSauheradRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c15fd11898f9f207",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Rallebanen: Rallebanen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%B8SauheradRKH"
+      }
+    },
+    {
       "changeId": "baacdbbcc821fc7b603116a8",
       "observedAt": "2026-12-25T15:29:32+01:00",
       "organization": "BøSauheradRKH",
@@ -1067,5 +1082,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T15:29:32+01:00"
+  "updatedAt": "2026-12-26T04:26:58+01:00"
 }
