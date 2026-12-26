@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-24T02:22:20+01:00",
-  "checkedAt": "2026-12-26T00:51:08+01:00",
+  "updatedAt": "2026-12-26T21:21:51+01:00",
+  "checkedAt": "2026-12-26T21:21:51+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
   "eventCount": 155,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 1,
+    "removed": 1,
     "changed": 0
   },
   "events": [
@@ -711,15 +711,6 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {
-      "id": "d938ec27d0d1f79a",
-      "dateIso": "2027-02-04",
-      "dateLabel": "2027-02-04",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer. Råder alle til å stemme etter valgkomitéens instilling.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
       "id": "0cb81ab04f1b762d",
       "dateIso": "2027-02-05",
       "dateLabel": "2027-02-05",
@@ -825,6 +816,15 @@
       "time": "18:30",
       "type": "Korpskveld",
       "description": "MEDLEMMENE - FOR ALLE: Noe opp mot KSAM",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+    },
+    {
+      "id": "1cb8ae64c7b41611",
+      "dateIso": "2027-03-04",
+      "dateLabel": "2027-03-04",
+      "time": "18:00",
+      "type": "Interne møter",
+      "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer.",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
     },
     {

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "baaf0339bd25ade9c5be659a",
+      "observedAt": "2026-12-26T21:21:55+01:00",
+      "organization": "NesRKH",
+      "kind": "added",
+      "event": {
+        "id": "573b0108749c709d",
+        "dateIso": "2027-01-23",
+        "dateLabel": "2027-01-23",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Nyttårsbord: Nyttårsbord",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "1fa6e46c2d89ffd75d1f4d38",
       "observedAt": "2026-12-22T12:10:51+01:00",
       "organization": "NesRKH",
@@ -524,5 +539,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T12:10:51+01:00"
+  "updatedAt": "2026-12-26T21:21:55+01:00"
 }

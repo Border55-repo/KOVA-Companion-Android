@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e560818e84367496d4ef8ad7",
+      "observedAt": "2026-12-26T21:21:51+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "1cb8ae64c7b41611",
+        "dateIso": "2027-03-04",
+        "dateLabel": "2027-03-04",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "fd549590e3d8c98115f99ccd",
+      "observedAt": "2026-12-26T21:21:51+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "d938ec27d0d1f79a",
+        "dateIso": "2027-02-04",
+        "dateLabel": "2027-02-04",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer. Råder alle til å stemme etter valgkomitéens instilling.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "4941fb052330d1c590d2ac5a",
       "observedAt": "2026-12-24T02:22:20+01:00",
       "organization": "MORKH",
@@ -4493,5 +4523,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T02:22:20+01:00"
+  "updatedAt": "2026-12-26T21:21:51+01:00"
 }

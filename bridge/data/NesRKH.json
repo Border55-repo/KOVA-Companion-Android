@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-22T12:10:51+01:00",
-  "checkedAt": "2026-12-26T00:51:09+01:00",
+  "updatedAt": "2026-12-26T21:21:55+01:00",
+  "checkedAt": "2026-12-26T21:21:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH",
-  "eventCount": 21,
+  "eventCount": 22,
   "changes": {
     "added": 1,
-    "removed": 3,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -204,6 +204,15 @@
       "time": "16:30",
       "type": "Sanitetsvakt",
       "description": "Barnas ski leker/ nes ski og sykkel anlegg : Oppmøte lokalet 16.30, avreise 16.45",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+    },
+    {
+      "id": "573b0108749c709d",
+      "dateIso": "2027-01-23",
+      "dateLabel": "2027-01-23",
+      "time": "18:00",
+      "type": "Aktivitet",
+      "description": "Nyttårsbord: Nyttårsbord",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
     }
   ]

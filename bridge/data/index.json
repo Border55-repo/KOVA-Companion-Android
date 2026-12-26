@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-26T17:35:10+01:00",
+  "updatedAt": "2026-12-26T21:21:59+01:00",
   "organizationCount": 38,
   "helpCorpsCount": 34,
   "organizations": [
@@ -60,7 +60,7 @@
       "category": "hjelpekorps",
       "file": "B_rumRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:58+01:00",
+      "checkedAt": "2026-12-26T21:21:58+01:00",
       "eventCount": 94,
       "updatedAt": "2026-12-26T04:26:57+01:00"
     },
@@ -70,7 +70,7 @@
       "category": "hjelpekorps",
       "file": "B_SauheradRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:59+01:00",
+      "checkedAt": "2026-12-26T21:21:59+01:00",
       "eventCount": 27,
       "updatedAt": "2026-12-26T04:26:58+01:00"
     },
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T17:35:01+01:00",
+      "checkedAt": "2026-12-26T21:21:48+01:00",
       "eventCount": 37,
       "updatedAt": "2026-12-26T17:34:58+01:00"
     },
@@ -170,7 +170,7 @@
       "category": "hjelpekorps",
       "file": "MossRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:08+01:00",
+      "checkedAt": "2026-12-26T21:21:54+01:00",
       "eventCount": 65,
       "updatedAt": "2026-12-25T01:38:36+01:00"
     },
@@ -180,9 +180,9 @@
       "category": "hjelpekorps",
       "file": "MORKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:08+01:00",
+      "checkedAt": "2026-12-26T21:21:54+01:00",
       "eventCount": 155,
-      "updatedAt": "2026-12-24T02:22:20+01:00"
+      "updatedAt": "2026-12-26T21:21:51+01:00"
     },
     {
       "name": "Nes Røde Kors Hjelpekorps",
@@ -190,9 +190,9 @@
       "category": "hjelpekorps",
       "file": "NesRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:09+01:00",
-      "eventCount": 21,
-      "updatedAt": "2026-12-22T12:10:51+01:00"
+      "checkedAt": "2026-12-26T21:21:56+01:00",
+      "eventCount": 22,
+      "updatedAt": "2026-12-26T21:21:55+01:00"
     },
     {
       "name": "Nittedal Røde Kors Hjelpekorps",
@@ -200,7 +200,7 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T17:35:01+01:00",
+      "checkedAt": "2026-12-26T21:21:49+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-25T01:38:33+01:00"
     },
@@ -210,7 +210,7 @@
       "category": "hjelpekorps",
       "file": "NRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:09+01:00",
+      "checkedAt": "2026-12-26T21:21:55+01:00",
       "eventCount": 116,
       "updatedAt": "2026-12-25T01:38:38+01:00"
     },
@@ -220,7 +220,7 @@
       "category": "hjelpekorps",
       "file": "OsloRKHBA.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:10+01:00",
+      "checkedAt": "2026-12-26T21:21:57+01:00",
       "eventCount": 28,
       "updatedAt": "2026-12-14T00:05:50+01:00"
     },
@@ -230,7 +230,7 @@
       "category": "hjelpekorps",
       "file": "PorsgrunnRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:10+01:00",
+      "checkedAt": "2026-12-26T21:21:57+01:00",
       "eventCount": 30,
       "updatedAt": "2026-12-25T01:38:43+01:00"
     },
@@ -260,7 +260,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T17:35:02+01:00",
+      "checkedAt": "2026-12-26T21:21:49+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-22T00:00:47+01:00"
     },
@@ -320,7 +320,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T17:35:03+01:00",
+      "checkedAt": "2026-12-26T21:21:50+01:00",
       "eventCount": 119,
       "updatedAt": "2026-12-26T11:28:21+01:00"
     },
@@ -380,7 +380,7 @@
       "category": "bat",
       "file": "RCB.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:51:11+01:00",
+      "checkedAt": "2026-12-26T21:21:58+01:00",
       "eventCount": 4,
       "updatedAt": "2026-11-24T00:10:31+01:00"
     },
