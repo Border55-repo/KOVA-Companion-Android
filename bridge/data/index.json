@@ -10,7 +10,7 @@
     "scheduledReminders": true,
     "adminHealth": true
   },
-  "updatedAt": "2026-12-26T21:21:59+01:00",
+  "updatedAt": "2026-12-27T00:48:27+01:00",
   "organizationCount": 38,
   "helpCorpsCount": 34,
   "organizations": [
@@ -20,7 +20,7 @@
       "category": "hjelpekorps",
       "file": "A_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T11:28:29+01:00",
+      "checkedAt": "2026-12-27T00:48:25+01:00",
       "eventCount": 7,
       "updatedAt": "2026-12-25T01:38:46+01:00"
     },
@@ -40,9 +40,9 @@
       "category": "hjelpekorps",
       "file": "Bergen_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T11:28:29+01:00",
-      "eventCount": 72,
-      "updatedAt": "2026-12-25T01:38:48+01:00"
+      "checkedAt": "2026-12-27T00:48:27+01:00",
+      "eventCount": 70,
+      "updatedAt": "2026-12-27T00:48:25+01:00"
     },
     {
       "name": "Brandbu Røde Kors Hjelpekorps",
@@ -80,7 +80,7 @@
       "category": "hjelpekorps",
       "file": "EHRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T21:21:48+01:00",
+      "checkedAt": "2026-12-27T00:48:13+01:00",
       "eventCount": 37,
       "updatedAt": "2026-12-26T17:34:58+01:00"
     },
@@ -110,7 +110,7 @@
       "category": "hjelpekorps",
       "file": "Haugesund.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:52+01:00",
+      "checkedAt": "2026-12-27T00:48:17+01:00",
       "eventCount": 15,
       "updatedAt": "2026-12-25T07:56:30+01:00"
     },
@@ -200,9 +200,9 @@
       "category": "hjelpekorps",
       "file": "Nittedal_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T21:21:49+01:00",
-      "eventCount": 74,
-      "updatedAt": "2026-12-25T01:38:33+01:00"
+      "checkedAt": "2026-12-27T00:48:16+01:00",
+      "eventCount": 72,
+      "updatedAt": "2026-12-27T00:48:13+01:00"
     },
     {
       "name": "Nordhordland Røde Kors Hjelpekorps",
@@ -240,9 +240,9 @@
       "category": "hjelpekorps",
       "file": "RingerikeHoleRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:55+01:00",
-      "eventCount": 20,
-      "updatedAt": "2026-12-22T00:00:57+01:00"
+      "checkedAt": "2026-12-27T00:48:21+01:00",
+      "eventCount": 19,
+      "updatedAt": "2026-12-27T00:48:20+01:00"
     },
     {
       "name": "Sarpsborg Røde Kors Hjelpekorps",
@@ -250,7 +250,7 @@
       "category": "hjelpekorps",
       "file": "RKSarpsborg.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:54+01:00",
+      "checkedAt": "2026-12-27T00:48:19+01:00",
       "eventCount": 48,
       "updatedAt": "2026-12-24T08:31:41+01:00"
     },
@@ -260,7 +260,7 @@
       "category": "hjelpekorps",
       "file": "Skedsmo_RKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T21:21:49+01:00",
+      "checkedAt": "2026-12-27T00:48:16+01:00",
       "eventCount": 74,
       "updatedAt": "2026-12-22T00:00:47+01:00"
     },
@@ -270,9 +270,9 @@
       "category": "hjelpekorps",
       "file": "SRKH_AMB.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:56+01:00",
-      "eventCount": 13,
-      "updatedAt": "2026-12-25T07:56:38+01:00"
+      "checkedAt": "2026-12-27T00:48:23+01:00",
+      "eventCount": 12,
+      "updatedAt": "2026-12-27T00:48:22+01:00"
     },
     {
       "name": "Skien Røde Kors Hjelpekorps",
@@ -280,9 +280,9 @@
       "category": "hjelpekorps",
       "file": "SkienRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:56+01:00",
-      "eventCount": 63,
-      "updatedAt": "2026-12-25T07:56:39+01:00"
+      "checkedAt": "2026-12-27T00:48:25+01:00",
+      "eventCount": 62,
+      "updatedAt": "2026-12-27T00:48:24+01:00"
     },
     {
       "name": "Sotra Røde Kors Hjelpekorps",
@@ -290,9 +290,9 @@
       "category": "hjelpekorps",
       "file": "SRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:55+01:00",
-      "eventCount": 36,
-      "updatedAt": "2026-12-25T07:56:36+01:00"
+      "checkedAt": "2026-12-27T00:48:22+01:00",
+      "eventCount": 35,
+      "updatedAt": "2026-12-27T00:48:21+01:00"
     },
     {
       "name": "Steinkjer Røde Kors Hjelpekorps",
@@ -320,7 +320,7 @@
       "category": "hjelpekorps",
       "file": "UllensakerRKH.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T21:21:50+01:00",
+      "checkedAt": "2026-12-27T00:48:17+01:00",
       "eventCount": 119,
       "updatedAt": "2026-12-26T11:28:21+01:00"
     },
@@ -360,9 +360,9 @@
       "category": "ambulanse",
       "file": "RKAB.json",
       "status": "ok",
-      "checkedAt": "2026-12-26T04:26:54+01:00",
-      "eventCount": 207,
-      "updatedAt": "2026-12-26T04:26:53+01:00"
+      "checkedAt": "2026-12-27T00:48:19+01:00",
+      "eventCount": 206,
+      "updatedAt": "2026-12-27T00:48:18+01:00"
     },
     {
       "name": "Os Røde Kors",

@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0786d386b0a49c4eb89a2ea8",
+      "observedAt": "2026-12-27T00:48:25+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "02a88ddeef3e1b8d",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "13:30",
+        "type": "Sanitetsvakt",
+        "description": "Rosa Sløyfe løpet: Rosa Sløyfe løpet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "a57d20c1eea5ad7992430dd7",
+      "observedAt": "2026-12-27T00:48:25+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1b2e6d2fc5c24fc2",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "17:00",
+        "type": "Øvelse",
+        "description": "Tauredning: Øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "edfb0e9a93252265ad9dd340",
       "observedAt": "2026-12-25T01:38:48+01:00",
       "organization": "Bergen RKH",
@@ -2915,5 +2945,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:48+01:00"
+  "updatedAt": "2026-12-27T00:48:25+01:00"
 }

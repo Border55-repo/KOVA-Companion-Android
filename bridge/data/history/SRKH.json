@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "833a256bf11f78752e7886b0",
+      "observedAt": "2026-12-27T00:48:21+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4889c3f2e67121cb",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Områdemøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "d5c8c97cafe72d36ead86ba9",
       "observedAt": "2026-12-25T07:56:36+01:00",
       "organization": "SRKH",
@@ -1301,5 +1316,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T07:56:36+01:00"
+  "updatedAt": "2026-12-27T00:48:21+01:00"
 }

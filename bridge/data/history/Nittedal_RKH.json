@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cf093599538d69fde22d01ba",
+      "observedAt": "2026-12-27T00:48:13+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1fd8c559b1ff1224",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Møte: FORF Aksjonsledermøte Øst/Oslo PD: NLA Treningssenter Ås",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
+      "changeId": "3616892b7fe47cd736e5a7b7",
+      "observedAt": "2026-12-27T00:48:13+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "ca9e9aef7f95b96c",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "18:00",
+        "type": "Øvelse",
+        "description": "Trening AFØR Regodkjenning :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "840d00abd4c6c0d0123f0542",
       "observedAt": "2026-12-25T01:38:33+01:00",
       "organization": "Nittedal RKH",
@@ -2210,5 +2240,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:33+01:00"
+  "updatedAt": "2026-12-27T00:48:13+01:00"
 }

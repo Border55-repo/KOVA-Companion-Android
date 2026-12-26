@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-25T01:38:48+01:00",
-  "checkedAt": "2026-12-26T11:28:29+01:00",
+  "updatedAt": "2026-12-27T00:48:25+01:00",
+  "checkedAt": "2026-12-27T00:48:25+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 72,
+  "eventCount": 70,
   "changes": {
     "added": 0,
-    "removed": 4,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "02a88ddeef3e1b8d",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "13:30",
-      "type": "Sanitetsvakt",
-      "description": "Rosa Sløyfe løpet: Rosa Sløyfe løpet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
-    {
-      "id": "1b2e6d2fc5c24fc2",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "17:00",
-      "type": "Øvelse",
-      "description": "Tauredning: Øvelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "1a2c48720b1337ef",
       "dateIso": "2026-09-30",

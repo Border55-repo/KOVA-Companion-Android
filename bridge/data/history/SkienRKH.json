@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "814fb1228a723f8f1df8172e",
+      "observedAt": "2026-12-27T00:48:24+01:00",
+      "organization": "SkienRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7e91d6de2884b6c5",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "16:45",
+        "type": "Aktivitet",
+        "description": "Temakveld: Kjentmannstur m/Vegard og Andres",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SkienRKH"
+      }
+    },
+    {
       "changeId": "9ed51928f3336430109fd243",
       "observedAt": "2026-12-25T07:56:39+01:00",
       "organization": "SkienRKH",
@@ -1436,5 +1451,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T07:56:39+01:00"
+  "updatedAt": "2026-12-27T00:48:24+01:00"
 }

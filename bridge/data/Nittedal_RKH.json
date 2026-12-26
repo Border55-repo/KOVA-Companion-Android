@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-25T01:38:33+01:00",
-  "checkedAt": "2026-12-26T21:21:49+01:00",
+  "updatedAt": "2026-12-27T00:48:13+01:00",
+  "checkedAt": "2026-12-27T00:48:13+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH",
-  "eventCount": 74,
+  "eventCount": 72,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1fd8c559b1ff1224",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "18:00",
-      "type": "Eksterne møter",
-      "description": "Møte: FORF Aksjonsledermøte Øst/Oslo PD: NLA Treningssenter Ås",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
-    {
-      "id": "ca9e9aef7f95b96c",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "18:00",
-      "type": "Øvelse",
-      "description": "Trening AFØR Regodkjenning :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
-    },
     {
       "id": "23ea8c10a469a6b1",
       "dateIso": "2026-09-29",
