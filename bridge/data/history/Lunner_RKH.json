@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "2889ccc01c1d34c9b7c7ba8e",
+      "observedAt": "2026-12-26T17:35:08+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "d37c5eafbe26914d",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Øvrevoll:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "db8f9331b46f14b938893b2e",
       "observedAt": "2026-12-25T21:01:38+01:00",
       "organization": "Lunner RKH",
@@ -1391,5 +1406,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T21:01:38+01:00"
+  "updatedAt": "2026-12-26T17:35:08+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ea1aa8b099d0a8ab35d0526f",
+      "observedAt": "2026-12-26T17:34:58+01:00",
+      "organization": "EHRKH",
+      "kind": "added",
+      "event": {
+        "id": "f17abc606d74aa06",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Medlemsmøte: Førstehjelpscaser",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "2e8205278be4b4a76f096ca1",
       "observedAt": "2026-12-21T00:23:15+01:00",
       "organization": "EHRKH",
@@ -1295,5 +1310,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:23:15+01:00"
+  "updatedAt": "2026-12-26T17:34:58+01:00"
 }

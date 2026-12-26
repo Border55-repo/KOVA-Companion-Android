@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "9346408ddf72df7669971862",
+      "observedAt": "2026-12-26T17:35:04+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "884522c7e65c60f5",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "10:00",
+        "type": "Eksterne kurs",
+        "description": "TRØKK: Ivaretakelse av førstehjelperen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "70ae8369569fd6c69639b018",
+      "observedAt": "2026-12-26T17:35:04+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "feb3af4584f7ee9d",
+        "dateIso": "2026-09-27",
+        "dateLabel": "2026-09-27",
+        "time": "11:00",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT: Loddefjordløpet 2026: Alvøen Idrettspark. Løp for barn og voksne.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "bdb6c0c5e3703341174a76f0",
       "observedAt": "2026-12-25T21:01:30+01:00",
       "organization": "LaksevaagRKH",
@@ -1940,5 +1970,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T21:01:30+01:00"
+  "updatedAt": "2026-12-26T17:35:04+01:00"
 }
