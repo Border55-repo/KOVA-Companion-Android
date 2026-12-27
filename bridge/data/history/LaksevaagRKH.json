@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "dce48bfc4d4b8ed2d0bc2674",
+      "observedAt": "2026-12-27T10:37:55+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "8eaa4ac50ef1b9f8",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "20:45",
+        "type": "Interne møter",
+        "description": "Møte utvikling digitalt system: Møte utvikling digitalt system",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "9346408ddf72df7669971862",
       "observedAt": "2026-12-26T17:35:04+01:00",
       "organization": "LaksevaagRKH",
@@ -1970,5 +1985,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T17:35:04+01:00"
+  "updatedAt": "2026-12-27T10:37:55+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-26T17:35:04+01:00",
-  "checkedAt": "2026-12-26T17:35:04+01:00",
+  "updatedAt": "2026-12-27T10:37:55+01:00",
+  "checkedAt": "2026-12-27T10:37:55+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 58,
+  "eventCount": 57,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8eaa4ac50ef1b9f8",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "20:45",
-      "type": "Interne møter",
-      "description": "Møte utvikling digitalt system: Møte utvikling digitalt system",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "0213eeb05183d30c",
       "dateIso": "2026-09-30",
