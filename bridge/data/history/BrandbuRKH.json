@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "118df3f04336e6b4d7b148e3",
+      "observedAt": "2026-12-27T21:58:48+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "c584c57674db88d1",
+        "dateIso": "2026-12-14",
+        "dateLabel": "2026-12-14",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Styremøtet :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
+      "changeId": "0da94c128d34186fa8868d35",
+      "observedAt": "2026-12-27T21:58:48+01:00",
+      "organization": "BrandbuRKH",
+      "kind": "added",
+      "event": {
+        "id": "19c19e430a94c5b8",
+        "dateIso": "2026-12-28",
+        "dateLabel": "2026-12-28",
+        "time": "10:00",
+        "type": "Sanitetsvakt",
+        "description": "Romjulsrally:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=BrandbuRKH"
+      }
+    },
+    {
       "changeId": "6735122d4f46f16caaccc242",
       "observedAt": "2026-12-27T03:54:25+01:00",
       "organization": "BrandbuRKH",
@@ -524,5 +554,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T03:54:25+01:00"
+  "updatedAt": "2026-12-27T21:58:48+01:00"
 }
