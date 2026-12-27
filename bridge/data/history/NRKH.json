@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "34ffe0f9881feadcc6a73828",
+      "observedAt": "2026-12-27T17:36:37+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7c2c516f121daba0",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Områdemøte 2026: Områdemøte 2026 - AÅ RKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
+      "changeId": "ba46c0753c02a8945aaefa77",
+      "observedAt": "2026-12-27T17:36:37+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "1d39864c614aeac8",
+        "dateIso": "2026-09-28",
+        "dateLabel": "2026-09-28",
+        "time": "18:00",
+        "type": "Båtvakt",
+        "description": "Patrulje/trening, Nordhordland 66: Patrulje/trening, Nordhordland 66",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "c0ac78827b41836b301c7fbd",
       "observedAt": "2026-12-25T01:38:38+01:00",
       "organization": "NRKH",
@@ -1805,5 +1835,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:38+01:00"
+  "updatedAt": "2026-12-27T17:36:37+01:00"
 }

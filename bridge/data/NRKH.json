@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-25T01:38:38+01:00",
-  "checkedAt": "2026-12-26T21:21:55+01:00",
+  "updatedAt": "2026-12-27T17:36:37+01:00",
+  "checkedAt": "2026-12-27T17:36:37+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
-  "eventCount": 116,
+  "eventCount": 114,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "7c2c516f121daba0",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "18:00",
-      "type": "Eksterne møter",
-      "description": "Områdemøte 2026: Områdemøte 2026 - AÅ RKH",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
-    {
-      "id": "1d39864c614aeac8",
-      "dateIso": "2026-09-28",
-      "dateLabel": "2026-09-28",
-      "time": "18:00",
-      "type": "Båtvakt",
-      "description": "Patrulje/trening, Nordhordland 66: Patrulje/trening, Nordhordland 66",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "062a01686254aae4",
       "dateIso": "2026-09-30",
