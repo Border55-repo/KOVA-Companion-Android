@@ -7,14 +7,14 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-27T17:36:37+01:00",
-  "checkedAt": "2026-12-27T17:36:37+01:00",
+  "updatedAt": "2026-12-28T18:58:41+01:00",
+  "checkedAt": "2026-12-28T18:58:41+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
   "eventCount": 114,
   "changes": {
     "added": 0,
-    "removed": 2,
-    "changed": 0
+    "removed": 0,
+    "changed": 1
   },
   "events": [
     {
@@ -720,12 +720,12 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {
-      "id": "644267237a8efaf3",
+      "id": "25b0a64b9f8aa133",
       "dateIso": "2027-03-10",
       "dateLabel": "2027-03-10",
       "time": "18:00",
       "type": "Korpskveld",
-      "description": "Korpskvelder, vår 2027: Tema kommer",
+      "description": "Korpskvelder, vår 2027: Fridykking - Redning og førstehjelp",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {

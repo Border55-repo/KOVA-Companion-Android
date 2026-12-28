@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "5317c25361189fd3ae7f9d49",
+      "observedAt": "2026-12-28T18:58:44+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "removed",
+      "event": {
+        "id": "dbb4febd0c52bc3d",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
       "changeId": "e52a515301f814b788d14170",
       "observedAt": "2026-12-14T00:05:50+01:00",
       "organization": "OsloRKHBA",
@@ -536,5 +551,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T00:05:50+01:00"
+  "updatedAt": "2026-12-28T18:58:44+01:00"
 }

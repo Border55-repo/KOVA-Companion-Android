@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b942ffcbf9bd4e901b1157ab",
+      "observedAt": "2026-12-28T18:58:42+01:00",
+      "organization": "NesRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4705a3ece73e7d68",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Ksam kurs : ksam kurs for aspirantene",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NesRKH"
+      }
+    },
+    {
       "changeId": "baaf0339bd25ade9c5be659a",
       "observedAt": "2026-12-26T21:21:55+01:00",
       "organization": "NesRKH",
@@ -539,5 +554,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T21:21:55+01:00"
+  "updatedAt": "2026-12-28T18:58:42+01:00"
 }

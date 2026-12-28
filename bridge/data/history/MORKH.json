@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "299f9b3fc2d4600908656b12",
+      "observedAt": "2026-12-28T18:58:38+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "284b722b15427d1e",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: FAKS og andre søke duppeditter",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "585025be91a6004d9b3843cd",
+      "observedAt": "2026-12-28T18:58:38+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "684b4909585645f0",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Kveldens kakebaker: Kveldens kakebaker",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "e560818e84367496d4ef8ad7",
       "observedAt": "2026-12-26T21:21:51+01:00",
       "organization": "MORKH",
@@ -4523,5 +4553,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T21:21:51+01:00"
+  "updatedAt": "2026-12-28T18:58:38+01:00"
 }

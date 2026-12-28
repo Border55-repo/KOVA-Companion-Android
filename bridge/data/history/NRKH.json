@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "8dd90391a7decec77343d850",
+      "observedAt": "2026-12-28T18:58:41+01:00",
+      "organization": "NRKH",
+      "kind": "changed",
+      "event": {
+        "id": "25b0a64b9f8aa133",
+        "dateIso": "2027-03-10",
+        "dateLabel": "2027-03-10",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder, vår 2027: Fridykking - Redning og førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      },
+      "oldEvent": {
+        "id": "644267237a8efaf3",
+        "dateIso": "2027-03-10",
+        "dateLabel": "2027-03-10",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder, vår 2027: Tema kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "34ffe0f9881feadcc6a73828",
       "observedAt": "2026-12-27T17:36:37+01:00",
       "organization": "NRKH",
@@ -1835,5 +1859,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T17:36:37+01:00"
+  "updatedAt": "2026-12-28T18:58:41+01:00"
 }

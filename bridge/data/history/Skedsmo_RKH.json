@@ -2,6 +2,366 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ef83e73c60cb858519f6eb67",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "732934f9d30d8bb1",
+        "dateIso": "2027-01-05",
+        "dateLabel": "2027-01-05",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: Korpsmøte - oppsummering av 2026, planer for 2027",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "9b6de7d77053129590eb486d",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "fe4cc5a0bbca8760",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "5759c5689cd2f2477d5528ba",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "b21d864b0056dab7",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "db39c923001539355cb78e37",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "4ec9c6c55014b072",
+        "dateIso": "2027-01-26",
+        "dateLabel": "2027-01-26",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "07f8936b3912369305dd3de7",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "f3133ab0afeee1f8",
+        "dateIso": "2027-02-02",
+        "dateLabel": "2027-02-02",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "7a0873a075a6e523560a4ec4",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "e2a7b5234bd26c0a",
+        "dateIso": "2027-02-09",
+        "dateLabel": "2027-02-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "0e4059e69641fb08f2939fe5",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "4d25945e3949802c",
+        "dateIso": "2027-02-16",
+        "dateLabel": "2027-02-16",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "18285683e12a84bdfe27a1ce",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "4c0bbafa47f7e1e2",
+        "dateIso": "2027-02-23",
+        "dateLabel": "2027-02-23",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: Valgmøte Hjelpekorpset",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "446f80222921da5e8784c989",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "88d2144d5f664f3c",
+        "dateIso": "2027-03-03",
+        "dateLabel": "2027-03-03",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Årsmøte lokalforeningen: 2027",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "45d14dfc2b93d218b69805b5",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "5a7c9b7fecf600d5",
+        "dateIso": "2027-03-09",
+        "dateLabel": "2027-03-09",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "9995bc3a9e5eadb68598e22b",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "8213774cb6c687c2",
+        "dateIso": "2027-03-16",
+        "dateLabel": "2027-03-16",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "cb27c399fae86bec4bd8adfa",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "889b75b9459ca489",
+        "dateIso": "2027-03-30",
+        "dateLabel": "2027-03-30",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "c469cb8b6b35a31f2f879405",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "38ef3c44f5b4b98e",
+        "dateIso": "2027-04-06",
+        "dateLabel": "2027-04-06",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "6d190f9ba28dd2319f8a5d58",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "e6db978a8000826f",
+        "dateIso": "2027-04-13",
+        "dateLabel": "2027-04-13",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "1dd9a3931cfe782831fd50df",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "1d98fb0853138f5d",
+        "dateIso": "2027-04-20",
+        "dateLabel": "2027-04-20",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "0a4716584f8f6be11b8d1af7",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "ce72e1c38001dbe3",
+        "dateIso": "2027-04-27",
+        "dateLabel": "2027-04-27",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "d2a913eff8cfcb73cb5cf39d",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "76a1258bf878ba38",
+        "dateIso": "2027-05-04",
+        "dateLabel": "2027-05-04",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "052f23e16df6ac0608563d59",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "769b8a16e2da0b5a",
+        "dateIso": "2027-05-11",
+        "dateLabel": "2027-05-11",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "0a1d46214772e4d950fc19a9",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "4ecb433cec780d2a",
+        "dateIso": "2027-05-18",
+        "dateLabel": "2027-05-18",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "59e2e0063f4a348b07b6cf99",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "c9ae1507720a39d9",
+        "dateIso": "2027-05-23",
+        "dateLabel": "2027-05-23",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "9bfee2ae5a91928a7478312d",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "34c735e49ba449f7",
+        "dateIso": "2027-06-01",
+        "dateLabel": "2027-06-01",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "2a54e6a9560c2885522062c3",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "e52a224ccdd0fa88",
+        "dateIso": "2027-06-08",
+        "dateLabel": "2027-06-08",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "ad08875f48969bc6f6be494c",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "69d5049554363a18",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: (Planlegging pågår)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
+      "changeId": "d5aa9b4776dab2a3d8bc53b1",
+      "observedAt": "2026-12-28T18:58:24+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "added",
+      "event": {
+        "id": "bff1f34ceb08b7d2",
+        "dateIso": "2027-06-22",
+        "dateLabel": "2027-06-22",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskvelder 2027: Sommeravslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "6127259c1bfed3f478b7f73c",
       "observedAt": "2026-12-28T01:40:11+01:00",
       "organization": "Skedsmo RKH",
@@ -1895,5 +2255,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T01:40:11+01:00"
+  "updatedAt": "2026-12-28T18:58:24+01:00"
 }

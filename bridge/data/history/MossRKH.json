@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "92cfaf9c4c438f16bde97a12",
+      "observedAt": "2026-12-28T18:58:40+01:00",
+      "organization": "MossRKH",
+      "kind": "removed",
+      "event": {
+        "id": "e74baccda5bc00a8",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskvelder: Veiledning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "8e5db328fd241a6b6140676f",
       "observedAt": "2026-12-25T01:38:36+01:00",
       "organization": "MossRKH",
@@ -1892,5 +1907,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:36+01:00"
+  "updatedAt": "2026-12-28T18:58:40+01:00"
 }

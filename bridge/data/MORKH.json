@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-26T21:21:51+01:00",
-  "checkedAt": "2026-12-27T17:36:36+01:00",
+  "updatedAt": "2026-12-28T18:58:38+01:00",
+  "checkedAt": "2026-12-28T18:58:38+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH",
-  "eventCount": 155,
+  "eventCount": 153,
   "changes": {
-    "added": 1,
-    "removed": 1,
+    "added": 0,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "284b722b15427d1e",
-      "dateIso": "2026-09-29",
-      "dateLabel": "2026-09-29",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: FAKS og andre søke duppeditter",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
-    {
-      "id": "684b4909585645f0",
-      "dateIso": "2026-09-29",
-      "dateLabel": "2026-09-29",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Kveldens kakebaker: Kveldens kakebaker",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
-    },
     {
       "id": "09795338ad47d76f",
       "dateIso": "2026-10-02",
