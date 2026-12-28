@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f42c62e399f9ec14ff7fa7ef",
+      "observedAt": "2026-12-28T01:40:13+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4da8e21abd756aa3",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "12:00",
+        "type": "Interne møter",
+        "description": "Beredskapsutvalget 1: Beredskapsutvalget 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "48c37fcee42424fb3267e014",
       "observedAt": "2026-12-27T03:54:21+01:00",
       "organization": "SteinkjerRKH",
@@ -1019,5 +1034,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T03:54:21+01:00"
+  "updatedAt": "2026-12-28T01:40:13+01:00"
 }

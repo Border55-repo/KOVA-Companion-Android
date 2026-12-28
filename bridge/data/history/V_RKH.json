@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d4077563885c845f0fa01e03",
+      "observedAt": "2026-12-28T01:40:18+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ab93e6989e3bd0e6",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Sosialkveld - brettspill og pizza",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "4b790df8ef57e46dea551f32",
       "observedAt": "2026-12-26T11:28:27+01:00",
       "organization": "VÅRKH",
@@ -1160,5 +1175,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T11:28:27+01:00"
+  "updatedAt": "2026-12-28T01:40:18+01:00"
 }

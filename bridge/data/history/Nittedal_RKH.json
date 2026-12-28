@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3649deb9b34a97b06fca6ac2",
+      "observedAt": "2026-12-28T01:40:09+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "23ea8c10a469a6b1",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:30",
+        "type": "Interne møter",
+        "description": "Møte: Styremøte i lokalforeningen: Ordinært arbeidsmøte, fokus beredskap",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "cf093599538d69fde22d01ba",
       "observedAt": "2026-12-27T00:48:13+01:00",
       "organization": "Nittedal RKH",
@@ -2240,5 +2255,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T00:48:13+01:00"
+  "updatedAt": "2026-12-28T01:40:09+01:00"
 }
