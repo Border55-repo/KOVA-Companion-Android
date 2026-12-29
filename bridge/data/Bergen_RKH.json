@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-27T00:48:25+01:00",
-  "checkedAt": "2026-12-28T08:23:37+01:00",
+  "updatedAt": "2026-12-29T09:47:43+01:00",
+  "checkedAt": "2026-12-29T09:47:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH",
-  "eventCount": 70,
+  "eventCount": 71,
   "changes": {
-    "added": 0,
-    "removed": 2,
+    "added": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "1a2c48720b1337ef",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "16:00",
-      "type": "Sanitetsvakt",
-      "description": "Brann damer mot HJK Helsinki :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
-    },
     {
       "id": "5760a568159946c1",
       "dateIso": "2026-10-05",
@@ -450,12 +441,30 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {
+      "id": "f2d85daa6f72613d",
+      "dateIso": "2027-01-06",
+      "dateLabel": "2027-01-06",
+      "time": "19:00",
+      "type": "Interne møter",
+      "description": "Troika-møte:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+    },
+    {
       "id": "cd6518086cb4fc9e",
       "dateIso": "2027-01-08",
       "dateLabel": "2027-01-08",
       "time": "18:00",
       "type": "Vintervakt",
       "description": "Vintervakt Kvamskogen: Vintervakt Føykely 1",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+    },
+    {
+      "id": "140366f6e47deb7e",
+      "dateIso": "2027-01-12",
+      "dateLabel": "2027-01-12",
+      "time": "18:00",
+      "type": "Interne møter",
+      "description": "Lagleiarsamling i Gjensidigegården: Førstehjelp ved selvmordsfare v/ Rune Vedeler Vest PD",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
     },
     {

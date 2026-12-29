@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "3fc37c8489f6b4cd4a3167d8",
+      "observedAt": "2026-12-29T09:47:43+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f2d85daa6f72613d",
+        "dateIso": "2027-01-06",
+        "dateLabel": "2027-01-06",
+        "time": "19:00",
+        "type": "Interne møter",
+        "description": "Troika-møte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "e39ab7339e45e2b9bcef95ad",
+      "observedAt": "2026-12-29T09:47:43+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "140366f6e47deb7e",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Lagleiarsamling i Gjensidigegården: Førstehjelp ved selvmordsfare v/ Rune Vedeler Vest PD",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "c05b24855a0b6d34103f7281",
+      "observedAt": "2026-12-29T09:47:43+01:00",
+      "organization": "Bergen RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1a2c48720b1337ef",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "Brann damer mot HJK Helsinki :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "0786d386b0a49c4eb89a2ea8",
       "observedAt": "2026-12-27T00:48:25+01:00",
       "organization": "Bergen RKH",
@@ -2945,5 +2990,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T00:48:25+01:00"
+  "updatedAt": "2026-12-29T09:47:43+01:00"
 }

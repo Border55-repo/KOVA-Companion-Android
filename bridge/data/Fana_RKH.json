@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-26T11:28:23+01:00",
-  "checkedAt": "2026-12-28T01:40:13+01:00",
+  "updatedAt": "2026-12-29T09:47:34+01:00",
+  "checkedAt": "2026-12-29T09:47:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 50,
+  "eventCount": 48,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "b9855d3b384c2e86",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "18:00",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Henteoppdrag:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "f7a1bcbd817360b3",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Styremøte MH: Styremøte MH2",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "9812be7d585f1ce6",
       "dateIso": "2026-10-02",
