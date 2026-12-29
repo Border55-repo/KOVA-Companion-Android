@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "afffc6c962967018f5f0e1f1",
+      "observedAt": "2026-12-29T02:32:03+01:00",
+      "organization": "Haugesund",
+      "kind": "removed",
+      "event": {
+        "id": "867e9881cc704e27",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "14:30",
+        "type": "Sanitetsvakt",
+        "description": "Rosa Sløyfe-løpet 2026: Oppmøte på huset 14:30, vaktstart 15:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Haugesund"
+      }
+    },
+    {
       "changeId": "b78f01d8a560ad88fd17c99a",
       "observedAt": "2026-12-25T07:56:30+01:00",
       "organization": "Haugesund",
@@ -545,5 +560,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T07:56:30+01:00"
+  "updatedAt": "2026-12-29T02:32:03+01:00"
 }

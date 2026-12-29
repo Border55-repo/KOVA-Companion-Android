@@ -7,52 +7,16 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-27T00:48:18+01:00",
-  "checkedAt": "2026-12-27T21:58:42+01:00",
+  "updatedAt": "2026-12-29T02:32:05+01:00",
+  "checkedAt": "2026-12-29T02:32:05+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 206,
+  "eventCount": 203,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 4,
     "changed": 0
   },
   "events": [
-    {
-      "id": "68f5a2e667da301d",
-      "dateIso": "2026-09-29",
-      "dateLabel": "2026-09-29",
-      "time": "13:00",
-      "type": "Øvelse",
-      "description": "Plivo Øvelse: Plivo Øvelse",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
-    {
-      "id": "73670746cdf7f470",
-      "dateIso": "2026-09-29",
-      "dateLabel": "2026-09-29",
-      "time": "14:00",
-      "type": "Sanitetsvakt",
-      "description": "Brann: UEFA damer trening (oppmøte 1445 på stadion)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
-    {
-      "id": "544a5688bfeeeccc",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "16:00",
-      "type": "Sanitetsvakt",
-      "description": "Brann: UEFA kamp damer (tidlig, kampstart 1800, tilstede 2 timer før)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
-    {
-      "id": "0582a9b8f59c12b9",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "17:00",
-      "type": "Sanitetsvakt",
-      "description": "Brann: UEFA kamp damer (sein, kampstart 1800, tilstede 1 time før)",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
     {
       "id": "2350c6abaa2b9b3e",
       "dateIso": "2026-10-01",
@@ -1866,6 +1830,15 @@
       "id": "aeb89a5b01c6f2b5",
       "dateIso": "2027-12-24",
       "dateLabel": "2027-12-24",
+      "time": "16:00",
+      "type": "Ambulansevakt",
+      "description": "AMK Desember 2027: #fordeles senere i turnus",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "d9b2a898d62387a2",
+      "dateIso": "2027-12-27",
+      "dateLabel": "2027-12-27",
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "AMK Desember 2027: #fordeles senere i turnus",

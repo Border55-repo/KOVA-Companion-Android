@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "f761e33c071f9d9ea8d14d0c",
+      "observedAt": "2026-12-29T02:32:16+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "25d736f3cb2c290f",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld 2026: Søksøvelse på korpshytta",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "e2cf64af66cda326d0231d24",
       "observedAt": "2026-12-26T04:26:57+01:00",
       "organization": "BærumRKH",
@@ -2375,5 +2390,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T04:26:57+01:00"
+  "updatedAt": "2026-12-29T02:32:16+01:00"
 }

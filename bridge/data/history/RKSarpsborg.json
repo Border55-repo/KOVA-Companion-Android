@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "ce22cd779386573c701f9a03",
+      "observedAt": "2026-12-29T02:32:11+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "dfc9dae897ee0b79",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpsmøte: Høstferie",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
+      "changeId": "63fdc87906e15a66721f1fb0",
+      "observedAt": "2026-12-29T02:32:11+01:00",
+      "organization": "RKSarpsborg",
+      "kind": "removed",
+      "event": {
+        "id": "e9aa0e21c3995031",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "19:30",
+        "type": "Interne møter",
+        "description": "AU-møte: Troika",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
+      }
+    },
+    {
       "changeId": "6bb7081f37c0c7e809949d05",
       "observedAt": "2026-12-24T08:31:41+01:00",
       "organization": "RKSarpsborg",
@@ -1619,5 +1649,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T08:31:41+01:00"
+  "updatedAt": "2026-12-29T02:32:11+01:00"
 }

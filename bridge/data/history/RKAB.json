@@ -2,6 +2,81 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e547a03e831ca439d1164441",
+      "observedAt": "2026-12-29T02:32:05+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "d9b2a898d62387a2",
+        "dateIso": "2027-12-27",
+        "dateLabel": "2027-12-27",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "AMK Desember 2027: #fordeles senere i turnus",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "d775612e77afc91a1b2404d7",
+      "observedAt": "2026-12-29T02:32:05+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "68f5a2e667da301d",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "13:00",
+        "type": "Øvelse",
+        "description": "Plivo Øvelse: Plivo Øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "dbe4e770f4d846bc1f64d63c",
+      "observedAt": "2026-12-29T02:32:05+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "73670746cdf7f470",
+        "dateIso": "2026-09-29",
+        "dateLabel": "2026-09-29",
+        "time": "14:00",
+        "type": "Sanitetsvakt",
+        "description": "Brann: UEFA damer trening (oppmøte 1445 på stadion)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "c502497a0e061797538001c2",
+      "observedAt": "2026-12-29T02:32:05+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "544a5688bfeeeccc",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "16:00",
+        "type": "Sanitetsvakt",
+        "description": "Brann: UEFA kamp damer (tidlig, kampstart 1800, tilstede 2 timer før)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "e7db7428aca8e06be35762c0",
+      "observedAt": "2026-12-29T02:32:05+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "0582a9b8f59c12b9",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Brann: UEFA kamp damer (sein, kampstart 1800, tilstede 1 time før)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "e534c903bb29ea8d880ad59d",
       "observedAt": "2026-12-27T00:48:18+01:00",
       "organization": "RKAB",
@@ -3533,5 +3608,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T00:48:18+01:00"
+  "updatedAt": "2026-12-29T02:32:05+01:00"
 }

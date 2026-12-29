@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:58:44+01:00",
+  "updatedAt": "2026-12-29T02:32:17+01:00",
   "sent": {
+    "f761e33c071f9d9ea8d14d0c": "2026-12-29T02:32:17+01:00",
+    "ce22cd779386573c701f9a03": "2026-12-29T02:32:14+01:00",
+    "63fdc87906e15a66721f1fb0": "2026-12-29T02:32:14+01:00",
+    "e547a03e831ca439d1164441": "2026-12-29T02:32:11+01:00",
+    "d775612e77afc91a1b2404d7": "2026-12-29T02:32:11+01:00",
+    "dbe4e770f4d846bc1f64d63c": "2026-12-29T02:32:11+01:00",
+    "c502497a0e061797538001c2": "2026-12-29T02:32:11+01:00",
+    "e7db7428aca8e06be35762c0": "2026-12-29T02:32:11+01:00",
+    "afffc6c962967018f5f0e1f1": "2026-12-29T02:32:04+01:00",
+    "c2e532c6fd29d2a7cd596d38": "2026-12-29T02:32:03+01:00",
+    "9995bc3a9e5eadb68598e22b": "2026-12-29T02:32:00+01:00",
+    "cb27c399fae86bec4bd8adfa": "2026-12-29T02:32:00+01:00",
+    "c469cb8b6b35a31f2f879405": "2026-12-29T02:32:00+01:00",
+    "6d190f9ba28dd2319f8a5d58": "2026-12-29T02:32:00+01:00",
+    "1dd9a3931cfe782831fd50df": "2026-12-29T02:32:00+01:00",
+    "0a4716584f8f6be11b8d1af7": "2026-12-29T02:32:00+01:00",
+    "d2a913eff8cfcb73cb5cf39d": "2026-12-29T02:32:00+01:00",
+    "052f23e16df6ac0608563d59": "2026-12-29T02:32:00+01:00",
+    "0a1d46214772e4d950fc19a9": "2026-12-29T02:32:00+01:00",
+    "59e2e0063f4a348b07b6cf99": "2026-12-29T02:32:00+01:00",
+    "6bc8a1c2f32dfcf7ab70d077": "2026-12-29T02:31:49+01:00",
+    "83b62a00b7a89dc26e47db0f": "2026-12-29T02:31:49+01:00",
+    "68e47fbd33cb5b189f2c3068": "2026-12-29T02:31:49+01:00",
     "5317c25361189fd3ae7f9d49": "2026-12-28T18:58:44+01:00",
     "b942ffcbf9bd4e901b1157ab": "2026-12-28T18:58:43+01:00",
     "8dd90391a7decec77343d850": "2026-12-28T18:58:42+01:00",
@@ -1978,182 +2001,9 @@
     "334d7c0869d53379f1ccaa93": "2026-10-26T20:20:52+01:00",
     "d5b2e579e492258e34709d06": "2026-10-26T20:20:52+01:00",
     "9a31e9bf69789521da4be7d4": "2026-10-26T17:35:50+01:00",
-    "029db0990758b3ea25394257": "2026-10-26T17:25:50+01:00",
-    "1f2f43ea87ea688ce2f14a8a": "2026-10-26T17:25:50+01:00",
-    "fc76f695cac8f759e968dc9f": "2026-10-26T17:15:55+01:00",
-    "746a70448116e847dcefc0a7": "2026-10-26T15:20:52+01:00",
-    "ff1dc061611e3ff126b51200": "2026-10-26T15:01:04+01:00",
-    "a91541cc021c98b5061fbdc7": "2026-10-26T15:01:04+01:00",
-    "c01de450284f1b8b06be62d6": "2026-10-26T13:04:31+01:00",
-    "b1ab8e0f879eefe0076daa68": "2026-10-26T11:45:54+01:00",
-    "8b8ef74d4861fc05f00884e8": "2026-10-26T07:51:06+01:00",
-    "4b829de22f0affa783b325a8": "2026-10-26T07:51:06+01:00",
-    "c2687b4adeca1728335adf2b": "2026-10-26T07:51:06+01:00",
-    "3d2763a74147e81e2e527362": "2026-10-26T07:51:06+01:00",
-    "1679c727094e59d3e3039b73": "2026-10-26T07:51:06+01:00",
-    "90068399818aaba8747cdcd1": "2026-10-26T07:51:06+01:00",
-    "d76d60fc18f3dbc1beaf2f33": "2026-10-26T00:15:56+01:00",
-    "e3e96e08bf7d52208e8e96a4": "2026-10-26T00:11:09+01:00",
-    "aa506448154517a14687a379": "2026-10-26T00:11:08+01:00",
-    "977d16388e796f681502aa4d": "2026-10-26T00:11:06+01:00",
-    "6b80ba417c8ad50e9f1b23f7": "2026-10-26T00:11:04+01:00",
-    "d8221f3db84bc2338ee11233": "2026-10-26T00:11:04+01:00",
-    "bacc2d6c260b6717761398d6": "2026-10-26T00:11:01+01:00",
-    "fb11bbda134b92fce1e7f252": "2026-10-26T00:06:02+01:00",
-    "3edbb4c3373475b568e05eb2": "2026-10-26T00:06:02+01:00",
-    "e8f65fdae5bff964d0b67b71": "2026-10-26T00:06:02+01:00"
+    "029db0990758b3ea25394257": "2026-10-26T17:25:50+01:00"
   },
   "pending": {
-    "9995bc3a9e5eadb68598e22b": {
-      "changeId": "9995bc3a9e5eadb68598e22b",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "8213774cb6c687c2",
-        "dateIso": "2027-03-16",
-        "dateLabel": "2027-03-16",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "cb27c399fae86bec4bd8adfa": {
-      "changeId": "cb27c399fae86bec4bd8adfa",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "889b75b9459ca489",
-        "dateIso": "2027-03-30",
-        "dateLabel": "2027-03-30",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "c469cb8b6b35a31f2f879405": {
-      "changeId": "c469cb8b6b35a31f2f879405",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "38ef3c44f5b4b98e",
-        "dateIso": "2027-04-06",
-        "dateLabel": "2027-04-06",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "6d190f9ba28dd2319f8a5d58": {
-      "changeId": "6d190f9ba28dd2319f8a5d58",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "e6db978a8000826f",
-        "dateIso": "2027-04-13",
-        "dateLabel": "2027-04-13",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "1dd9a3931cfe782831fd50df": {
-      "changeId": "1dd9a3931cfe782831fd50df",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "1d98fb0853138f5d",
-        "dateIso": "2027-04-20",
-        "dateLabel": "2027-04-20",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "0a4716584f8f6be11b8d1af7": {
-      "changeId": "0a4716584f8f6be11b8d1af7",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "ce72e1c38001dbe3",
-        "dateIso": "2027-04-27",
-        "dateLabel": "2027-04-27",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "d2a913eff8cfcb73cb5cf39d": {
-      "changeId": "d2a913eff8cfcb73cb5cf39d",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "76a1258bf878ba38",
-        "dateIso": "2027-05-04",
-        "dateLabel": "2027-05-04",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "052f23e16df6ac0608563d59": {
-      "changeId": "052f23e16df6ac0608563d59",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "769b8a16e2da0b5a",
-        "dateIso": "2027-05-11",
-        "dateLabel": "2027-05-11",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "0a1d46214772e4d950fc19a9": {
-      "changeId": "0a1d46214772e4d950fc19a9",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "4ecb433cec780d2a",
-        "dateIso": "2027-05-18",
-        "dateLabel": "2027-05-18",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
-    "59e2e0063f4a348b07b6cf99": {
-      "changeId": "59e2e0063f4a348b07b6cf99",
-      "observedAt": "2026-12-28T18:58:24+01:00",
-      "organization": "Skedsmo RKH",
-      "kind": "added",
-      "event": {
-        "id": "c9ae1507720a39d9",
-        "dateIso": "2027-05-23",
-        "dateLabel": "2027-05-23",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskvelder 2027: (Planlegging pågår)",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
-      }
-    },
     "9bfee2ae5a91928a7478312d": {
       "changeId": "9bfee2ae5a91928a7478312d",
       "observedAt": "2026-12-28T18:58:24+01:00",

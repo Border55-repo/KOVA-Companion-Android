@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-24T08:31:41+01:00",
-  "checkedAt": "2026-12-27T21:58:43+01:00",
+  "updatedAt": "2026-12-29T02:32:11+01:00",
+  "checkedAt": "2026-12-29T02:32:11+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg",
-  "eventCount": 48,
+  "eventCount": 46,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "dfc9dae897ee0b79",
-      "dateIso": "2026-09-29",
-      "dateLabel": "2026-09-29",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpsmøte: Høstferie",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
-    {
-      "id": "e9aa0e21c3995031",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "19:30",
-      "type": "Interne møter",
-      "description": "AU-møte: Troika",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKSarpsborg"
-    },
     {
       "id": "79215b142557b12f",
       "dateIso": "2026-10-06",
