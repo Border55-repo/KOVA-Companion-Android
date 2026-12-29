@@ -2,6 +2,171 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "eb15fdcaa0c213c2f31c7c6e",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "dd891f8819cd51c7",
+        "dateIso": "2027-01-06",
+        "dateLabel": "2027-01-06",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "3df63bc68ba836bd77963ffa",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "eb77da5f8a7d7dc2",
+        "dateIso": "2027-01-12",
+        "dateLabel": "2027-01-12",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "e8532d2178028a8000fd846a",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "fa3dbf4972d468bb",
+        "dateIso": "2027-01-13",
+        "dateLabel": "2027-01-13",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "4c62b6b71349035db4f9c2be",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "76cf56f85ace9593",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "dbc6056e5dece83dd359dd1d",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "04bca08c6692105c",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "e033bda76031b86b8f046b1d",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "030acb1ed285888e",
+        "dateIso": "2027-01-20",
+        "dateLabel": "2027-01-20",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "c2e92feff6e0e5ce38f94489",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "6e5885b4f231845d",
+        "dateIso": "2027-01-21",
+        "dateLabel": "2027-01-21",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "79a98f0b2680400b7a914c0a",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "9fa3aacb2cd6d313",
+        "dateIso": "2027-01-26",
+        "dateLabel": "2027-01-26",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "3937d5cdf2300c090af297da",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "72f720bb7a9251bd",
+        "dateIso": "2027-01-27",
+        "dateLabel": "2027-01-27",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "c84502ef9f6d41b0824cdc85",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "added",
+      "event": {
+        "id": "8a441e42e4b1514b",
+        "dateIso": "2027-01-28",
+        "dateLabel": "2027-01-28",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
+      "changeId": "af0c32a0580386673be6dbd7",
+      "observedAt": "2026-12-29T23:28:14+01:00",
+      "organization": "OsloRKHBA",
+      "kind": "removed",
+      "event": {
+        "id": "5eff0b87b85e5c03",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Ordinærvakt OUS: Ordinærvakt OUS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OsloRKHBA"
+      }
+    },
+    {
       "changeId": "5317c25361189fd3ae7f9d49",
       "observedAt": "2026-12-28T18:58:44+01:00",
       "organization": "OsloRKHBA",
@@ -551,5 +716,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T18:58:44+01:00"
+  "updatedAt": "2026-12-29T23:28:14+01:00"
 }

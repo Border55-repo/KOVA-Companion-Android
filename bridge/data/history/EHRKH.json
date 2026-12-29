@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a542ce2107d80f07f05fb826",
+      "observedAt": "2026-12-29T23:28:04+01:00",
+      "organization": "EHRKH",
+      "kind": "added",
+      "event": {
+        "id": "11ddbc8c1f7bf398",
+        "dateIso": "2027-02-08",
+        "dateLabel": "2027-02-08",
+        "time": "18:00",
+        "type": "Rådsmøte",
+        "description": "Rådsmøte: Fysisk",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+      }
+    },
+    {
       "changeId": "ea1aa8b099d0a8ab35d0526f",
       "observedAt": "2026-12-26T17:34:58+01:00",
       "organization": "EHRKH",
@@ -1310,5 +1325,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T17:34:58+01:00"
+  "updatedAt": "2026-12-29T23:28:04+01:00"
 }

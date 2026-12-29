@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a236691fa12ec06546d3c0bd",
+      "observedAt": "2026-12-29T23:28:21+01:00",
+      "organization": "PorsgrunnRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6ac46c60f5a31649",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "Korpsmøte / rutiner på huset:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=PorsgrunnRKH"
+      }
+    },
+    {
       "changeId": "6718a1c672563ba823a403fc",
       "observedAt": "2026-12-25T01:38:43+01:00",
       "organization": "PorsgrunnRKH",
@@ -836,5 +851,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:43+01:00"
+  "updatedAt": "2026-12-29T23:28:21+01:00"
 }

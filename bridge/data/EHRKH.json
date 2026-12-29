@@ -7,10 +7,10 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-26T17:34:58+01:00",
-  "checkedAt": "2026-12-29T17:48:56+01:00",
+  "updatedAt": "2026-12-29T23:28:04+01:00",
+  "checkedAt": "2026-12-29T23:28:04+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH",
-  "eventCount": 37,
+  "eventCount": 38,
   "changes": {
     "added": 1,
     "removed": 0,
@@ -339,6 +339,15 @@
       "time": "19:00",
       "type": "Interne møter",
       "description": "Valgmøte: Hjelpekorpset",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
+    },
+    {
+      "id": "11ddbc8c1f7bf398",
+      "dateIso": "2027-02-08",
+      "dateLabel": "2027-02-08",
+      "time": "18:00",
+      "type": "Rådsmøte",
+      "description": "Rådsmøte: Fysisk",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=EHRKH"
     },
     {
