@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "367c58cc903651c4c5a41f7c",
+      "observedAt": "2026-12-29T17:49:05+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "89b41807831ba34a",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Møte om KSOR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "b7fc0d9f34a378a8c91ecff4",
       "observedAt": "2026-12-28T08:23:31+01:00",
       "organization": "HaldenRKH",
@@ -3407,5 +3422,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T08:23:31+01:00"
+  "updatedAt": "2026-12-29T17:49:05+01:00"
 }

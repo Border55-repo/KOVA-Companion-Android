@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-27T10:37:55+01:00",
-  "checkedAt": "2026-12-28T08:23:33+01:00",
+  "updatedAt": "2026-12-29T17:49:06+01:00",
+  "checkedAt": "2026-12-29T17:49:06+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 57,
+  "eventCount": 56,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "0213eeb05183d30c",
-      "dateIso": "2026-09-30",
-      "dateLabel": "2026-09-30",
-      "time": "18:00",
-      "type": "Interne møter",
-      "description": "Styremøte:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "be6b2fc0cf988d1a",
       "dateIso": "2026-10-01",

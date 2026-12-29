@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1db1e89a6a0ed4f116e5cf6a",
+      "observedAt": "2026-12-29T17:49:06+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "0213eeb05183d30c",
+        "dateIso": "2026-09-30",
+        "dateLabel": "2026-09-30",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Styremøte:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "dce48bfc4d4b8ed2d0bc2674",
       "observedAt": "2026-12-27T10:37:55+01:00",
       "organization": "LaksevaagRKH",
@@ -1985,5 +2000,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T10:37:55+01:00"
+  "updatedAt": "2026-12-29T17:49:06+01:00"
 }
