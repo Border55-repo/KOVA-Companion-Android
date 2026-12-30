@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-29T23:28:09+01:00",
-  "checkedAt": "2026-12-29T23:28:09+01:00",
+  "updatedAt": "2026-12-30T23:55:49+01:00",
+  "checkedAt": "2026-12-30T23:55:49+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH",
   "eventCount": 113,
   "changes": {
-    "added": 0,
+    "added": 1,
     "removed": 1,
-    "changed": 3
+    "changed": 0
   },
   "events": [
-    {
-      "id": "1af8faa9b6129916",
-      "dateIso": "2026-10-01",
-      "dateLabel": "2026-10-01",
-      "time": "18:00",
-      "type": "Aktivitet",
-      "description": "RC Nordhordland: Dåp av RC Nordhordland",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
-    },
     {
       "id": "ed1a9d2f5f304a43",
       "dateIso": "2026-10-03",
@@ -546,6 +537,15 @@
       "time": "21:00",
       "type": "Sanitetsvakt",
       "description": "Nyttårsvakt 2026!: Sanitetsvakt - Bergen Sentrum - (Tidspunkt ikke bekreftet)",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+    },
+    {
+      "id": "15e739ea45fd45c2",
+      "dateIso": "2027-01-11",
+      "dateLabel": "2027-01-11",
+      "time": "18:00",
+      "type": "Rådsmøte",
+      "description": "Lokalrådsmøte 2027: Lokalrådsmøte 01-2027",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
     },
     {
