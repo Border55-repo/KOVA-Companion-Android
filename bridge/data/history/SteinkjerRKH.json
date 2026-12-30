@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "6b72513006f705339bb8f0aa",
+      "observedAt": "2026-12-30T11:03:09+01:00",
+      "organization": "SteinkjerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "c9479672cb0f4bc9",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "00:00",
+        "type": "Dugnad",
+        "description": "Dugnad - Oktober: Dugnad - Generelt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SteinkjerRKH"
+      }
+    },
+    {
       "changeId": "f42c62e399f9ec14ff7fa7ef",
       "observedAt": "2026-12-28T01:40:13+01:00",
       "organization": "SteinkjerRKH",
@@ -1034,5 +1049,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T01:40:13+01:00"
+  "updatedAt": "2026-12-30T11:03:09+01:00"
 }

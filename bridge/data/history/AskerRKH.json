@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c90add397dfff8668d643869",
+      "observedAt": "2026-12-30T11:03:23+01:00",
+      "organization": "AskerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "6273722fa2017f30",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Ekstraordinær korpskveld - kun godkjente : Førstehjelp",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=AskerRKH"
+      }
+    },
+    {
       "changeId": "3658f9fb74f9ceb40c3fb588",
       "observedAt": "2026-12-29T17:49:11+01:00",
       "organization": "AskerRKH",
@@ -1097,5 +1112,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T17:49:11+01:00"
+  "updatedAt": "2026-12-30T11:03:23+01:00"
 }

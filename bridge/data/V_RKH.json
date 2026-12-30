@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-28T01:40:18+01:00",
-  "checkedAt": "2026-12-29T09:47:42+01:00",
+  "updatedAt": "2026-12-30T11:03:14+01:00",
+  "checkedAt": "2026-12-30T11:03:14+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH",
-  "eventCount": 43,
+  "eventCount": 85,
   "changes": {
-    "added": 0,
+    "added": 43,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "a05b49f32da865ea",
-      "dateIso": "2026-10-01",
-      "dateLabel": "2026-10-01",
-      "time": "21:00",
-      "type": "Sanitetsvakt",
-      "description": "UKAiÅS 2026: Festkveld: åpning av UKA",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-    },
     {
       "id": "55cb82eb60f8dd7a",
       "dateIso": "2026-10-03",
@@ -402,6 +393,393 @@
       "time": "15:30",
       "type": "Sanitetsvakt",
       "description": "Barnefyrverkeri Drøbak 2026: Barnefyrverkeri Drøbakk Havn",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "13ca0fbc88195572",
+      "dateIso": "2027-01-05",
+      "dateLabel": "2027-01-05",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "082e55b5e2f3f4bc",
+      "dateIso": "2027-01-12",
+      "dateLabel": "2027-01-12",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "8ce0162b8972b173",
+      "dateIso": "2027-01-19",
+      "dateLabel": "2027-01-19",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - hypotermi",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "f32a1dd6f316c789",
+      "dateIso": "2027-01-26",
+      "dateLabel": "2027-01-26",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Sosialt",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "2f065473789f6853",
+      "dateIso": "2027-02-02",
+      "dateLabel": "2027-02-02",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "76e50eb2e6308101",
+      "dateIso": "2027-02-09",
+      "dateLabel": "2027-02-09",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "0a33de18e3976de5",
+      "dateIso": "2027-02-16",
+      "dateLabel": "2027-02-16",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - blødningskontroll",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "99e5e1bfc5edbee6",
+      "dateIso": "2027-02-23",
+      "dateLabel": "2027-02-23",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "b532fedfdc04cda8",
+      "dateIso": "2027-03-02",
+      "dateLabel": "2027-03-02",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "c8b5fb7fbfdfc67b",
+      "dateIso": "2027-03-09",
+      "dateLabel": "2027-03-09",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "c525a7da117f5a1c",
+      "dateIso": "2027-03-16",
+      "dateLabel": "2027-03-16",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - psykososial førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "3a4c25ea29b88fe4",
+      "dateIso": "2027-03-23",
+      "dateLabel": "2027-03-23",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - samband",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "3e6adb9dfa7b3038",
+      "dateIso": "2027-03-30",
+      "dateLabel": "2027-03-30",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "9ec4accf4d842b61",
+      "dateIso": "2027-04-06",
+      "dateLabel": "2027-04-06",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "79813e69c10fa610",
+      "dateIso": "2027-04-13",
+      "dateLabel": "2027-04-13",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "98120700ce433433",
+      "dateIso": "2027-04-20",
+      "dateLabel": "2027-04-20",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sykdom",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "27f9b4bbadd9efa3",
+      "dateIso": "2027-04-27",
+      "dateLabel": "2027-04-27",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "57864912770d481f",
+      "dateIso": "2027-05-04",
+      "dateLabel": "2027-05-04",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "7c8b3f0c987b9127",
+      "dateIso": "2027-05-11",
+      "dateLabel": "2027-05-11",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "d75d995a19e2df22",
+      "dateIso": "2027-05-18",
+      "dateLabel": "2027-05-18",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - samvirke mellom nødetater",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "8d6d5aa35af12425",
+      "dateIso": "2027-05-25",
+      "dateLabel": "2027-05-25",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "091012e4d5545682",
+      "dateIso": "2027-06-01",
+      "dateLabel": "2027-06-01",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "0c2cf54a37444123",
+      "dateIso": "2027-06-08",
+      "dateLabel": "2027-06-08",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sommerfest",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "db1cd2fd82a4c7c2",
+      "dateIso": "2027-08-10",
+      "dateLabel": "2027-08-10",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "ac62bb367506d8c8",
+      "dateIso": "2027-08-17",
+      "dateLabel": "2027-08-17",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "a6ff1e19665b0d68",
+      "dateIso": "2027-08-24",
+      "dateLabel": "2027-08-24",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - ???",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "dfa955a7aad2a9ec",
+      "dateIso": "2027-08-31",
+      "dateLabel": "2027-08-31",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "9b841f72cc516519",
+      "dateIso": "2027-09-07",
+      "dateLabel": "2027-09-07",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "e6ad64b7c06b9d04",
+      "dateIso": "2027-09-14",
+      "dateLabel": "2027-09-14",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "b903b4c4089c0d51",
+      "dateIso": "2027-09-21",
+      "dateLabel": "2027-09-21",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - ???",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "816282dcffcbc1b7",
+      "dateIso": "2027-09-28",
+      "dateLabel": "2027-09-28",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "b2eca8e20b6d1545",
+      "dateIso": "2027-10-05",
+      "dateLabel": "2027-10-05",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "f21a2b4364d11a2f",
+      "dateIso": "2027-10-12",
+      "dateLabel": "2027-10-12",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "5c4c4dd5c67507cf",
+      "dateIso": "2027-10-19",
+      "dateLabel": "2027-10-19",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - ???",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "5ed830a75747faed",
+      "dateIso": "2027-10-26",
+      "dateLabel": "2027-10-26",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "1148d04e96744588",
+      "dateIso": "2027-11-02",
+      "dateLabel": "2027-11-02",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "79ab7157a7bb06ef",
+      "dateIso": "2027-11-09",
+      "dateLabel": "2027-11-09",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "e0a34eb53bb13a3c",
+      "dateIso": "2027-11-16",
+      "dateLabel": "2027-11-16",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - ???",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "ff44c55b9bc524ba",
+      "dateIso": "2027-11-23",
+      "dateLabel": "2027-11-23",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - ???",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "36732d61ff4ab229",
+      "dateIso": "2027-11-30",
+      "dateLabel": "2027-11-30",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - sosialkveld",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "736e92857937762d",
+      "dateIso": "2027-12-07",
+      "dateLabel": "2027-12-07",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - søksøvelse",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "1e80ab3c2fe1adfc",
+      "dateIso": "2027-12-14",
+      "dateLabel": "2027-12-14",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - førstehjelp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+    },
+    {
+      "id": "bf0a45111d15ba4c",
+      "dateIso": "2027-12-21",
+      "dateLabel": "2027-12-21",
+      "time": "18:00",
+      "type": "Korpskveld",
+      "description": "Korpskveld : Korpskveld - Søk etter julepresanger? Hmmm mystisk.",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
     }
   ]
