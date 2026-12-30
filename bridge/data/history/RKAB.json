@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e6219004efe378efe7e77abc",
+      "observedAt": "2026-12-30T03:54:02+01:00",
+      "organization": "RKAB",
+      "kind": "added",
+      "event": {
+        "id": "451a6ace0a7f2535",
+        "dateIso": "2027-12-29",
+        "dateLabel": "2027-12-29",
+        "time": "16:00",
+        "type": "Ambulansevakt",
+        "description": "Bergen Travpark 2027: V65",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
+      "changeId": "a2624fecfd0fd599dfc0632d",
+      "observedAt": "2026-12-30T03:54:02+01:00",
+      "organization": "RKAB",
+      "kind": "removed",
+      "event": {
+        "id": "2350c6abaa2b9b3e",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "06:30",
+        "type": "Øvelse",
+        "description": "Katastrofe øvelse Haakonsvern: Katastrofeøvelse Haakonsvern",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+      }
+    },
+    {
       "changeId": "e547a03e831ca439d1164441",
       "observedAt": "2026-12-29T02:32:05+01:00",
       "organization": "RKAB",
@@ -3608,5 +3638,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T02:32:05+01:00"
+  "updatedAt": "2026-12-30T03:54:02+01:00"
 }

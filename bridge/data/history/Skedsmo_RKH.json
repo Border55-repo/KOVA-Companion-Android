@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "200e9116ad4c09abad362f50",
+      "observedAt": "2026-12-30T03:54:00+01:00",
+      "organization": "Skedsmo RKH",
+      "kind": "removed",
+      "event": {
+        "id": "edc6fceb1e4ac91a",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "BAP møte: BAP møte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Skedsmo+RKH"
+      }
+    },
+    {
       "changeId": "ef83e73c60cb858519f6eb67",
       "observedAt": "2026-12-28T18:58:24+01:00",
       "organization": "Skedsmo RKH",
@@ -2255,5 +2270,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T18:58:24+01:00"
+  "updatedAt": "2026-12-30T03:54:00+01:00"
 }
