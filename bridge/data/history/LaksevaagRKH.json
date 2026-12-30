@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "19422d479255f3707be9827d",
+      "observedAt": "2026-12-30T18:35:52+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "be6b2fc0cf988d1a",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "15:00",
+        "type": "Aktivitet",
+        "description": "Landsmøte 2026:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
+      "changeId": "52f99e906d35494342ce2de8",
+      "observedAt": "2026-12-30T18:35:52+01:00",
+      "organization": "LaksevaagRKH",
+      "kind": "removed",
+      "event": {
+        "id": "10faad99c96df692",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Rus og luftveishåndtering: Anestesisykepleier fra Haukeland kommer å undervise oss",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
+      }
+    },
+    {
       "changeId": "1db1e89a6a0ed4f116e5cf6a",
       "observedAt": "2026-12-29T17:49:06+01:00",
       "organization": "LaksevaagRKH",
@@ -2000,5 +2030,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T17:49:06+01:00"
+  "updatedAt": "2026-12-30T18:35:52+01:00"
 }

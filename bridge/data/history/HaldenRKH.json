@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "07d3687dd70b2d1ad7fc7e14",
+      "observedAt": "2026-12-30T18:35:48+01:00",
+      "organization": "HaldenRKH",
+      "kind": "added",
+      "event": {
+        "id": "24c34df50643d2d1",
+        "dateIso": "2027-01-03",
+        "dateLabel": "2027-01-03",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansekjøring for Sykehuset Østfold: Julekjøring",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
+      "changeId": "652b6d390aa2cc4b2f6f1cfa",
+      "observedAt": "2026-12-30T18:35:48+01:00",
+      "organization": "HaldenRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3ccc5996c7a0dd48",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "18:30",
+        "type": "Eksterne møter",
+        "description": "Samarbeidsmøter i Østfold: Møte med alle opplæringsansvarlige i ØRKH",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=HaldenRKH"
+      }
+    },
+    {
       "changeId": "367c58cc903651c4c5a41f7c",
       "observedAt": "2026-12-29T17:49:05+01:00",
       "organization": "HaldenRKH",
@@ -3422,5 +3452,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T17:49:05+01:00"
+  "updatedAt": "2026-12-30T18:35:48+01:00"
 }

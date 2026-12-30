@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "b44952d8172e9d98b111a2c3",
+      "observedAt": "2026-12-30T18:36:00+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "53afeb6d191c17ba",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "17:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld 2026: Førstehjelpsøvelse i Asker",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "f761e33c071f9d9ea8d14d0c",
       "observedAt": "2026-12-29T02:32:16+01:00",
       "organization": "BærumRKH",
@@ -2390,5 +2405,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T02:32:16+01:00"
+  "updatedAt": "2026-12-30T18:36:00+01:00"
 }

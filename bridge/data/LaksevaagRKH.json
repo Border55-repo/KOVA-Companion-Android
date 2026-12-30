@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-29T17:49:06+01:00",
-  "checkedAt": "2026-12-29T17:49:06+01:00",
+  "updatedAt": "2026-12-30T18:35:52+01:00",
+  "checkedAt": "2026-12-30T18:35:52+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH",
-  "eventCount": 56,
+  "eventCount": 54,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "be6b2fc0cf988d1a",
-      "dateIso": "2026-10-01",
-      "dateLabel": "2026-10-01",
-      "time": "15:00",
-      "type": "Aktivitet",
-      "description": "Landsmøte 2026:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
-    {
-      "id": "10faad99c96df692",
-      "dateIso": "2026-10-01",
-      "dateLabel": "2026-10-01",
-      "time": "18:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld: Rus og luftveishåndtering: Anestesisykepleier fra Haukeland kommer å undervise oss",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LaksevaagRKH"
-    },
     {
       "id": "149b2c7c57da5785",
       "dateIso": "2026-10-02",

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c99283094dc2161ce17b6901",
+      "observedAt": "2026-12-30T18:35:55+01:00",
+      "organization": "LillehammerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3b1212b5954b9ad0",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Punkter fra: Nasjonal veileder for redningstjenesten ved søk etter savnet person på land: Medlemskveld",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=LillehammerRKH"
+      }
+    },
+    {
       "changeId": "5550f85207851ab0f64098ac",
       "observedAt": "2026-12-21T11:11:01+01:00",
       "organization": "LillehammerRKH",
@@ -1469,5 +1484,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T11:11:01+01:00"
+  "updatedAt": "2026-12-30T18:35:55+01:00"
 }

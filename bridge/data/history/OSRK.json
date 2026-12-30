@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4195406ca6f9e0ffe4d63327",
+      "observedAt": "2026-12-30T18:35:58+01:00",
+      "organization": "OSRK",
+      "kind": "removed",
+      "event": {
+        "id": "0dbd0810ccc5960f",
+        "dateIso": "2026-10-01",
+        "dateLabel": "2026-10-01",
+        "time": "16:30",
+        "type": "Sanitetsvakt",
+        "description": "Bergen Live: HJERTEBANK PÅ KUVENTRÆ",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=OSRK"
+      }
+    },
+    {
       "changeId": "37dd6c39f5552e006c7f204e",
       "observedAt": "2026-12-28T08:23:35+01:00",
       "organization": "OSRK",
@@ -581,5 +596,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T08:23:35+01:00"
+  "updatedAt": "2026-12-30T18:35:58+01:00"
 }

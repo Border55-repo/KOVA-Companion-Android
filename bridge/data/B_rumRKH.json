@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-29T02:32:16+01:00",
-  "checkedAt": "2026-12-29T23:28:24+01:00",
+  "updatedAt": "2026-12-30T18:36:00+01:00",
+  "checkedAt": "2026-12-30T18:36:00+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH",
-  "eventCount": 93,
+  "eventCount": 92,
   "changes": {
     "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "53afeb6d191c17ba",
-      "dateIso": "2026-10-01",
-      "dateLabel": "2026-10-01",
-      "time": "17:30",
-      "type": "Korpskveld",
-      "description": "Korpskveld 2026: Førstehjelpsøvelse i Asker",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
-    },
     {
       "id": "4f76866fdcef4a43",
       "dateIso": "2026-10-02",
