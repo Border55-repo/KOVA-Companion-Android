@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "bcda77901958437c50d2370f",
+      "observedAt": "2026-12-31T04:19:17+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "7e7c339d5ce33a2b",
+        "dateIso": "2027-01-19",
+        "dateLabel": "2027-01-19",
+        "time": "18:00",
+        "type": "Eksterne møter",
+        "description": "Område møte: For ledelsen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
+      "changeId": "d6b0fc0002e2cd96d020a6fe",
+      "observedAt": "2026-12-31T04:19:17+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "29d5416ccb9d287d",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "18:00",
+        "type": "Aktivitet",
+        "description": "KFØR :",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
+      "changeId": "080a2516d1f90b804f93a8e9",
+      "observedAt": "2026-12-31T04:19:17+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "3ef1ae9f749211a8",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "20:00",
+        "type": "Sanitetsvakt",
+        "description": "VAKT AVLYST- Vakt - Lysfestival på fjell festning: Ikke bekreftet enda, tidspunkt kan endre seg, men dato er riktig",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "034b42c3168aec008b191ee8",
       "observedAt": "2026-12-30T03:54:07+01:00",
       "organization": "SRKH",
@@ -1355,5 +1400,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T03:54:07+01:00"
+  "updatedAt": "2026-12-31T04:19:17+01:00"
 }

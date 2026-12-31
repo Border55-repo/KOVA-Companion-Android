@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://www.kova.no/Events.aspx",
-  "updatedAt": "2026-12-30T03:53:56+01:00",
-  "count": 37,
+  "updatedAt": "2026-12-31T04:19:07+01:00",
+  "count": 36,
   "helpCorpsCount": 34,
   "organizations": [
     {
@@ -179,11 +179,6 @@
       "name": "Bergen Røde Kors Ambulansen",
       "code": "RKAB",
       "category": "ambulanse"
-    },
-    {
-      "name": "Os Røde Kors",
-      "code": "OSRK",
-      "category": "annet"
     },
     {
       "name": "Stavanger Røde Kors Omsorg",

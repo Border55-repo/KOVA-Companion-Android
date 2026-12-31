@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-30T03:54:07+01:00",
-  "checkedAt": "2026-12-30T03:54:07+01:00",
+  "updatedAt": "2026-12-31T04:19:17+01:00",
+  "checkedAt": "2026-12-31T04:19:17+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH",
-  "eventCount": 34,
+  "eventCount": 33,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "29d5416ccb9d287d",
-      "dateIso": "2026-10-02",
-      "dateLabel": "2026-10-02",
-      "time": "18:00",
-      "type": "Aktivitet",
-      "description": "KFØR :",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
-    },
-    {
-      "id": "3ef1ae9f749211a8",
-      "dateIso": "2026-10-02",
-      "dateLabel": "2026-10-02",
-      "time": "20:00",
-      "type": "Sanitetsvakt",
-      "description": "VAKT AVLYST- Vakt - Lysfestival på fjell festning: Ikke bekreftet enda, tidspunkt kan endre seg, men dato er riktig",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
-    },
     {
       "id": "17aef249f3593d27",
       "dateIso": "2026-10-03",
@@ -258,6 +240,15 @@
       "time": "14:00",
       "type": "Korpskveld",
       "description": "Korpskveld : Plivo i Fusa dag 2.",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+    },
+    {
+      "id": "7e7c339d5ce33a2b",
+      "dateIso": "2027-01-19",
+      "dateLabel": "2027-01-19",
+      "time": "18:00",
+      "type": "Eksterne møter",
+      "description": "Område møte: For ledelsen",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
     },
     {

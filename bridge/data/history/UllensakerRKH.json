@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a4368bf03b7b4ccd49ef9946",
+      "observedAt": "2026-12-31T04:19:11+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4ee67c15e1399d8b",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "09:15",
+        "type": "Sanitetsvakt",
+        "description": "Landsmøte, The Qube: Oppmøte på huset kl 09:15, vakta starter kl 10:00.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "49abf63520da76cd758f6ba7",
+      "observedAt": "2026-12-31T04:19:11+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "818ec42cd9e0c5a5",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "15:30",
+        "type": "Sanitetsvakt",
+        "description": "Landsmøte, The Qube: Oppmøte på huset kl 15:30, vakta starter kl 16:00.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "c2e532c6fd29d2a7cd596d38",
       "observedAt": "2026-12-29T02:32:01+01:00",
       "organization": "UllensakerRKH",
@@ -3035,5 +3065,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T02:32:01+01:00"
+  "updatedAt": "2026-12-31T04:19:11+01:00"
 }

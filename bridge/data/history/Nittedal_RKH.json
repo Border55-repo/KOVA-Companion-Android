@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "35338ba19560b7c8224575d1",
+      "observedAt": "2026-12-31T04:19:09+01:00",
+      "organization": "Nittedal RKH",
+      "kind": "removed",
+      "event": {
+        "id": "3f12f46659a3f977",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "18:00",
+        "type": "Ambulansevakt",
+        "description": "Ambulansevakt: Suppleringsvakt for AMK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Nittedal+RKH"
+      }
+    },
+    {
       "changeId": "f0fb264b0e377ec9ac37deaa",
       "observedAt": "2026-12-29T17:48:57+01:00",
       "organization": "Nittedal RKH",
@@ -2324,5 +2339,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T17:48:57+01:00"
+  "updatedAt": "2026-12-31T04:19:09+01:00"
 }

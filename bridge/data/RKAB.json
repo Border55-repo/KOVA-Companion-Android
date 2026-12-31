@@ -7,25 +7,16 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-30T03:54:02+01:00",
-  "checkedAt": "2026-12-30T03:54:02+01:00",
+  "updatedAt": "2026-12-31T04:19:15+01:00",
+  "checkedAt": "2026-12-31T04:19:15+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 203,
+  "eventCount": 202,
   "changes": {
-    "added": 1,
+    "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "5fed9c8242a85e3f",
-      "dateIso": "2026-10-02",
-      "dateLabel": "2026-10-02",
-      "time": "16:00",
-      "type": "Ambulansevakt",
-      "description": "AMK Okotber 2026: Fredag",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
-    },
     {
       "id": "484d13ccb84af30e",
       "dateIso": "2026-10-05",
