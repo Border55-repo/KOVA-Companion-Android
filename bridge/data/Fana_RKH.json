@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-29T09:47:34+01:00",
-  "checkedAt": "2026-12-30T11:03:09+01:00",
+  "updatedAt": "2026-12-31T12:16:34+01:00",
+  "checkedAt": "2026-12-31T12:16:34+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 48,
+  "eventCount": 47,
   "changes": {
     "added": 0,
-    "removed": 2,
+    "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "9812be7d585f1ce6",
-      "dateIso": "2026-10-02",
-      "dateLabel": "2026-10-02",
-      "time": "17:30",
-      "type": "Interne kurs",
-      "description": "KFØR:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "d3e34af8b8747036",
       "dateIso": "2026-10-03",

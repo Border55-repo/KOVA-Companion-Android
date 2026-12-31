@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cdb910acd65a73e091274d81",
+      "observedAt": "2026-12-31T12:16:34+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "9812be7d585f1ce6",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "17:30",
+        "type": "Interne kurs",
+        "description": "KFØR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "443ea29b4bdd54aa689255ca",
       "observedAt": "2026-12-29T09:47:34+01:00",
       "organization": "Fana RKH",
@@ -1625,5 +1640,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T09:47:34+01:00"
+  "updatedAt": "2026-12-31T12:16:34+01:00"
 }

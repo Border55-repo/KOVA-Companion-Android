@@ -2,6 +2,60 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4331ee57dfa20d235d6dbd5e",
+      "observedAt": "2026-12-31T12:16:48+01:00",
+      "organization": "BærumRKH",
+      "kind": "added",
+      "event": {
+        "id": "a42bd2efb3bdcdd9",
+        "dateIso": "2026-12-31",
+        "dateLabel": "2026-12-31",
+        "time": "19:00",
+        "type": "Ambulansevakt",
+        "description": "RK34: Supplering for OUS: På forespørsel OUS vakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "582501e5c107583dce497006",
+      "observedAt": "2026-12-31T12:16:48+01:00",
+      "organization": "BærumRKH",
+      "kind": "changed",
+      "event": {
+        "id": "f37c6911aeeac644",
+        "dateIso": "2027-01-09",
+        "dateLabel": "2027-01-09",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "RK34: Supplering for OUS: Ordninær OUS vakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      },
+      "oldEvent": {
+        "id": "abf4416e276cefef",
+        "dateIso": "2027-01-09",
+        "dateLabel": "2027-01-09",
+        "time": "10:00",
+        "type": "Ambulansevakt",
+        "description": "RK34: Supplering for OUS: Ordinær OUS vakt",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
+      "changeId": "7f47490767ee27650e39371d",
+      "observedAt": "2026-12-31T12:16:48+01:00",
+      "organization": "BærumRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4f76866fdcef4a43",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "17:00",
+        "type": "Sanitetsvakt",
+        "description": "Konsert: Duran Duran: Unity Arena",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=B%C3%A6rumRKH"
+      }
+    },
+    {
       "changeId": "b44952d8172e9d98b111a2c3",
       "observedAt": "2026-12-30T18:36:00+01:00",
       "organization": "BærumRKH",
@@ -2405,5 +2459,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T18:36:00+01:00"
+  "updatedAt": "2026-12-31T12:16:48+01:00"
 }

@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "734547aebad9b4484c093f75",
+      "observedAt": "2026-12-31T12:16:36+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "7a2ae641417b9014",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "16:00",
+        "type": "Interne kurs",
+        "description": "Grunnkursrekken 2026: Kvalifisert søk og redning (KSOR) - Barmarkshelg",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "6a130040fa69f6d580026d33",
       "observedAt": "2026-12-30T11:03:12+01:00",
       "organization": "TRKH",
@@ -794,5 +809,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T11:03:12+01:00"
+  "updatedAt": "2026-12-31T12:16:36+01:00"
 }
