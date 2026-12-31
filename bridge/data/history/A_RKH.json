@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c73b87a4523942a8e8cb4950",
+      "observedAt": "2026-12-31T19:51:19+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "32dc378d921115ad",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "00:00",
+        "type": "Sanitetsvakt",
+        "description": "Vassendgutane konsert: Konsert fredag 2 oktober",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "83129a434542963fee752b31",
       "observedAt": "2026-12-25T01:38:46+01:00",
       "organization": "AÅRKH",
@@ -317,5 +332,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:38:46+01:00"
+  "updatedAt": "2026-12-31T19:51:19+01:00"
 }

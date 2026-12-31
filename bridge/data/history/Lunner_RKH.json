@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "91c20e83b39d00fb2332d6ae",
+      "observedAt": "2026-12-31T19:51:17+01:00",
+      "organization": "Lunner RKH",
+      "kind": "removed",
+      "event": {
+        "id": "edc5e603c0f5f314",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "07:00",
+        "type": "Eksterne møter",
+        "description": "Landsmøte Norges Røde Kors: Observatør Oppland RK",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "51070b69308f64435bafa174",
       "observedAt": "2026-12-30T18:35:57+01:00",
       "organization": "Lunner RKH",
@@ -1421,5 +1436,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T18:35:57+01:00"
+  "updatedAt": "2026-12-31T19:51:17+01:00"
 }
