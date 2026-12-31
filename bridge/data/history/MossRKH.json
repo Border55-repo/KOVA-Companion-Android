@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "59bc7e777d7e45541ff78856",
+      "observedAt": "2027-01-01T00:56:08+01:00",
+      "organization": "MossRKH",
+      "kind": "added",
+      "event": {
+        "id": "518b7b170150690b",
+        "dateIso": "2027-06-05",
+        "dateLabel": "2027-06-05",
+        "time": "00:00",
+        "type": "Ambulansevakt",
+        "description": "Aurskog Høland Rally 2027: Ambulansevakt - mer info kommer senere. Men sett gjerne av datoen",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MossRKH"
+      }
+    },
+    {
       "changeId": "92cfaf9c4c438f16bde97a12",
       "observedAt": "2026-12-28T18:58:40+01:00",
       "organization": "MossRKH",
@@ -1907,5 +1922,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T18:58:40+01:00"
+  "updatedAt": "2027-01-01T00:56:08+01:00"
 }

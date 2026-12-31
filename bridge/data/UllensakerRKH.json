@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-31T04:19:11+01:00",
-  "checkedAt": "2026-12-31T19:51:11+01:00",
+  "updatedAt": "2027-01-01T00:55:43+01:00",
+  "checkedAt": "2027-01-01T00:55:43+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 116,
+  "eventCount": 114,
   "changes": {
     "added": 0,
     "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "8ebca93297323b88",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "08:00",
-      "type": "Sanitetsvakt",
-      "description": "Landsmøte, The Qube: Oppmøte på huset kl 09:15, vakta starter kl 10:00",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "50f099fbb2381417",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "15:30",
-      "type": "Sanitetsvakt",
-      "description": "Landsmøte, The Qube: Oppmøte på huset kl 15:30, vakta starter kl 16:00.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "4d0609102f77e173",
       "dateIso": "2026-10-04",

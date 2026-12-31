@@ -2,6 +2,96 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0a0f2dbe3f6219325f82105f",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "e305f906bca3297a",
+        "dateIso": "2027-01-04",
+        "dateLabel": "2027-01-04",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: Årets første: Januar - Lasagnesuppe",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "b3d20aa4f0a44cd1a0d37e41",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "d4df7215bcca83e7",
+        "dateIso": "2027-02-01",
+        "dateLabel": "2027-02-01",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: Februar: meny kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "670fb2a29e16b084355a2297",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "d864f2ea8f900ffe",
+        "dateIso": "2027-03-01",
+        "dateLabel": "2027-03-01",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: Mars: meny kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "a23c95a0af38dbea0b0c9b49",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "bd40deaf9a561f4d",
+        "dateIso": "2027-04-05",
+        "dateLabel": "2027-04-05",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: April: meny kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "fa86a981120c7f59414d244b",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "f3fd794eac976979",
+        "dateIso": "2027-05-03",
+        "dateLabel": "2027-05-03",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: Mai: meny kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
+      "changeId": "dc0227348cfb51a6787c363d",
+      "observedAt": "2027-01-01T00:55:49+01:00",
+      "organization": "Bergen RKH",
+      "kind": "added",
+      "event": {
+        "id": "54edee9aec1336c1",
+        "dateIso": "2027-06-07",
+        "dateLabel": "2027-06-07",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Middag og informasjonsmøte: Juni: meny kommer",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Bergen+RKH"
+      }
+    },
+    {
       "changeId": "3fc37c8489f6b4cd4a3167d8",
       "observedAt": "2026-12-29T09:47:43+01:00",
       "organization": "Bergen RKH",
@@ -2990,5 +3080,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T09:47:43+01:00"
+  "updatedAt": "2027-01-01T00:55:49+01:00"
 }

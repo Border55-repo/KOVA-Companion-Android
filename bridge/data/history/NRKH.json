@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "81c1c039388cd4aefc4018c6",
+      "observedAt": "2027-01-01T00:56:11+01:00",
+      "organization": "NRKH",
+      "kind": "removed",
+      "event": {
+        "id": "ed1a9d2f5f304a43",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "12:00",
+        "type": "Båtvakt",
+        "description": "Patrulje/trening, Nordhordland 66: Patrulje/trening, Nordhordland 66",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=NRKH"
+      }
+    },
+    {
       "changeId": "c5f0dc34931b4d1e5784de84",
       "observedAt": "2026-12-30T23:55:49+01:00",
       "organization": "NRKH",
@@ -1976,5 +1991,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T23:55:49+01:00"
+  "updatedAt": "2027-01-01T00:56:11+01:00"
 }

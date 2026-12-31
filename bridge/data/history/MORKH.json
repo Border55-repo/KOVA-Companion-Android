@@ -2,6 +2,129 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "0a2e5f51b0cc16c738d52b3c",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "added",
+      "event": {
+        "id": "4c23cfe0da56372e",
+        "dateIso": "2027-02-21",
+        "dateLabel": "2027-02-21",
+        "time": "12:00",
+        "type": "Aktivitet",
+        "description": "OPPRYDNINGSTEAM: <3",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "da01c23f2d364240a2a64c85",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "4a3df5b5bf3f2891",
+        "dateIso": "2027-03-04",
+        "dateLabel": "2027-03-04",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "ÅRSMØTE MORK: Egen påmelding kommer.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "1cb8ae64c7b41611",
+        "dateIso": "2027-03-04",
+        "dateLabel": "2027-03-04",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "EKSTRAODINÆRT ÅRSMØTE: Egen påmelding kommer.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "8eb4ebe331cd0708df91cb4b",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "changed",
+      "event": {
+        "id": "cd4091dcffe1fec8",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - AFØR (og noen VFØR): COREPULS og RETTS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      },
+      "oldEvent": {
+        "id": "e3d0eff63ecda225",
+        "dateIso": "2027-06-15",
+        "dateLabel": "2027-06-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "KORPSKVELD - ALLE (Mest AFØR): COREPULS og RETTS",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "59f4a893a22790614422ef55",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "09795338ad47d76f",
+        "dateIso": "2026-10-02",
+        "dateLabel": "2026-10-02",
+        "time": "16:45",
+        "type": "Sanitetsvakt",
+        "description": "Travvakt LAG 4: Trav fredag oppmøte RK huset 16:45 første løp 17:15 siste løp ca 20:05",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "e05ba9d3dbae26ca0a34e935",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "2c938509ec977d7f",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "08:45",
+        "type": "Ambulansevakt",
+        "description": "Rally Trøgstad 2026: KO. På plass kl. 09:30",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "fca412566f0cb595d47f6340",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "e022abc7594c727e",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "10:15",
+        "type": "Ambulansevakt",
+        "description": "Rally Trøgstad 2026: Mysen 385. På plass kl 11:00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
+      "changeId": "660003ed215dff8839bf8e08",
+      "observedAt": "2027-01-01T00:55:59+01:00",
+      "organization": "MORKH",
+      "kind": "removed",
+      "event": {
+        "id": "865f9341f0fdf4bd",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "10:45",
+        "type": "Ambulansevakt",
+        "description": "Rally Trøgstad 2026: Sarpsborg 383. På plass 10:45",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=MORKH"
+      }
+    },
+    {
       "changeId": "299f9b3fc2d4600908656b12",
       "observedAt": "2026-12-28T18:58:38+01:00",
       "organization": "MORKH",
@@ -4553,5 +4676,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T18:58:38+01:00"
+  "updatedAt": "2027-01-01T00:55:59+01:00"
 }
