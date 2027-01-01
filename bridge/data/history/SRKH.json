@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "a4e78941047103dedc7c020a",
+      "observedAt": "2027-01-01T05:52:59+01:00",
+      "organization": "SRKH",
+      "kind": "added",
+      "event": {
+        "id": "51fd7476badb23f9",
+        "dateIso": "2027-01-07",
+        "dateLabel": "2027-01-07",
+        "time": "18:00",
+        "type": "Korpskveld",
+        "description": "Korpskveld : Øvelse",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
+      "changeId": "7ab6c166fa754ce741f06cbc",
+      "observedAt": "2027-01-01T05:52:59+01:00",
+      "organization": "SRKH",
+      "kind": "removed",
+      "event": {
+        "id": "17aef249f3593d27",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "20:00",
+        "type": "Sanitetsvakt",
+        "description": "VAKT AVLYST- Vakt - Lysfestival på fjell festning:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=SRKH"
+      }
+    },
+    {
       "changeId": "bcda77901958437c50d2370f",
       "observedAt": "2026-12-31T04:19:17+01:00",
       "organization": "SRKH",
@@ -1400,5 +1430,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T04:19:17+01:00"
+  "updatedAt": "2027-01-01T05:52:59+01:00"
 }

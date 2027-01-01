@@ -7,13 +7,13 @@
     "category": "ambulanse"
   },
   "status": "ok",
-  "updatedAt": "2026-12-31T04:19:15+01:00",
-  "checkedAt": "2026-12-31T04:19:15+01:00",
+  "updatedAt": "2027-01-01T05:52:57+01:00",
+  "checkedAt": "2027-01-01T05:52:57+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB",
-  "eventCount": 202,
+  "eventCount": 203,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -1833,6 +1833,15 @@
       "time": "16:00",
       "type": "Ambulansevakt",
       "description": "Bergen Travpark 2027: V65",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
+    },
+    {
+      "id": "21cc626f7594091f",
+      "dateIso": "2027-12-31",
+      "dateLabel": "2027-12-31",
+      "time": "16:00",
+      "type": "Ambulansevakt",
+      "description": "AMK Desember 2027: #fordeles senere i turnus",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RKAB"
     }
   ]
