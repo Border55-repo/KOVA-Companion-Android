@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d6ea9b54cd18bbbfe72fa84e",
+      "observedAt": "2027-01-01T21:53:43+01:00",
+      "organization": "AÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "916e1169c2aac3e1",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "09:00",
+        "type": "Sanitetsvakt",
+        "description": "Sørfjorden Halvmaraton: Sørfjorden Halvmaraton",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=A%C3%85RKH"
+      }
+    },
+    {
       "changeId": "c73b87a4523942a8e8cb4950",
       "observedAt": "2026-12-31T19:51:19+01:00",
       "organization": "AÅRKH",
@@ -332,5 +347,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T19:51:19+01:00"
+  "updatedAt": "2027-01-01T21:53:43+01:00"
 }

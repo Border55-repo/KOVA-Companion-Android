@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "47f435778e436c9b66d479c6",
+      "observedAt": "2027-01-01T21:53:47+01:00",
+      "organization": "Lunner RKH",
+      "kind": "added",
+      "event": {
+        "id": "5a5110f20a12bf89",
+        "dateIso": "2027-01-02",
+        "dateLabel": "2027-01-02",
+        "time": "13:00",
+        "type": "Eksterne møter",
+        "description": "Møte med Nittedal RKH:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Lunner+RKH"
+      }
+    },
+    {
       "changeId": "91c20e83b39d00fb2332d6ae",
       "observedAt": "2026-12-31T19:51:17+01:00",
       "organization": "Lunner RKH",
@@ -1436,5 +1451,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T19:51:17+01:00"
+  "updatedAt": "2027-01-01T21:53:47+01:00"
 }
