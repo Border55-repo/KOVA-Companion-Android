@@ -7,43 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-31T12:16:36+01:00",
-  "checkedAt": "2026-12-31T12:16:36+01:00",
+  "updatedAt": "2027-01-01T14:16:04+01:00",
+  "checkedAt": "2027-01-01T14:16:04+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH",
-  "eventCount": 30,
+  "eventCount": 27,
   "changes": {
     "added": 0,
-    "removed": 1,
+    "removed": 3,
     "changed": 0
   },
   "events": [
-    {
-      "id": "39018f7ba4b35181",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "08:30",
-      "type": "Sanitetsvakt",
-      "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 1",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
-    },
-    {
-      "id": "b40b736862e82738",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "15:00",
-      "type": "Sanitetsvakt",
-      "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 2",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
-    },
-    {
-      "id": "12ba0b065c815a25",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "21:00",
-      "type": "Sanitetsvakt",
-      "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 3",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
-    },
     {
       "id": "26a501b720df5dcb",
       "dateIso": "2026-10-04",

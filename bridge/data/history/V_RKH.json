@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "e55ed2223dd11b837ebba765",
+      "observedAt": "2027-01-01T14:16:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "removed",
+      "event": {
+        "id": "55cb82eb60f8dd7a",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "18:00",
+        "type": "Sanitetsvakt",
+        "description": "UKAiÅS 2026: Konsert med Vettche og Madcon",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "b0056f3210fd295706156fed",
       "observedAt": "2026-12-30T11:03:14+01:00",
       "organization": "VÅRKH",
@@ -1835,5 +1850,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T11:03:14+01:00"
+  "updatedAt": "2027-01-01T14:16:10+01:00"
 }

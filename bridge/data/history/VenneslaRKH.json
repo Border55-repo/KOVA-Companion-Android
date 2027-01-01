@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "1af656ad3af1fd4d683b0e16",
+      "observedAt": "2027-01-01T14:16:09+01:00",
+      "organization": "VenneslaRKH",
+      "kind": "removed",
+      "event": {
+        "id": "aa941338171dc0de",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "14:45",
+        "type": "Sanitetsvakt",
+        "description": "Vindbjart - Flekkerøy : Kamp 15.00",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=VenneslaRKH"
+      }
+    },
+    {
       "changeId": "2edd85bc8061c13dd5b3276d",
       "observedAt": "2026-12-18T00:10:45+01:00",
       "organization": "VenneslaRKH",
@@ -893,5 +908,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T00:10:45+01:00"
+  "updatedAt": "2027-01-01T14:16:09+01:00"
 }

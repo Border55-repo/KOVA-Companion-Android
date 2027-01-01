@@ -2,6 +2,51 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "72f8269cb2f81e559e41c83e",
+      "observedAt": "2027-01-01T14:16:04+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "39018f7ba4b35181",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "08:30",
+        "type": "Sanitetsvakt",
+        "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 1",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
+      "changeId": "4bf7e0b7332c6ebae0f48d0f",
+      "observedAt": "2027-01-01T14:16:04+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "b40b736862e82738",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "15:00",
+        "type": "Sanitetsvakt",
+        "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 2",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
+      "changeId": "a4838d0c6d26160cbde3397f",
+      "observedAt": "2027-01-01T14:16:04+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "12ba0b065c815a25",
+        "dateIso": "2026-10-03",
+        "dateLabel": "2026-10-03",
+        "time": "21:00",
+        "type": "Sanitetsvakt",
+        "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 3",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "734547aebad9b4484c093f75",
       "observedAt": "2026-12-31T12:16:36+01:00",
       "organization": "TRKH",
@@ -809,5 +854,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T12:16:36+01:00"
+  "updatedAt": "2027-01-01T14:16:04+01:00"
 }

@@ -7,25 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-30T11:03:14+01:00",
-  "checkedAt": "2026-12-31T12:16:39+01:00",
+  "updatedAt": "2027-01-01T14:16:10+01:00",
+  "checkedAt": "2027-01-01T14:16:10+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH",
-  "eventCount": 85,
+  "eventCount": 84,
   "changes": {
-    "added": 43,
+    "added": 0,
     "removed": 1,
     "changed": 0
   },
   "events": [
-    {
-      "id": "55cb82eb60f8dd7a",
-      "dateIso": "2026-10-03",
-      "dateLabel": "2026-10-03",
-      "time": "18:00",
-      "type": "Sanitetsvakt",
-      "description": "UKAiÅS 2026: Konsert med Vettche og Madcon",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-    },
     {
       "id": "aa59ac85ec9ffaa3",
       "dateIso": "2026-10-06",
