@@ -2,6 +2,666 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "4957289ce463cae4e135edea",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "f18ae6a7d18ee4ef",
+        "dateIso": "2027-01-18",
+        "dateLabel": "2027-01-18",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Valg av Korpsleder og Administrativ Leder",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "4d59bf197cc69afcb63a1f52",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "8b3630c06fe7fcc4",
+        "dateIso": "2027-01-25",
+        "dateLabel": "2027-01-25",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "39f9d0e8e4c54da7e2361023",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "29e0adc2e6e1ee23",
+        "dateIso": "2027-02-01",
+        "dateLabel": "2027-02-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "e2954f5ac5bc9b033ef76315",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "7420951a27f5837d",
+        "dateIso": "2027-02-08",
+        "dateLabel": "2027-02-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "a83ce10ee9005d71173538c1",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "cf3cecb34a79dbaa",
+        "dateIso": "2027-02-15",
+        "dateLabel": "2027-02-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "67e7dbbd5a0fb9934328bdeb",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "704e7e84039052b5",
+        "dateIso": "2027-02-22",
+        "dateLabel": "2027-02-22",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "fcef222946468747f441ac9a",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "2c0ad80bc62b58df",
+        "dateIso": "2027-03-01",
+        "dateLabel": "2027-03-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "9c98783f003afb6bc42bfc94",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "729ca21c81bd72ee",
+        "dateIso": "2027-03-08",
+        "dateLabel": "2027-03-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "39ea51160c17368ce80777f0",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "dea5638f3bb911bd",
+        "dateIso": "2027-03-15",
+        "dateLabel": "2027-03-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "bfb79fcb7989ff1853a23625",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "6c23324a5436b808",
+        "dateIso": "2027-03-22",
+        "dateLabel": "2027-03-22",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "7096736e08e7317e0c55aa0c",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c766684b09d0baca",
+        "dateIso": "2027-03-29",
+        "dateLabel": "2027-03-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "bb8751e867ea0ee7dab1e771",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "26acfa7df9bac400",
+        "dateIso": "2027-04-05",
+        "dateLabel": "2027-04-05",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "f839b22c0c177eca768fe06a",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "62ae219c2507deca",
+        "dateIso": "2027-04-12",
+        "dateLabel": "2027-04-12",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "1b073f53d01458b61412094e",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "8d5e3b188177a13e",
+        "dateIso": "2027-04-19",
+        "dateLabel": "2027-04-19",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "7a596520a73bc2cdfd2bf20e",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "1ed2957d9b1dd010",
+        "dateIso": "2027-04-26",
+        "dateLabel": "2027-04-26",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "b62d71e44020510885e03c39",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "705d5ed7beecca60",
+        "dateIso": "2027-05-03",
+        "dateLabel": "2027-05-03",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "114c808057a1291612e2e8d9",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "1bf0fa6993e1ee4d",
+        "dateIso": "2027-05-10",
+        "dateLabel": "2027-05-10",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "17bb33ca1ce98f17bd28e239",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "d243c4d02a021132",
+        "dateIso": "2027-05-17",
+        "dateLabel": "2027-05-17",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "9ba28dc3bafa56dfe2f42aba",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "77ebf63818a238b9",
+        "dateIso": "2027-05-24",
+        "dateLabel": "2027-05-24",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "86e1c7e3a02043e19bee072b",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "70c55fed84076f17",
+        "dateIso": "2027-05-31",
+        "dateLabel": "2027-05-31",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "66f789b67bfc2cc0c5ec5e1d",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "519cfd9aea327a28",
+        "dateIso": "2027-06-07",
+        "dateLabel": "2027-06-07",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "6114efe1b7849c1201c37574",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "f531892466a4fb81",
+        "dateIso": "2027-06-14",
+        "dateLabel": "2027-06-14",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "5f64bc4b8aa150968714c826",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "b5b3125f7f88fa33",
+        "dateIso": "2027-06-21",
+        "dateLabel": "2027-06-21",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "a727bdfee0b0358fa5e79db9",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "b02b982f28894a29",
+        "dateIso": "2027-06-28",
+        "dateLabel": "2027-06-28",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "2f701e82ae486cfd3bc2a84c",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "6add35cd3c50d6f0",
+        "dateIso": "2027-07-05",
+        "dateLabel": "2027-07-05",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Sommeravslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "bb1624414d6ed4ed819b079f",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "7f53ff221ac2abb8",
+        "dateIso": "2027-08-16",
+        "dateLabel": "2027-08-16",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "ca6718f8bb6de2b3151295cc",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "38f37ccdd1b0dae0",
+        "dateIso": "2027-08-23",
+        "dateLabel": "2027-08-23",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "c0bfce8a1224cbe6ab492d19",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "45a34161566cd795",
+        "dateIso": "2027-08-30",
+        "dateLabel": "2027-08-30",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "c5becf661472304354b5d887",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c8775584168c6fbb",
+        "dateIso": "2027-09-06",
+        "dateLabel": "2027-09-06",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "6250aa028ce77ea1a70a27f5",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c6a4ad089965eb7a",
+        "dateIso": "2027-09-13",
+        "dateLabel": "2027-09-13",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "5fdbb0859a8caf237649dfa7",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "7af15385e5a356b1",
+        "dateIso": "2027-09-20",
+        "dateLabel": "2027-09-20",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "077533add16093f2485da641",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c8451acdfed746bd",
+        "dateIso": "2027-09-27",
+        "dateLabel": "2027-09-27",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "03eab665c153f29de914039c",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "f91068021b621a5f",
+        "dateIso": "2027-10-04",
+        "dateLabel": "2027-10-04",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "b65ef16d12c4bf8cbbb83470",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "f250892c692b7e0f",
+        "dateIso": "2027-10-11",
+        "dateLabel": "2027-10-11",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "9375574fa122dea45b5e8ce0",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "92514952904e4d6c",
+        "dateIso": "2027-10-18",
+        "dateLabel": "2027-10-18",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "4a6d5c8b0b8fd47c32b22744",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "522f068bb809c43f",
+        "dateIso": "2027-10-25",
+        "dateLabel": "2027-10-25",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "c6eaf8b94f90f338be48d63a",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c737a30fcefec89a",
+        "dateIso": "2027-11-01",
+        "dateLabel": "2027-11-01",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "1f51487c06cf95bb4aae80c5",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "5c3435dbedcc18e9",
+        "dateIso": "2027-11-08",
+        "dateLabel": "2027-11-08",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "0f4622459c5feb363d34f672",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "284aaabb8203667f",
+        "dateIso": "2027-11-15",
+        "dateLabel": "2027-11-15",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "aa8cac28018013474798e8d9",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "439ed508bd7882cb",
+        "dateIso": "2027-11-22",
+        "dateLabel": "2027-11-22",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "92fffd22fa11aeb3e67671ca",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "24ba3929be248b72",
+        "dateIso": "2027-11-29",
+        "dateLabel": "2027-11-29",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "245aacd4ce013e193b18e55f",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "c5050be9532fb96c",
+        "dateIso": "2027-12-06",
+        "dateLabel": "2027-12-06",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Samband: Tema Kommer!",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "c16ecf77ba8caf7677453d31",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "160093344a02a823",
+        "dateIso": "2027-12-13",
+        "dateLabel": "2027-12-13",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Vannredningskveld:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
+      "changeId": "ff6995b46ec02b61360b7a71",
+      "observedAt": "2027-01-02T09:32:37+01:00",
+      "organization": "RingerikeHoleRKH",
+      "kind": "added",
+      "event": {
+        "id": "f545093e47735ce4",
+        "dateIso": "2027-12-20",
+        "dateLabel": "2027-12-20",
+        "time": "18:30",
+        "type": "Korpskveld",
+        "description": "Korpskveld: Juleavslutning",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    {
       "changeId": "a8a58bae6a158d458f4977da",
       "observedAt": "2026-12-27T00:48:20+01:00",
       "organization": "RingerikeHoleRKH",
@@ -434,5 +1094,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T00:48:20+01:00"
+  "updatedAt": "2027-01-02T09:32:37+01:00"
 }

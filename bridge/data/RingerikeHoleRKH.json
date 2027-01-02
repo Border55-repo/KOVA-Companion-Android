@@ -7,13 +7,13 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2026-12-27T00:48:20+01:00",
-  "checkedAt": "2027-01-01T05:52:59+01:00",
+  "updatedAt": "2027-01-02T09:32:37+01:00",
+  "checkedAt": "2027-01-02T09:32:37+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH",
-  "eventCount": 19,
+  "eventCount": 63,
   "changes": {
-    "added": 0,
-    "removed": 1,
+    "added": 44,
+    "removed": 0,
     "changed": 0
   },
   "events": [
@@ -144,12 +144,57 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     },
     {
+      "id": "f18ae6a7d18ee4ef",
+      "dateIso": "2027-01-18",
+      "dateLabel": "2027-01-18",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Valg av Korpsleder og Administrativ Leder",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "8b3630c06fe7fcc4",
+      "dateIso": "2027-01-25",
+      "dateLabel": "2027-01-25",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "29e0adc2e6e1ee23",
+      "dateIso": "2027-02-01",
+      "dateLabel": "2027-02-01",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "7420951a27f5837d",
+      "dateIso": "2027-02-08",
+      "dateLabel": "2027-02-08",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
       "id": "711d03e9f77c7951",
       "dateIso": "2027-02-13",
       "dateLabel": "2027-02-13",
       "time": "07:00",
       "type": "Sanitetsvakt",
       "description": "Grenaderløpet: Sanitet for Grenaderløpet 2027",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "cf3cecb34a79dbaa",
+      "dateIso": "2027-02-15",
+      "dateLabel": "2027-02-15",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     },
     {
@@ -162,12 +207,165 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     },
     {
+      "id": "704e7e84039052b5",
+      "dateIso": "2027-02-22",
+      "dateLabel": "2027-02-22",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "2c0ad80bc62b58df",
+      "dateIso": "2027-03-01",
+      "dateLabel": "2027-03-01",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "729ca21c81bd72ee",
+      "dateIso": "2027-03-08",
+      "dateLabel": "2027-03-08",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "dea5638f3bb911bd",
+      "dateIso": "2027-03-15",
+      "dateLabel": "2027-03-15",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "6c23324a5436b808",
+      "dateIso": "2027-03-22",
+      "dateLabel": "2027-03-22",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c766684b09d0baca",
+      "dateIso": "2027-03-29",
+      "dateLabel": "2027-03-29",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "26acfa7df9bac400",
+      "dateIso": "2027-04-05",
+      "dateLabel": "2027-04-05",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "62ae219c2507deca",
+      "dateIso": "2027-04-12",
+      "dateLabel": "2027-04-12",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "8d5e3b188177a13e",
+      "dateIso": "2027-04-19",
+      "dateLabel": "2027-04-19",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "1ed2957d9b1dd010",
+      "dateIso": "2027-04-26",
+      "dateLabel": "2027-04-26",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "705d5ed7beecca60",
+      "dateIso": "2027-05-03",
+      "dateLabel": "2027-05-03",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "1bf0fa6993e1ee4d",
+      "dateIso": "2027-05-10",
+      "dateLabel": "2027-05-10",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "d243c4d02a021132",
+      "dateIso": "2027-05-17",
+      "dateLabel": "2027-05-17",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
       "id": "ca47a8aae8623f92",
       "dateIso": "2027-05-22",
       "dateLabel": "2027-05-22",
       "time": "10:30",
       "type": "Sanitetsvakt",
       "description": "Schjongs5er'n: Mosjonløp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "77ebf63818a238b9",
+      "dateIso": "2027-05-24",
+      "dateLabel": "2027-05-24",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "70c55fed84076f17",
+      "dateIso": "2027-05-31",
+      "dateLabel": "2027-05-31",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "519cfd9aea327a28",
+      "dateIso": "2027-06-07",
+      "dateLabel": "2027-06-07",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "f531892466a4fb81",
+      "dateIso": "2027-06-14",
+      "dateLabel": "2027-06-14",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     },
     {
@@ -180,12 +378,210 @@
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     },
     {
+      "id": "b5b3125f7f88fa33",
+      "dateIso": "2027-06-21",
+      "dateLabel": "2027-06-21",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "b02b982f28894a29",
+      "dateIso": "2027-06-28",
+      "dateLabel": "2027-06-28",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "6add35cd3c50d6f0",
+      "dateIso": "2027-07-05",
+      "dateLabel": "2027-07-05",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Sommeravslutning",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "7f53ff221ac2abb8",
+      "dateIso": "2027-08-16",
+      "dateLabel": "2027-08-16",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
       "id": "c4abecd96bf5ede8",
       "dateIso": "2027-08-22",
       "dateLabel": "2027-08-22",
       "time": "10:00",
       "type": "Sanitetsvakt",
       "description": "Vikerfjell Challenge: Skogsløp",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "38f37ccdd1b0dae0",
+      "dateIso": "2027-08-23",
+      "dateLabel": "2027-08-23",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "45a34161566cd795",
+      "dateIso": "2027-08-30",
+      "dateLabel": "2027-08-30",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c8775584168c6fbb",
+      "dateIso": "2027-09-06",
+      "dateLabel": "2027-09-06",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c6a4ad089965eb7a",
+      "dateIso": "2027-09-13",
+      "dateLabel": "2027-09-13",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "7af15385e5a356b1",
+      "dateIso": "2027-09-20",
+      "dateLabel": "2027-09-20",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c8451acdfed746bd",
+      "dateIso": "2027-09-27",
+      "dateLabel": "2027-09-27",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "f91068021b621a5f",
+      "dateIso": "2027-10-04",
+      "dateLabel": "2027-10-04",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "f250892c692b7e0f",
+      "dateIso": "2027-10-11",
+      "dateLabel": "2027-10-11",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "92514952904e4d6c",
+      "dateIso": "2027-10-18",
+      "dateLabel": "2027-10-18",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "522f068bb809c43f",
+      "dateIso": "2027-10-25",
+      "dateLabel": "2027-10-25",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c737a30fcefec89a",
+      "dateIso": "2027-11-01",
+      "dateLabel": "2027-11-01",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "5c3435dbedcc18e9",
+      "dateIso": "2027-11-08",
+      "dateLabel": "2027-11-08",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Førstehjelp: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "284aaabb8203667f",
+      "dateIso": "2027-11-15",
+      "dateLabel": "2027-11-15",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "439ed508bd7882cb",
+      "dateIso": "2027-11-22",
+      "dateLabel": "2027-11-22",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Søk og Redning: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "24ba3929be248b72",
+      "dateIso": "2027-11-29",
+      "dateLabel": "2027-11-29",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "c5050be9532fb96c",
+      "dateIso": "2027-12-06",
+      "dateLabel": "2027-12-06",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Samband: Tema Kommer!",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "160093344a02a823",
+      "dateIso": "2027-12-13",
+      "dateLabel": "2027-12-13",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Vannredningskveld:",
+      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+    },
+    {
+      "id": "f545093e47735ce4",
+      "dateIso": "2027-12-20",
+      "dateLabel": "2027-12-20",
+      "time": "18:30",
+      "type": "Korpskveld",
+      "description": "Korpskveld: Juleavslutning",
       "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
     }
   ]
