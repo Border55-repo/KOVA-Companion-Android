@@ -2,6 +2,81 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "c2397fa2a03b03fe431e2c1d",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "e672b2feec56f35c",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "6133f70e0a84c8b2e43a8b28",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "7e8a0446754aede6",
+        "dateIso": "2027-02-11",
+        "dateLabel": "2027-02-11",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "5b34f5f78f039ede8ac4aec4",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "3b3f0ad0df266d8a",
+        "dateIso": "2027-03-11",
+        "dateLabel": "2027-03-11",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "0c5b02f7ba5ff6beb822ec07",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "ccbd98f289dd3bb6",
+        "dateIso": "2027-04-08",
+        "dateLabel": "2027-04-08",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
+      "changeId": "37699af97e0fc24927d71a44",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "dd35dbb2b4fa5ba0",
+        "dateIso": "2027-05-13",
+        "dateLabel": "2027-05-13",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    {
       "changeId": "e55ed2223dd11b837ebba765",
       "observedAt": "2027-01-01T14:16:10+01:00",
       "organization": "VÅRKH",
@@ -1850,5 +1925,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T14:16:10+01:00"
+  "updatedAt": "2027-01-02T16:44:10+01:00"
 }

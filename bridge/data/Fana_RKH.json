@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2027-01-01T14:15:58+01:00",
-  "checkedAt": "2027-01-01T14:15:58+01:00",
+  "updatedAt": "2027-01-02T16:44:02+01:00",
+  "checkedAt": "2027-01-02T16:44:02+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH",
-  "eventCount": 44,
+  "eventCount": 42,
   "changes": {
     "added": 0,
-    "removed": 3,
+    "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "318e9504c943ba68",
-      "dateIso": "2026-10-04",
-      "dateLabel": "2026-10-04",
-      "time": "08:30",
-      "type": "Interne kurs",
-      "description": "KFØR:",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
-    {
-      "id": "1254fac42e95ae95",
-      "dateIso": "2026-10-04",
-      "dateLabel": "2026-10-04",
-      "time": "09:30",
-      "type": "Sanitetsvakt",
-      "description": "SANITETSVAKT - KICKBOXING: SANITETSVAKT KICKBOXING",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
-    },
     {
       "id": "387c8c5788125a19",
       "dateIso": "2026-10-06",

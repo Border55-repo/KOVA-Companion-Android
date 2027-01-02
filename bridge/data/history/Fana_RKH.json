@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "cc8be0e8b3fbe8358c12f1c3",
+      "observedAt": "2027-01-02T16:44:02+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "318e9504c943ba68",
+        "dateIso": "2026-10-04",
+        "dateLabel": "2026-10-04",
+        "time": "08:30",
+        "type": "Interne kurs",
+        "description": "KFØR:",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
+      "changeId": "373b7aefa7e1801511f73086",
+      "observedAt": "2027-01-02T16:44:02+01:00",
+      "organization": "Fana RKH",
+      "kind": "removed",
+      "event": {
+        "id": "1254fac42e95ae95",
+        "dateIso": "2026-10-04",
+        "dateLabel": "2026-10-04",
+        "time": "09:30",
+        "type": "Sanitetsvakt",
+        "description": "SANITETSVAKT - KICKBOXING: SANITETSVAKT KICKBOXING",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=Fana+RKH"
+      }
+    },
+    {
       "changeId": "8074637b2e947b50352cc006",
       "observedAt": "2027-01-01T14:15:58+01:00",
       "organization": "Fana RKH",
@@ -1685,5 +1715,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T14:15:58+01:00"
+  "updatedAt": "2027-01-02T16:44:02+01:00"
 }

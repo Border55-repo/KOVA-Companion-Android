@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T09:32:49+01:00",
+  "updatedAt": "2027-01-02T16:44:24+01:00",
   "sent": {
+    "02a606f0e5ffa81dda9b93fa": "2027-01-02T16:44:24+01:00",
+    "2448a96edca4a4f0415d3dfd": "2027-01-02T16:44:24+01:00",
+    "e1a0fc38130068af3801e839": "2027-01-02T16:44:24+01:00",
+    "be4694430d1eff93e3f315a2": "2027-01-02T16:44:24+01:00",
+    "c537fe54f8a8743dbeb4a730": "2027-01-02T16:44:24+01:00",
+    "2588fe63c3a12ba9daf6a5bc": "2027-01-02T16:44:24+01:00",
+    "80b762cb4f9adabe23864a15": "2027-01-02T16:44:24+01:00",
+    "056813d88fce65e136be3cda": "2027-01-02T16:44:24+01:00",
+    "cccfaba79846236696b97cc9": "2027-01-02T16:44:24+01:00",
+    "4ac4c22093711ba2d53d60ed": "2027-01-02T16:44:24+01:00",
+    "20e7cde318f2cc2df3d9d718": "2027-01-02T16:44:09+01:00",
+    "cc8be0e8b3fbe8358c12f1c3": "2027-01-02T16:44:05+01:00",
+    "373b7aefa7e1801511f73086": "2027-01-02T16:44:05+01:00",
     "4957289ce463cae4e135edea": "2027-01-02T09:32:49+01:00",
     "4d59bf197cc69afcb63a1f52": "2027-01-02T09:32:49+01:00",
     "39f9d0e8e4c54da7e2361023": "2027-01-02T09:32:49+01:00",
@@ -1988,172 +2001,9 @@
     "aee0701411faa3baaeada230": "2026-10-30T00:00:53+01:00",
     "a28d1ab072a1df7dda64f8c0": "2026-10-30T00:00:49+01:00",
     "fd43023a63269eb8c78d390f": "2026-10-30T00:00:47+01:00",
-    "7c8c111873b9dcc45b7ad64d": "2026-10-30T00:00:47+01:00",
-    "82eee439d392018e97531910": "2026-10-30T00:00:47+01:00",
-    "7241f21c7d682116428344ac": "2026-10-30T00:00:44+01:00",
-    "01f29e2321e7879c5d687d14": "2026-10-30T00:00:41+01:00",
-    "89ea35dbb87656fade32fff0": "2026-10-29T23:40:42+01:00",
-    "b24396ccf8dd793b70a2ca22": "2026-10-29T22:40:51+01:00",
-    "f57b38525a3b2753a681001b": "2026-10-29T22:40:51+01:00",
-    "b164974a2f98bf4d2e18539b": "2026-10-29T22:40:51+01:00",
-    "8403fd6cc2088664a7f239ba": "2026-10-29T22:40:51+01:00",
-    "fa18265cea72b0ecaa46c283": "2026-10-29T22:40:51+01:00",
-    "ab643081fec5f5ba1c3e57a4": "2026-10-29T22:40:51+01:00",
-    "293415717dd7d4c4e663fa52": "2026-10-29T22:40:51+01:00",
-    "03afb047cc58767cd7818564": "2026-10-29T22:40:51+01:00",
-    "811c870131ce2f5e5d9daefc": "2026-10-29T22:40:51+01:00"
+    "7c8c111873b9dcc45b7ad64d": "2026-10-30T00:00:47+01:00"
   },
   "pending": {
-    "02a606f0e5ffa81dda9b93fa": {
-      "changeId": "02a606f0e5ffa81dda9b93fa",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "816282dcffcbc1b7",
-        "dateIso": "2027-09-28",
-        "dateLabel": "2027-09-28",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Sosialkveld",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "2448a96edca4a4f0415d3dfd": {
-      "changeId": "2448a96edca4a4f0415d3dfd",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "b2eca8e20b6d1545",
-        "dateIso": "2027-10-05",
-        "dateLabel": "2027-10-05",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - søksøvelse",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "e1a0fc38130068af3801e839": {
-      "changeId": "e1a0fc38130068af3801e839",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "f21a2b4364d11a2f",
-        "dateIso": "2027-10-12",
-        "dateLabel": "2027-10-12",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - førstehjelp",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "be4694430d1eff93e3f315a2": {
-      "changeId": "be4694430d1eff93e3f315a2",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "5c4c4dd5c67507cf",
-        "dateIso": "2027-10-19",
-        "dateLabel": "2027-10-19",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - ???",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "c537fe54f8a8743dbeb4a730": {
-      "changeId": "c537fe54f8a8743dbeb4a730",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "5ed830a75747faed",
-        "dateIso": "2027-10-26",
-        "dateLabel": "2027-10-26",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - sosialkveld",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "2588fe63c3a12ba9daf6a5bc": {
-      "changeId": "2588fe63c3a12ba9daf6a5bc",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "1148d04e96744588",
-        "dateIso": "2027-11-02",
-        "dateLabel": "2027-11-02",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - Søksøvelse",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "80b762cb4f9adabe23864a15": {
-      "changeId": "80b762cb4f9adabe23864a15",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "79ab7157a7bb06ef",
-        "dateIso": "2027-11-09",
-        "dateLabel": "2027-11-09",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - førstehjelp",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "056813d88fce65e136be3cda": {
-      "changeId": "056813d88fce65e136be3cda",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "e0a34eb53bb13a3c",
-        "dateIso": "2027-11-16",
-        "dateLabel": "2027-11-16",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - ???",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "cccfaba79846236696b97cc9": {
-      "changeId": "cccfaba79846236696b97cc9",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "ff44c55b9bc524ba",
-        "dateIso": "2027-11-23",
-        "dateLabel": "2027-11-23",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - ???",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
-    "4ac4c22093711ba2d53d60ed": {
-      "changeId": "4ac4c22093711ba2d53d60ed",
-      "observedAt": "2026-12-30T11:03:14+01:00",
-      "organization": "VÅRKH",
-      "kind": "added",
-      "event": {
-        "id": "36732d61ff4ab229",
-        "dateIso": "2027-11-30",
-        "dateLabel": "2027-11-30",
-        "time": "18:00",
-        "type": "Korpskveld",
-        "description": "Korpskveld : Korpskveld - sosialkveld",
-        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
-      }
-    },
     "325dd7d1a9819f323bdee347": {
       "changeId": "325dd7d1a9819f323bdee347",
       "observedAt": "2026-12-30T11:03:14+01:00",
@@ -2737,6 +2587,81 @@
         "type": "Korpskveld",
         "description": "Korpskveld: Juleavslutning",
         "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=RingerikeHoleRKH"
+      }
+    },
+    "c2397fa2a03b03fe431e2c1d": {
+      "changeId": "c2397fa2a03b03fe431e2c1d",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "e672b2feec56f35c",
+        "dateIso": "2027-01-14",
+        "dateLabel": "2027-01-14",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    "6133f70e0a84c8b2e43a8b28": {
+      "changeId": "6133f70e0a84c8b2e43a8b28",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "7e8a0446754aede6",
+        "dateIso": "2027-02-11",
+        "dateLabel": "2027-02-11",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    "5b34f5f78f039ede8ac4aec4": {
+      "changeId": "5b34f5f78f039ede8ac4aec4",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "3b3f0ad0df266d8a",
+        "dateIso": "2027-03-11",
+        "dateLabel": "2027-03-11",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    "0c5b02f7ba5ff6beb822ec07": {
+      "changeId": "0c5b02f7ba5ff6beb822ec07",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "ccbd98f289dd3bb6",
+        "dateIso": "2027-04-08",
+        "dateLabel": "2027-04-08",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
+      }
+    },
+    "37699af97e0fc24927d71a44": {
+      "changeId": "37699af97e0fc24927d71a44",
+      "observedAt": "2027-01-02T16:44:10+01:00",
+      "organization": "VÅRKH",
+      "kind": "added",
+      "event": {
+        "id": "dd35dbb2b4fa5ba0",
+        "dateIso": "2027-05-13",
+        "dateLabel": "2027-05-13",
+        "time": "18:00",
+        "type": "Interne møter",
+        "description": "Rådsmøte: Rådsmøte (tentativ dato)",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=V%C3%85RKH"
       }
     }
   }

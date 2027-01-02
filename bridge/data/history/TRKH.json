@@ -2,6 +2,21 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "20e7cde318f2cc2df3d9d718",
+      "observedAt": "2027-01-02T16:44:07+01:00",
+      "organization": "TRKH",
+      "kind": "removed",
+      "event": {
+        "id": "26a501b720df5dcb",
+        "dateIso": "2026-10-04",
+        "dateLabel": "2026-10-04",
+        "time": "03:00",
+        "type": "Sanitetsvakt",
+        "description": "MSM - Tromsø Backyard Ultra: Backyard Ultra - Vakt 4",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=TRKH"
+      }
+    },
+    {
       "changeId": "72f8269cb2f81e559e41c83e",
       "observedAt": "2027-01-01T14:16:04+01:00",
       "organization": "TRKH",
@@ -854,5 +869,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T14:16:04+01:00"
+  "updatedAt": "2027-01-02T16:44:07+01:00"
 }
