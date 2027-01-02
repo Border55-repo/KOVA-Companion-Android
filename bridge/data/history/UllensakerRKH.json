@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "changes": [
     {
+      "changeId": "d64569bc65aef02cac044274",
+      "observedAt": "2027-01-02T02:44:58+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "4d0609102f77e173",
+        "dateIso": "2026-10-04",
+        "dateLabel": "2026-10-04",
+        "time": "07:15",
+        "type": "Sanitetsvakt",
+        "description": "Landsmøte, The Qube: Oppmøte på huset kl 07:15, vakta starter kl 08:00.",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
+      "changeId": "b39e4ab5970ce74125e3981c",
+      "observedAt": "2027-01-02T02:44:58+01:00",
+      "organization": "UllensakerRKH",
+      "kind": "removed",
+      "event": {
+        "id": "9e1e488b7aba3952",
+        "dateIso": "2026-10-04",
+        "dateLabel": "2026-10-04",
+        "time": "10:30",
+        "type": "Sanitetsvakt",
+        "description": "Norges Løpet : Oppmøte Jessheim Friidrett stadion 10:30 Oppmøte lokalet 09:30 Løpstart 11:00  XC90 Norges Løpet",
+        "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
+      }
+    },
+    {
       "changeId": "fe9660e0d50e858db120cfeb",
       "observedAt": "2027-01-01T00:55:43+01:00",
       "organization": "UllensakerRKH",
@@ -3095,5 +3125,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T00:55:43+01:00"
+  "updatedAt": "2027-01-02T02:44:58+01:00"
 }

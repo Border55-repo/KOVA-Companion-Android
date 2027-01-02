@@ -7,34 +7,16 @@
     "category": "hjelpekorps"
   },
   "status": "ok",
-  "updatedAt": "2027-01-01T00:55:43+01:00",
-  "checkedAt": "2027-01-01T21:53:43+01:00",
+  "updatedAt": "2027-01-02T02:44:58+01:00",
+  "checkedAt": "2027-01-02T02:44:58+01:00",
   "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH",
-  "eventCount": 114,
+  "eventCount": 112,
   "changes": {
     "added": 0,
     "removed": 2,
     "changed": 0
   },
   "events": [
-    {
-      "id": "4d0609102f77e173",
-      "dateIso": "2026-10-04",
-      "dateLabel": "2026-10-04",
-      "time": "07:15",
-      "type": "Sanitetsvakt",
-      "description": "Landsmøte, The Qube: Oppmøte på huset kl 07:15, vakta starter kl 08:00.",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
-    {
-      "id": "9e1e488b7aba3952",
-      "dateIso": "2026-10-04",
-      "dateLabel": "2026-10-04",
-      "time": "10:30",
-      "type": "Sanitetsvakt",
-      "description": "Norges Løpet : Oppmøte Jessheim Friidrett stadion 10:30 Oppmøte lokalet 09:30 Løpstart 11:00  XC90 Norges Løpet",
-      "sourceUrl": "https://www.kova.no/Public/iCalendar.ashx?Organization=UllensakerRKH"
-    },
     {
       "id": "7028548477763400",
       "dateIso": "2026-10-05",
